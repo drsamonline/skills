@@ -23,11 +23,11 @@
   ],
   "id": "curated-list-directory",
   "version": "1.0.0",
-  "updated": "2026-11-22",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "awesome-singlefile-tools": "ef9d7a64667689f53186da516f96b201fc1dae27",
-    "iamsingle-sfwa-directory": "33a80b959dd0bcf6aa104813c968c412327274c2",
-    "Single-File-Web-Apps": "2b8fca0597abd0c08dea4aa4dd102cde040fe353",
-    "local-first-tools": "bc8f9360dc2821d5987199204d67d4fe2c9e57bb"
+    "awesome-singlefile-tools": "36d8469cef938379f2d1bf031f9a347eb10d37fa",
+    "iamsingle-sfwa-directory": "363af5c0e11312e2d2525d151da35bbe6c4fba0b",
+    "Single-File-Web-Apps": "4723f37eaa981e6c2c9ede0d0f763dd3e1767216",
+    "local-first-tools": "ffaa3db4f6fedf0c04189089ae47f6dead667a1d"
   }
 }

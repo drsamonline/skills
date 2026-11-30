@@ -17,9 +17,9 @@
     "dance-fight"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "dance-fight": "3f2cd4e880f718092e1628950cb3325cf252c172"
+    "dance-fight": "3ce15ed5f8732765a4efdbf3469faa2d19223b09"
   },
   "subskills": [
     "offline-first-single-file-web-app",

@@ -18,9 +18,9 @@
     "BLINKTRANSFER"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "BLINKTRANSFER": "192e017b269d7308d59c605411a7fc28fdce75dc"
+    "BLINKTRANSFER": "daf6600262ce349c548d19ad8018772628fe0bb0"
   },
   "subskills": [
     "optical-file-transfer",

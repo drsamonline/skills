@@ -20,12 +20,12 @@
     "BLINKTRANSFER"
   ],
   "version": "2.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
     "frame-kit": "de16e6d44f5fe09ba3a9d111de252deaaa3b1eff",
-    "helioprism": "2cd870377fc5ed7a279a8494eaa72e4d46f878b3",
-    "blinkcode-ai": "c7cfa7d5ca3b03ed3eeee33d549b0eaca7d406f5",
-    "BLINKTRANSFER": "192e017b269d7308d59c605411a7fc28fdce75dc"
+    "helioprism": "9aa4a4c9ecc3c94d606adc056041c6e154a717b0",
+    "blinkcode-ai": "99509e712ba6ebfc5c45ff260a2551244adbc353",
+    "BLINKTRANSFER": "daf6600262ce349c548d19ad8018772628fe0bb0"
   },
   "subskills": [
     "optical-file-transfer",

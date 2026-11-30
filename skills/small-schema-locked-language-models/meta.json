@@ -21,8 +21,8 @@
   ],
   "id": "small-schema-locked-language-models",
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "lm-kit": "e283746b32b7c339138bbc78ae222bc082591cb6"
+    "lm-kit": "aedebdbf15360ea9ad2c96cdc78e60d90d3b7b64"
   }
 }

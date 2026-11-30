@@ -16,10 +16,10 @@ runtime, package manager, language server and debugger ship alongside.
 <!-- status:begin -->
 | | |
 |---|---|
-| Version | `0.7.0` |
-| Rust | 13,445 lines in `compiler/src`, 31,306 across the workspace |
-| ADRs | 14 |
-| Gates (no toolchain) | `diagnostic`, `docs`, `error-code`, `example`, `extension`, `grammar`, `stdlib`, `type-name` |
+| Version | `0.8.4` |
+| Rust | 15,322 lines in `compiler/src`, 34,830 across the workspace |
+| ADRs | 24 |
+| Gates (no toolchain) | `architecture`, `backend-limits`, `count`, `diagnostic`, `docs`, `error-code`, `example`, `extension`, `grammar`, `manifest`, `module`, `no-network`, `stale-claim`, `stdlib`, `type-name`, `workspace-dep` |
 | Standard library | 4 modules, 0 listed as not compiling |
 <!-- status:end -->
 

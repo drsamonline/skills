@@ -19,11 +19,11 @@
     "optical-kit"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
     "TTB": "5df545f9bfbfc5adcc381e1c678acf69a4badf22",
-    "BLINKTRANSFER": "192e017b269d7308d59c605411a7fc28fdce75dc",
-    "helioprism": "2cd870377fc5ed7a279a8494eaa72e4d46f878b3",
+    "BLINKTRANSFER": "daf6600262ce349c548d19ad8018772628fe0bb0",
+    "helioprism": "9aa4a4c9ecc3c94d606adc056041c6e154a717b0",
     "optical-kit": "cdf540827ba9143fd620cafd89c42316d96ea042"
   },
   "subskills": [

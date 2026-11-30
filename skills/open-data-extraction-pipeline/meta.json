@@ -19,10 +19,10 @@
     "MATERIA-MEDICA-BUILDER"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
     "homoeopathic-materia-medica-repertory-json": "41b2e2e4954c483e3215bd028a348ccb73c5b647",
-    "MATERIA-MEDICA-BUILDER": "025e7e982dee4feacf9d80deb91ed6e4e51c384e"
+    "MATERIA-MEDICA-BUILDER": "d2281443c7e787b2970ab554f6028cc9b48b4ae4"
   },
   "subskills": [
     "offline-first-single-file-web-app"

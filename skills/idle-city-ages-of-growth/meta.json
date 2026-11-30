@@ -17,9 +17,9 @@
     "idle-city-ages-of-growth"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "idle-city-ages-of-growth": "63968c83b4dd818ad0097003d2320b4114e249ca"
+    "idle-city-ages-of-growth": "a0b7b93c7a77f7a7819e95e66faf59d554b7dc7c"
   },
   "subskills": [
     "offline-first-single-file-web-app",

@@ -15,9 +15,9 @@
     "app-thermals"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-16",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "app-thermals": "2285ddf9468d6d552790253a41a20834eda40f0a"
+    "app-thermals": "b2dcc8cc65c8fff6443bd5bd82e909616fa90442"
   },
   "subskills": [
     "search-kit",

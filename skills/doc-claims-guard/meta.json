@@ -21,5 +21,9 @@
   ],
   "id": "doc-claims-guard",
   "version": "1.0.0",
-  "updated": "2026-11-23"
+  "updated": "2026-11-30",
+  "source_snapshot": {
+    "lexora": "f4efb4ba5e63496b6633168c30497f5df70817f4",
+    "audit": "3a8bc2a70ec86747de6b99a0911159e6bb95173f"
+  }
 }

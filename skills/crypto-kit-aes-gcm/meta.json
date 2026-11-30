@@ -19,12 +19,12 @@
     "seance"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
     "crypto-kit": "f2f3499d9490cdecad89ac23045531dbbeb26e5b",
-    "lockhtml": "af393094ff980ce38e24f0f4596230354c85fcd3",
-    "app-encrypted-case-log": "c99c751a5cb27ec102132e88f9f4c4f2ce2c56bd",
-    "seance": "a649439891eb90d0a75386abdddbc09d2f847730"
+    "lockhtml": "646294e19f2c0b82719f3972aa485dd25b24d729",
+    "app-encrypted-case-log": "a4578b17a0b9df32da16e745926765ed204403e6",
+    "seance": "fd61859616f72769971df2f1fccca6377c509714"
   },
   "subskills": [
     "offline-first-single-file-web-app",

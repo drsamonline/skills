@@ -17,9 +17,9 @@
     "skin-case-tracker"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "skin-case-tracker": "ceef290c1ac5aca2866acbd0f38545e694c9799d"
+    "skin-case-tracker": "ab3d8c242326eef7f7a06329642b9601ac95089f"
   },
   "subskills": [
     "offline-first-single-file-web-app",

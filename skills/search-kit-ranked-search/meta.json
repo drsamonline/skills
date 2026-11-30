@@ -19,12 +19,12 @@
     "open-materia-medica"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
     "search-kit": "32675b6f974268266d9efcb46b095a5b82f1b30b",
-    "app-poets-studio": "7cd6582cf6b646da842e2312dea982746a34d666",
-    "app-encrypted-case-log": "c99c751a5cb27ec102132e88f9f4c4f2ce2c56bd",
-    "open-materia-medica": "5568be8964ac6fbcc1833c9b303d8e543ae62ad7"
+    "app-poets-studio": "3a43ce9920d2a9153de632475c2cfc995ca41427",
+    "app-encrypted-case-log": "a4578b17a0b9df32da16e745926765ed204403e6",
+    "open-materia-medica": "039c25424896e36961e65c6cedd391f4f286b6a0"
   },
   "subskills": [
     "ml-kit",

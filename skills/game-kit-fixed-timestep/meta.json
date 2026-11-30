@@ -22,15 +22,15 @@
     "neon-games"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
     "game-kit": "79ab0a74bf22d2ebca37799478a17e73f3f6d39a",
-    "neon-runner": "6574f4d25bb0085edac500b3415e68a4c2672902",
-    "retro-strike": "c57ee422eab905d6543c151b2f5d5a62ee89e969",
-    "dance-fight": "3f2cd4e880f718092e1628950cb3325cf252c172",
+    "neon-runner": "7f322e07269d09929e43ecb807317092b47c459c",
+    "retro-strike": "abdaa87b643e1b734d0ff1b362c0dbc13e0e0e7b",
+    "dance-fight": "3ce15ed5f8732765a4efdbf3469faa2d19223b09",
     "Scrap-and-Gun": "4a27ecfe3fa1c1e9d93d4a55caf0b9fa9538e582",
-    "idle-city-ages-of-growth": "63968c83b4dd818ad0097003d2320b4114e249ca",
-    "neon-games": "e1194f3c52db8068328c18ad64f7062f36b4015c"
+    "idle-city-ages-of-growth": "a0b7b93c7a77f7a7819e95e66faf59d554b7dc7c",
+    "neon-games": "804d4205bca3edf615c74c5b22b2d6386185fd66"
   },
   "subskills": [
     "art-kit",

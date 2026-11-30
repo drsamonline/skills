@@ -16,5 +16,8 @@
   ],
   "id": "claim-verification",
   "version": "1.0.0",
-  "updated": "2026-11-25"
+  "updated": "2026-11-30",
+  "source_snapshot": {
+    "savehorse": "a80dd99406892ff90ab424848e7821a743a3764b"
+  }
 }

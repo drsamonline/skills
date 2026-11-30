@@ -17,9 +17,9 @@
     "neon-runner"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "neon-runner": "6574f4d25bb0085edac500b3415e68a4c2672902"
+    "neon-runner": "7f322e07269d09929e43ecb807317092b47c459c"
   },
   "subskills": [
     "offline-first-single-file-web-app",

@@ -17,9 +17,9 @@
     "blinkcode-ai"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "blinkcode-ai": "c7cfa7d5ca3b03ed3eeee33d549b0eaca7d406f5"
+    "blinkcode-ai": "99509e712ba6ebfc5c45ff260a2551244adbc353"
   },
   "subskills": [
     "optical-file-transfer",

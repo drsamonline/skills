@@ -15,9 +15,9 @@
     "app-image-toolkit"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "app-image-toolkit": "4449e45b33656e27e81be4e8cd36b46658eaa07f"
+    "app-image-toolkit": "3af4c370030e83e4390a5842f5dfdb2eb405922b"
   },
   "subskills": [
     "export-kit",

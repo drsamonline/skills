@@ -15,9 +15,9 @@
     "base-bench"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "base-bench": "be157bec3806c62b8aa05a9c58e316ef84747b94"
+    "base-bench": "bee8d9782b13e02b2a6fc9fabbe5724ad1d0aef4"
   },
   "subskills": [
     "web-kit",

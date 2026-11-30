@@ -17,9 +17,9 @@
     "conqueror-os"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "conqueror-os": "7f3d583f8cc03e3333f1a6290b8c596fc5d37e1f"
+    "conqueror-os": "67497d68650e1288918244fa7ce675c7e0e47d55"
   },
   "subskills": [
     "offline-first-single-file-web-app",

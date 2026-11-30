@@ -16,9 +16,9 @@
     "neon-engine"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "neon-engine": "895b9ebdb048afb3846361d0348eaf4d163696d5"
+    "neon-engine": "7baebfd92b8bf58d79d8b7f3033361620ed69901"
   },
   "subskills": [
     "neon-games-arcade"

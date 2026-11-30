@@ -16,9 +16,9 @@
     "retro-strike"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "retro-strike": "c57ee422eab905d6543c151b2f5d5a62ee89e969"
+    "retro-strike": "abdaa87b643e1b734d0ff1b362c0dbc13e0e0e7b"
   },
   "subskills": [
     "offline-first-single-file-web-app",

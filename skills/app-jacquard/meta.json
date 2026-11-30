@@ -15,9 +15,9 @@
     "app-jacquard"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-16",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "app-jacquard": "b78515e6c8ffcdd3a228a14958115d4028c3ba06"
+    "app-jacquard": "34e7b81f19fcb385844b64f0a0f682292d615c40"
   },
   "subskills": [
     "weft8-kit",

@@ -17,10 +17,10 @@
     "tessera-app"
   ],
   "version": "1.46.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "tessera": "839d9ad7bcabe17dfda3572f3b2820c3e34e34a1",
-    "tessera-app": "18416963d8ae85d983be6121e4c6320b9198ba18"
+    "tessera": "63769a67483226495e98bb064b503debc8024273",
+    "tessera-app": "6cd99c5c05147757dfa2665f9b4f7e1e118e0e47"
   },
   "subskills": [
     "app-opd-register",

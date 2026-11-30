@@ -17,10 +17,10 @@
     "heavenzip"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "kosh": "36986c501a88524854bfc3b89a4d460ee36e5e80",
-    "heavenzip": "0adba4ff3eee1355a862b46dc7b1d79c62f65e75"
+    "kosh": "9567d4fbfa650aae093ddfd415bf22d4e711dea0",
+    "heavenzip": "f54ac9b14979de9af41241b5bde88ee7920c1cf3"
   },
   "subskills": [
     "heavenzip",

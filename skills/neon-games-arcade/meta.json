@@ -17,9 +17,9 @@
     "neon-games"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "neon-games": "e1194f3c52db8068328c18ad64f7062f36b4015c"
+    "neon-games": "804d4205bca3edf615c74c5b22b2d6386185fd66"
   },
   "subskills": [
     "neon-engine-open-world",

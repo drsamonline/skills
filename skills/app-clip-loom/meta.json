@@ -15,9 +15,9 @@
     "app-clip-loom"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "app-clip-loom": "3806dc76791b0542c193907d34bf7025550fef0a"
+    "app-clip-loom": "59032b85b00d61c06f7a95b08edce0ec624760b2"
   },
   "subskills": [
     "weft8-kit",

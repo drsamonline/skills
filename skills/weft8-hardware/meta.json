@@ -15,9 +15,9 @@
     "weft8-hardware"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-16",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "weft8-hardware": "7fef10ecd022f5e3d6cec1a5596774bc82eaea76"
+    "weft8-hardware": "6039cb9ccd967382911fe7389e316839ff3f8b46"
   },
   "subskills": [
     "weft8-kit",

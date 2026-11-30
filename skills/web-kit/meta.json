@@ -24,14 +24,14 @@
     "conqueror-os"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
     "web-kit": "a9edf9bf7ffe85be6cfd3ebcdae3ec83a28fadd5",
-    "app-jacquard": "b78515e6c8ffcdd3a228a14958115d4028c3ba06",
-    "app-clip-loom": "3806dc76791b0542c193907d34bf7025550fef0a",
-    "app-endpoints": "3af3769c30e5b84c55827764a35824a9b3e894dd",
-    "base-bench": "be157bec3806c62b8aa05a9c58e316ef84747b94",
-    "conqueror-os": "7f3d583f8cc03e3333f1a6290b8c596fc5d37e1f"
+    "app-jacquard": "34e7b81f19fcb385844b64f0a0f682292d615c40",
+    "app-clip-loom": "59032b85b00d61c06f7a95b08edce0ec624760b2",
+    "app-endpoints": "605e160ea2760a3fa8059c41fedf3ccc23e75856",
+    "base-bench": "bee8d9782b13e02b2a6fc9fabbe5724ad1d0aef4",
+    "conqueror-os": "67497d68650e1288918244fa7ce675c7e0e47d55"
   },
   "subskills": [
     "export-kit",

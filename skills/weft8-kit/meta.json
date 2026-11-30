@@ -15,9 +15,9 @@
     "weft8-kit"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-16",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "weft8-kit": "7d7717ca2e851bbb7d2272f9cd055de8802a63cf"
+    "weft8-kit": "de6af1e07f5e51c9a3ad15ea6bf1414499f1d58f"
   },
   "subskills": [
     "game-kit"

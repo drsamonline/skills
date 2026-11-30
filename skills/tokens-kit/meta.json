@@ -17,10 +17,10 @@
     "sui"
   ],
   "version": "2.1.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
     "tokens-kit": "bd7a2aab2d91190571aa6700db5ea8ba39a9f1a1",
-    "sui": "bd65f43a08dcddeb2f6639d52c8e6b9c13b64d3e"
+    "sui": "b56e96752922f4883dc30fbe21e6524d4e2aa0a9"
   },
   "subskills": [
     "ui-kit",

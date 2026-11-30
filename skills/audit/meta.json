@@ -15,9 +15,9 @@
     "audit"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "audit": "6be31a56e1deb917de5e3bf930151d9aab105946"
+    "audit": "3a8bc2a70ec86747de6b99a0911159e6bb95173f"
   },
   "subskills": [
     "safe-repo-cleanup",

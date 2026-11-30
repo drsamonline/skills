@@ -17,9 +17,9 @@
     "whispering-body-first-aid"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "whispering-body-first-aid": "0b1c097a1a8899cf04a49115ccea55fdf84954c8"
+    "whispering-body-first-aid": "8d031ed7253304a21e0588fee9f4546777f9cc44"
   },
   "subskills": [
     "offline-first-single-file-web-app",

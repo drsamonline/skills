@@ -16,9 +16,9 @@
     "gentle-pediatrics-companion"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source_snapshot": {
-    "gentle-pediatrics-companion": "ee0ec3fc12499095a6909e2d54b898d025c29873"
+    "gentle-pediatrics-companion": "2f340886acd0753e96ef7122dac01c25e68bd28b"
   },
   "subskills": [
     "offline-first-single-file-web-app",
