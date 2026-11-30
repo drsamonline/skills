@@ -1,0 +1,26 @@
+{
+  "id": "nidhi-private-record-vault",
+  "name": "NIDHI — the private record vault",
+  "category": "notes-knowledge",
+  "description": "A private record vault in the browser — records with folders, tags and [[links]] between them, sealed records encrypted with the fleet's crypto-kit envelope, offline search, and optional sync between two devices on your own Wi-Fi. The domain layer is pure functions over plain objects, so every rule is testable in Node with no browser, no storage and no server. Use when building a local-first notes or records store where the data has to stay a plain JSON object the user can export.",
+  "tags": [
+    "records",
+    "vault",
+    "local-first",
+    "indexeddb",
+    "wikilinks",
+    "sealed-records",
+    "lan-sync",
+    "pure-domain",
+    "offline",
+    "export"
+  ],
+  "source_repos": [
+    "NIDHI"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-11-30",
+  "source_snapshot": {
+    "NIDHI": "90e83af0176b32f6cf0f13eb877cd00846fe159f"
+  }
+}

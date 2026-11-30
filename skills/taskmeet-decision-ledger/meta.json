@@ -1,0 +1,25 @@
+{
+  "id": "taskmeet-decision-ledger",
+  "name": "TaskMeet — the decision ledger",
+  "category": "notes-knowledge",
+  "description": "Turn a meeting note into a numbered decision ledger — capture to an inbox, a phrase-matching lens proposes decisions and actions, every decision keeps the follow-ups that hold it up, its supersession chain and a check-in health, and the vault exports as Markdown, CSV, ICS or JSON. Use when building a private decision log, a meeting-to-action tool, or any offline app whose unit is a recorded decision rather than a note.",
+  "tags": [
+    "decisions",
+    "meeting-notes",
+    "follow-ups",
+    "offline",
+    "local-first",
+    "vanilla-js",
+    "pwa",
+    "undo",
+    "indexeddb"
+  ],
+  "source_repos": [
+    "TaskMeet"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-11-30",
+  "source_snapshot": {
+    "TaskMeet": "7220020966de822c6cba9054d2f5ca62617f9b16"
+  }
+}

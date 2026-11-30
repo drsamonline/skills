@@ -1,0 +1,26 @@
+{
+  "id": "smlz-browser-archive-tool",
+  "name": "smlz — the browser archive front door",
+  "category": "web-app-patterns",
+  "description": "Pack and unpack ordinary archives in a browser tab — ZIP and TAR write, TAR.GZ, GZIP and DEFLATE, format detection by magic bytes, CRC-32 verification and a SHA-256 manifest — on the platform's CompressionStream, with no upload, no server and no network at run time. Use when a page must read or write archives without an install, or when a browser tool has to say which container it cannot open and where to take it.",
+  "tags": [
+    "zip",
+    "tar",
+    "gzip",
+    "compression-streams",
+    "browser",
+    "offline",
+    "crc32",
+    "sha256",
+    "magic-bytes",
+    "no-upload"
+  ],
+  "source_repos": [
+    "smlz"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-11-30",
+  "source_snapshot": {
+    "smlz": "25e4ec6d07507ef16c5e08a975747cd4162256cd"
+  }
+}

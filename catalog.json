@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28",
-  "count": 1604,
+  "generated": "2026-11-30",
+  "count": 1610,
   "categories": [
     "web-app-patterns",
     "android-packaging",
@@ -38071,6 +38071,161 @@
       "updated": "2026-11-28",
       "source_snapshot": {
         "ntet-homoeopathy-cbt": "5a5cf54250288c994f9f2971b5c87c528a037ed5"
+      }
+    },
+    {
+      "id": "a2z-chce-archive-reader",
+      "name": "a2z — the CHCE reader in the browser",
+      "category": "web-app-patterns",
+      "description": "Read a ziptastic CHCE v8 `.dr` archive in the browser without decoding a payload — parse the header, walk the block offset table, verify every size and SHA-256 field, and report the ratio a user cares about, while saying plainly that decoding still needs the native engine. Use when a static page must inspect a compressed container it cannot decompress, or when a tool has to prove what it did and did not verify.",
+      "tags": [
+        "chce",
+        "ziptastic",
+        "binary-format",
+        "browser",
+        "verification",
+        "compression-streams",
+        "fflate",
+        "worker",
+        "offline"
+      ],
+      "source_repos": [
+        "a2z",
+        "ziptastic"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "source_snapshot": {
+        "a2z": "974e1379ac5721972c8d783ba81dbeb6a48f2f67",
+        "ziptastic": "0d01e6d75a5a709867b5e3be4f3204983dd0aaf4"
+      }
+    },
+    {
+      "id": "abhilekh-nabh-accreditation-docs",
+      "name": "Abhilekh — NABH accreditation documents",
+      "category": "health-tools",
+      "description": "Offline, print-ready accreditation documents for Indian hospitals — NABH 6th Edition, SHCO 3rd Edition and AYUSH 1st Edition — with the standards held as swappable JSON data packs, a hand-written A4 paginator that gives running headers and \"Page X of Y\", and a SHA-256 hash-chained audit log described as tamper-evident rather than immutable. Use when building compliance paperwork that has to print correctly on a hospital PC with no internet.",
+      "tags": [
+        "nabh",
+        "accreditation",
+        "hospital",
+        "print",
+        "a4-pagination",
+        "indexeddb",
+        "audit-chain",
+        "sha256",
+        "offline",
+        "file-protocol"
+      ],
+      "source_repos": [
+        "abhilekh"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "source_snapshot": {
+        "abhilekh": "d433900cfa31492aeea9e341e307cb6dd62b2339"
+      }
+    },
+    {
+      "id": "mychrome-portable-browser-launcher",
+      "name": "MyBrowser — portable browser launcher",
+      "category": "windows-desktop",
+      "description": "A portable Windows browser launcher written in AutoIt — resolve a browser version from its own feed, download it in segments with resume, test the package with 7z, extract and normalise whatever shape the vendor shipped, verify the executable exists, then swap it into place beside the launcher. No installer, no registry, no admin rights; delete the folder to uninstall. Use when a Windows app has to fetch and run a browser without touching the machine it runs on.",
+      "tags": [
+        "windows",
+        "portable",
+        "autoit",
+        "browser",
+        "chrome-for-testing",
+        "7zip",
+        "self-update",
+        "no-registry",
+        "segmented-download"
+      ],
+      "source_repos": [
+        "MyChrome"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "source_snapshot": {
+        "MyChrome": "58cf5a710f81e52f65dece28b1f671488ea368d9"
+      }
+    },
+    {
+      "id": "nidhi-private-record-vault",
+      "name": "NIDHI — the private record vault",
+      "category": "notes-knowledge",
+      "description": "A private record vault in the browser — records with folders, tags and [[links]] between them, sealed records encrypted with the fleet's crypto-kit envelope, offline search, and optional sync between two devices on your own Wi-Fi. The domain layer is pure functions over plain objects, so every rule is testable in Node with no browser, no storage and no server. Use when building a local-first notes or records store where the data has to stay a plain JSON object the user can export.",
+      "tags": [
+        "records",
+        "vault",
+        "local-first",
+        "indexeddb",
+        "wikilinks",
+        "sealed-records",
+        "lan-sync",
+        "pure-domain",
+        "offline",
+        "export"
+      ],
+      "source_repos": [
+        "NIDHI"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "source_snapshot": {
+        "NIDHI": "90e83af0176b32f6cf0f13eb877cd00846fe159f"
+      }
+    },
+    {
+      "id": "smlz-browser-archive-tool",
+      "name": "smlz — the browser archive front door",
+      "category": "web-app-patterns",
+      "description": "Pack and unpack ordinary archives in a browser tab — ZIP and TAR write, TAR.GZ, GZIP and DEFLATE, format detection by magic bytes, CRC-32 verification and a SHA-256 manifest — on the platform's CompressionStream, with no upload, no server and no network at run time. Use when a page must read or write archives without an install, or when a browser tool has to say which container it cannot open and where to take it.",
+      "tags": [
+        "zip",
+        "tar",
+        "gzip",
+        "compression-streams",
+        "browser",
+        "offline",
+        "crc32",
+        "sha256",
+        "magic-bytes",
+        "no-upload"
+      ],
+      "source_repos": [
+        "smlz"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "source_snapshot": {
+        "smlz": "25e4ec6d07507ef16c5e08a975747cd4162256cd"
+      }
+    },
+    {
+      "id": "taskmeet-decision-ledger",
+      "name": "TaskMeet — the decision ledger",
+      "category": "notes-knowledge",
+      "description": "Turn a meeting note into a numbered decision ledger — capture to an inbox, a phrase-matching lens proposes decisions and actions, every decision keeps the follow-ups that hold it up, its supersession chain and a check-in health, and the vault exports as Markdown, CSV, ICS or JSON. Use when building a private decision log, a meeting-to-action tool, or any offline app whose unit is a recorded decision rather than a note.",
+      "tags": [
+        "decisions",
+        "meeting-notes",
+        "follow-ups",
+        "offline",
+        "local-first",
+        "vanilla-js",
+        "pwa",
+        "undo",
+        "indexeddb"
+      ],
+      "source_repos": [
+        "TaskMeet"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "source_snapshot": {
+        "TaskMeet": "7220020966de822c6cba9054d2f5ca62617f9b16"
       }
     }
   ]

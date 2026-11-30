@@ -1,0 +1,25 @@
+{
+  "id": "mychrome-portable-browser-launcher",
+  "name": "MyBrowser — portable browser launcher",
+  "category": "windows-desktop",
+  "description": "A portable Windows browser launcher written in AutoIt — resolve a browser version from its own feed, download it in segments with resume, test the package with 7z, extract and normalise whatever shape the vendor shipped, verify the executable exists, then swap it into place beside the launcher. No installer, no registry, no admin rights; delete the folder to uninstall. Use when a Windows app has to fetch and run a browser without touching the machine it runs on.",
+  "tags": [
+    "windows",
+    "portable",
+    "autoit",
+    "browser",
+    "chrome-for-testing",
+    "7zip",
+    "self-update",
+    "no-registry",
+    "segmented-download"
+  ],
+  "source_repos": [
+    "MyChrome"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-11-30",
+  "source_snapshot": {
+    "MyChrome": "58cf5a710f81e52f65dece28b1f671488ea368d9"
+  }
+}

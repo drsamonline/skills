@@ -1,0 +1,26 @@
+{
+  "id": "abhilekh-nabh-accreditation-docs",
+  "name": "Abhilekh — NABH accreditation documents",
+  "category": "health-tools",
+  "description": "Offline, print-ready accreditation documents for Indian hospitals — NABH 6th Edition, SHCO 3rd Edition and AYUSH 1st Edition — with the standards held as swappable JSON data packs, a hand-written A4 paginator that gives running headers and \"Page X of Y\", and a SHA-256 hash-chained audit log described as tamper-evident rather than immutable. Use when building compliance paperwork that has to print correctly on a hospital PC with no internet.",
+  "tags": [
+    "nabh",
+    "accreditation",
+    "hospital",
+    "print",
+    "a4-pagination",
+    "indexeddb",
+    "audit-chain",
+    "sha256",
+    "offline",
+    "file-protocol"
+  ],
+  "source_repos": [
+    "abhilekh"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-11-30",
+  "source_snapshot": {
+    "abhilekh": "d433900cfa31492aeea9e341e307cb6dd62b2339"
+  }
+}
