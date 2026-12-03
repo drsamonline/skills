@@ -1,5 +1,10 @@
 # skills
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="skills — Reusable, machine-consumable skills extracted from every drsamonline project — a categorised, self-updating catalogue." width="100%">
+</p>
+<!-- visual:end -->
 
 ![Screenshot](docs/shot.png)
 **A machine-consumable knowledge base of the working methods behind the drsamonline projects.**
@@ -11,7 +16,6 @@
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-2e7d32?style=flat-square)](LICENSE)
 
 **Landing page:** <https://drsamonline.github.io/skills/> &nbsp;·&nbsp; **All projects:** <https://drsamonline.github.io/>
-
 
 This repository is a **machine-consumable knowledge base**. Each of the
 projects under [`drsamonline`](https://github.com/drsamonline) has its working
