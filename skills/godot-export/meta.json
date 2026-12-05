@@ -1,22 +1,23 @@
 {
   "id": "godot-export",
-  "name": "godot export",
+  "name": "Godot Export & Builds (4.x)",
   "category": "game-dev",
-  "description": "Turn a project into runnable platform builds via export presets and the command line, and handle the web/dedicated-server gotchas. Targets Godot 4.7.",
+  "description": "Exports Godot 4.7 projects: templates, export_presets.cfg for desktop, Web and Android, command-line exports and web COOP/COEP headers. Use on \"No export template found\", a blank web build, a SharedArrayBuffer error or files missing after export. Not for tests in CI (`godot-gdscript-headless-testing`), store uploads (`steam-publish`, `itch-publish`) or netcode (`godot-multiplayer`).",
   "tags": [
     "godot",
-    "export"
+    "export",
+    "game-dev"
   ],
   "source_repos": [],
-  "version": "1.0.0",
-  "updated": "2026-10-29",
+  "version": "2.0.0",
+  "updated": "2026-12-05",
   "source_snapshot": {},
   "license": "Apache-2.0",
   "origin": "third-party",
   "upstream": {
     "repo": "gamedev-skills/awesome-gamedev-agent-skills",
     "path": "skills/godot/godot-export/SKILL.md",
-    "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+    "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
   },
-  "description_source": "derived-from-body"
+  "description_source": "upstream"
 }

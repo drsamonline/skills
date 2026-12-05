@@ -1,22 +1,24 @@
 {
   "id": "shader-programming",
-  "name": "shader programming",
+  "name": "Shader programming (cross-engine)",
   "category": "game-dev",
-  "description": "Shaders are small programs that run per vertex and per pixel on the GPU. The concepts — the pipeline, coordinate spaces, UVs, and how common effects are built — port across engines; only the language dialect and built-in variable names change. This skill teaches those portable fundamentals in GLSL with HLSL equivalents; use godot-shaders (or Unity/Unreal material docs) for the exact engine syntax ",
+  "description": "Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel rim and post effects work, and porting GLSL to HLSL. Use when the math of an effect is the question, or for specks or mobile shimmer. To write a shader in one engine, its skill alone is enough (`godot-shaders`, `threejs-materials-lighting`, `pixijs-rendering`). Not for particles (`unreal-niagara`).",
   "tags": [
+    "discipline",
     "shader",
-    "programming"
+    "programming",
+    "game-dev"
   ],
   "source_repos": [],
-  "version": "1.0.0",
-  "updated": "2026-10-29",
+  "version": "2.0.0",
+  "updated": "2026-12-05",
   "source_snapshot": {},
   "license": "Apache-2.0",
   "origin": "third-party",
   "upstream": {
     "repo": "gamedev-skills/awesome-gamedev-agent-skills",
     "path": "skills/disciplines/shader-programming/SKILL.md",
-    "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+    "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
   },
-  "description_source": "derived-from-body"
+  "description_source": "upstream"
 }

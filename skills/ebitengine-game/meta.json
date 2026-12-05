@@ -1,22 +1,23 @@
 {
   "id": "ebitengine-game",
-  "name": "ebitengine game",
+  "name": "Ebitengine game",
   "category": "game-dev",
-  "description": "Deliver a game that is understandable, responsive and complete at the requested scope. One request can include several internal build/play/refine passes. A scaffold, successful build or attractive screenshot alone is not a finished game. For a focused fix, preserve the project's design and limit the workflow to the affected behavior.",
+  "description": "Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry loop, input, pixel-art scaling, text, audio and desktop, WASM or mobile builds. Use when go.mod requires ebiten/v2 or the user wants a game in Go, or on blurry pixel art, missed key presses or stutter. Not for engine patches; pair with `game-feel`, `game-ui-ux` or a genre skill for design.",
   "tags": [
     "ebitengine",
-    "game"
+    "game",
+    "game-dev"
   ],
   "source_repos": [],
-  "version": "1.0.0",
-  "updated": "2026-10-29",
+  "version": "2.0.0",
+  "updated": "2026-12-05",
   "source_snapshot": {},
   "license": "Apache-2.0",
   "origin": "third-party",
   "upstream": {
     "repo": "gamedev-skills/awesome-gamedev-agent-skills",
     "path": "skills/ebitengine/ebitengine-game/SKILL.md",
-    "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+    "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
   },
-  "description_source": "derived-from-body"
+  "description_source": "upstream"
 }

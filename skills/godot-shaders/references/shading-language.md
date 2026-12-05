@@ -2,6 +2,10 @@
 
 Depth companion to `godot-shaders`. The language is GLSL-like with engine built-ins.
 
+Contents: shader types and processor functions · common built-ins · uniform hints ·
+render modes · varying · vertex() displacement · custom light() · 2D normal maps ·
+visual shaders · performance notes
+
 ## Shader types and processor functions
 
 | `shader_type` | Used by | Main functions | Key output writes |
@@ -11,6 +15,7 @@ Depth companion to `godot-shaders`. The language is GLSL-like with engine built-
 | `particles` | `GPUParticles` process | `start`, `process` | `VELOCITY`, `TRANSFORM`, `COLOR` |
 | `sky` | `Sky` material | `sky` | `COLOR` |
 | `fog` | `FogVolume` | `fog` | `DENSITY`, `ALBEDO`, `EMISSION` |
+| `texture_blit` | `DrawableTexture2D` (4.7+) | `blit` | `COLOR0`–`COLOR3` |
 
 ## Common built-ins
 
@@ -79,9 +84,15 @@ void vertex() {
 void light() {
     float ndl = dot(NORMAL, LIGHT);
     float ramp = step(0.0, ndl);                 // hard two-tone
-    DIFFUSE_LIGHT += ALBEDO * LIGHT_COLOR.rgb * ramp * ATTENUATION;
+    // LIGHT_COLOR already includes energy * PI, and Godot multiplies
+    // DIFFUSE_LIGHT by ALBEDO after light(), so leave ALBEDO out here.
+    DIFFUSE_LIGHT += LIGHT_COLOR / PI * ramp * ATTENUATION;
 }
 ```
+
+For `AreaLight3D` (new in 4.7), branch on `LIGHT_IS_AREA` and add
+`LIGHT_AREA_DIFFUSE_MULTIPLIER * ATTENUATION * LIGHT_COLOR` instead, as the official example
+does.
 
 ## 2D normal maps
 

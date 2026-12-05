@@ -1,22 +1,24 @@
 {
   "id": "phaser-core",
-  "name": "phaser core",
+  "name": "Phaser 4 core",
   "category": "game-dev",
-  "description": "Set up the foundation of a Phaser game: the Game config, the Scene lifecycle, asset loading, cameras, and passing data between scenes. Targets Phaser 4.2 for new projects; keep an existing Phaser 3.90 project on its pinned major unless the user explicitly asks for a migration.",
+  "description": "Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the loader, scene transitions and Phaser 3 to 4 migration. Use when code imports phaser, or on a black screen, assets undefined in create, or a HUD scene behind the game. Not for colliders (`phaser-arcade-physics`), HUD layout (`game-ui-ux`) or PixiJS (`pixijs-rendering`).",
   "tags": [
+    "web",
     "phaser",
-    "core"
+    "core",
+    "game-dev"
   ],
   "source_repos": [],
-  "version": "1.0.0",
-  "updated": "2026-10-29",
+  "version": "2.0.0",
+  "updated": "2026-12-05",
   "source_snapshot": {},
   "license": "Apache-2.0",
   "origin": "third-party",
   "upstream": {
     "repo": "gamedev-skills/awesome-gamedev-agent-skills",
     "path": "skills/web-engines/phaser-core/SKILL.md",
-    "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+    "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
   },
-  "description_source": "derived-from-body"
+  "description_source": "upstream"
 }

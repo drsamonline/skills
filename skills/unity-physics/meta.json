@@ -1,22 +1,23 @@
 {
   "id": "unity-physics",
-  "name": "unity physics",
+  "name": "Unity Physics (3D PhysX and 2D)",
   "category": "game-dev",
-  "description": "Make objects move, collide, and detect each other with Unity 6.3 LTS's built-in 3D physics (PhysX). Get the FixedUpdate discipline, trigger-vs-collision rules, and collision layers right. Targets Unity 6.3 LTS (6000.3).",
+  "description": "Unity 6.3 LTS physics in 3D and 2D: Rigidbody and Rigidbody2D, forces and linearVelocity, the layer collision matrix and raycasts. Use when an object falls through the floor, OnTriggerEnter never fires, or a ground ray hits the player. Not for engine-neutral tunnelling tuning (`physics-tuning`), tilemap colliders (`unity-tilemap-2d`) or NavMesh (`unity-navmesh`).",
   "tags": [
     "unity",
-    "physics"
+    "physics",
+    "game-dev"
   ],
   "source_repos": [],
-  "version": "1.0.0",
-  "updated": "2026-10-29",
+  "version": "2.0.0",
+  "updated": "2026-12-05",
   "source_snapshot": {},
   "license": "Apache-2.0",
   "origin": "third-party",
   "upstream": {
     "repo": "gamedev-skills/awesome-gamedev-agent-skills",
     "path": "skills/unity/unity-physics/SKILL.md",
-    "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+    "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
   },
-  "description_source": "derived-from-body"
+  "description_source": "upstream"
 }

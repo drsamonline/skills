@@ -1,0 +1,27 @@
+{
+  "id": "game-performance-optimization",
+  "name": "Performance optimization",
+  "category": "game-dev",
+  "description": "Finds and fixes game frame-rate problems by measurement in Godot, Unity, Unreal or Roblox: CPU- vs GPU-bound, then the biggest fix (draw calls, pooling, GC spikes). Use for low FPS, stutter, a first-use hitch, or requests to optimize or profile. Not for build size (`unity-build-size`), physics jitter (`physics-tuning`) or network lag (`roblox-networking`, `godot-multiplayer`).",
+  "tags": [
+    "discipline",
+    "game",
+    "performance",
+    "optimization",
+    "game-dev"
+  ],
+  "source_repos": [],
+  "version": "2.0.0",
+  "updated": "2026-12-05",
+  "source_snapshot": {},
+  "license": "Apache-2.0",
+  "origin": "third-party",
+  "upstream": {
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "path": "skills/disciplines/performance-optimization/SKILL.md",
+    "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
+  },
+  "description_source": "upstream",
+  "imported_as": "game-performance-optimization",
+  "upstream_name": "performance-optimization"
+}

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30",
-  "count": 1610,
+  "generated": "2026-12-05",
+  "count": 1614,
   "categories": [
     "web-app-patterns",
     "android-packaging",
@@ -10361,7 +10361,8 @@
       "variants": [
         {
           "repo": "gamedev-skills__awesome-gamedev-agent-skills",
-          "path": "skills/disciplines/performance-optimization/SKILL.md"
+          "path": "skills/disciplines/performance-optimization/SKILL.md",
+          "imported_as": "game-performance-optimization"
         }
       ]
     },
@@ -14624,26 +14625,29 @@
     },
     {
       "id": "ai-behavior-trees-utility-ai",
-      "name": "ai behavior trees utility ai",
+      "name": "Behavior trees and Utility AI",
       "category": "game-dev",
-      "description": "Two complementary ways to structure NPC decision-making, plus how to combine them. A behavior tree (BT) expresses structured, prioritized, reactive logic as a tree that is \"ticked\" each step. Utility AI answers \"how much do I want each option right now?\" by scoring actions with normalized curves and picking the best. Ship believable agents by using a BT for structure and Utility AI where graded tr",
+      "description": "Engine-neutral behavior tree and utility AI code for NPCs in any language: Blackboard, reactive composites, decorators and response-curve scoring. Use when an enemy keeps chasing after losing sight, restarts its action every frame or flip-flops between choices. Not for FSMs, steering or pathfinding (`game-ai`) or Unreal BT, EQS and StateTree (`unreal-behavior-trees`).",
       "tags": [
+        "discipline",
+        "ai",
         "behavior",
         "trees",
-        "utility"
+        "utility",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/disciplines/ai-behavior-trees-utility-ai/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "ai-cold-outreach",
@@ -15653,25 +15657,27 @@
     },
     {
       "id": "audio-design",
-      "name": "audio design",
+      "name": "Audio design",
       "category": "game-dev",
-      "description": "Game audio is a mixing graph plus a music system. Route every sound through a small set of buses so you can balance and process groups; make music react to play through layering and re-sequencing rather than looping one track. This skill teaches the portable practice; bind it to godot-audio, Unity's AudioMixer, or middleware (FMOD/Wwise) for concrete APIs.",
+      "description": "Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under dialogue, adaptive music and SFX variation, with Godot, Unity and FMOD/Wwise mappings. Use when mixing a game, making music react to combat, fixing repetitive footsteps or beat sync, or a mix that clips or pumps. Not for the Godot audio API (`godot-audio`).",
       "tags": [
+        "discipline",
         "audio",
-        "design"
+        "design",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/disciplines/audio-design/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "audit-flow",
@@ -15993,25 +15999,27 @@
     },
     {
       "id": "bevy-ecs",
-      "name": "bevy ecs",
+      "name": "Bevy ECS",
       "category": "game-dev",
-      "description": "Structure a Bevy game in Rust around the Entity Component System: the App and plugins, components and resources, systems with queries, scheduling, and frame-rate-independent updates. New examples target Bevy 0.20. If the project already pins another release, keep that release and use its matching migration guide.",
+      "description": "Builds and debugs Bevy 0.20 games in Rust: components, Query and Commands systems, schedules, States, observers and headless tests. Use when Cargo.toml depends on bevy, on a B0001 query-conflict panic, or pre-0.20 code (EventReader, SpriteBundle). Not for engine-neutral AI, generation, physics or shaders (`game-ai`, `procedural-gen`, `physics-tuning`, `shader-programming`).",
       "tags": [
+        "other-engine",
         "bevy",
-        "ecs"
+        "ecs",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/other-engines/bevy-ecs/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "brand",
@@ -16338,25 +16346,27 @@
     },
     {
       "id": "camera-systems",
-      "name": "camera systems",
+      "name": "Camera systems",
       "category": "game-dev",
-      "description": "The camera is the player's window; bad camera work makes a good game feel awful. This skill covers the engine-neutral camera techniques — smooth follow, deadzones, look-ahead, bounds clamping, third-person orbit with collision, first-person look, and multi-target framing — and maps them onto each engine's camera node or rig.",
+      "description": "Builds and tunes game cameras, engine-neutral with Godot and Cinemachine 3 mappings: 2D follow with deadzone and look-ahead, third-person orbit, first-person look and split-screen. Use when the camera lags, jitters while following, shows past the level edge, clips through walls or changes with frame rate. Not for shake (`game-feel`) or physics timestep jitter (`physics-tuning`).",
       "tags": [
+        "discipline",
         "camera",
-        "systems"
+        "systems",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/disciplines/camera-systems/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "capybara-skill",
@@ -16382,25 +16392,27 @@
     },
     {
       "id": "card-game",
-      "name": "card game",
+      "name": "Card game",
       "category": "game-dev",
-      "description": "A playbook for card games — card data, the deck/hand/discard zones, the turn structure, and how card effects resolve. This is a compositional skill: it models cards as data and wires them to UI. It does not re-teach data assets or UI nodes; it defines the zone model, the draw machinery, and the effect-resolution rules that keep a card game correct and bug-free.",
+      "description": "Designs card games and deckbuilders in any engine: cards as data with one effect interpreter, deck zones, a trigger stack and seeded shuffles. Use for a Slay the Spire- or Balatro-like or a TCG, or cards that duplicate or streaky shuffles. Pair with the engine skill for card data and hand UI (`godot-resources`, `godot-ui-control`, `unity-scriptableobjects`). Not for grid crawlers (`roguelike`).",
       "tags": [
+        "genre",
         "card",
-        "game"
+        "game",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/genres/card-game/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "cardputer-buddy",
@@ -17733,25 +17745,28 @@
     },
     {
       "id": "create-game-assets",
-      "name": "create game assets",
+      "name": "Create Game Assets",
       "category": "game-dev",
-      "description": "Plan, generate, source, normalize, and validate cohesive visual game assets. Use for art direction, style bibles, sprites, tilesets, backgrounds, UI art, icons, textures, concept art, or 3D asset briefs.",
+      "description": "Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel art, tilesets, icons and textures, with QA and licence records. Use when making or AI-generating game art, fixing fake transparency, or checking Steam AI disclosure. Not for engine import (`godot-tilemap`, `godot-animation`, `unity-tilemap-2d`), UI layout (`game-ui-ux`) or sound (`audio-design`).",
       "tags": [
+        "discipline",
         "create",
         "game",
-        "assets"
+        "assets",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/disciplines/create-game-assets/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
-      }
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
+      },
+      "description_source": "upstream"
     },
     {
       "id": "create-rfc",
@@ -18163,25 +18178,27 @@
     },
     {
       "id": "defold-core",
-      "name": "defold core",
+      "name": "Defold Core",
       "category": "game-dev",
-      "description": "Structure, wire and verify a Defold game: editor resource files, the Lua script lifecycle, addressing and messages, runtime spawning and world loading, and a Bob build-and-run check. Examples target Defold 1.14.0; they were built with Bob 1.14.0 and run on the 1.14.0 headless engine. An existing project keeps its Defold version (see Version(#version)).",
+      "description": "Builds and debugs Defold 1.14 games in Lua: collections, game objects, input focus, msg.post messaging, factories, collection proxies and Bob builds. Use for .collection or .script files, on_input never firing, a proxy that never loads, or \"could not be found when dispatching message\". Not for LÖVE (`love2d-core`), HUD rules (`game-ui-ux`) or physics feel (`physics-tuning`).",
       "tags": [
+        "other-engine",
         "defold",
-        "core"
+        "core",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/other-engines/defold-core/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "dembrandt",
@@ -18396,25 +18413,27 @@
     },
     {
       "id": "dialogue-systems",
-      "name": "dialogue systems",
+      "name": "Dialogue systems",
       "category": "game-dev",
-      "description": "Model conversations as a graph: nodes hold lines, choices branch the flow, conditions gate options, and variables remember what the player did. The first real decision is build vs. buy — adopt a proven authoring tool (Ink or Yarn Spinner) or write a small data-driven runner. This skill owns both Ink and Yarn; the visual-novel and rpg genres consume it.",
+      "description": "Builds engine-neutral branching dialogue with Ink, Yarn Spinner or a small JSON graph runner: lines, choices, conditions, variables and localization IDs. Use for NPC conversations, dialogue trees, barks, .ink or .yarn files, or dialogue that dead-ends. Not for visual-novel backlog and skip (`visual-novel`), quests (`rpg`) or text box widgets (`godot-ui-control`, `game-ui-ux`).",
       "tags": [
+        "discipline",
         "dialogue",
-        "systems"
+        "systems",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/disciplines/dialogue-systems/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "director-readiness-advisor",
@@ -18698,25 +18717,26 @@
     },
     {
       "id": "ebitengine-game",
-      "name": "ebitengine game",
+      "name": "Ebitengine game",
       "category": "game-dev",
-      "description": "Deliver a game that is understandable, responsive and complete at the requested scope. One request can include several internal build/play/refine passes. A scaffold, successful build or attractive screenshot alone is not a finished game. For a focused fix, preserve the project's design and limit the workflow to the affected behavior.",
+      "description": "Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry loop, input, pixel-art scaling, text, audio and desktop, WASM or mobile builds. Use when go.mod requires ebiten/v2 or the user wants a game in Go, or on blurry pixel art, missed key presses or stutter. Not for engine patches; pair with `game-feel`, `game-ui-ux` or a genre skill for design.",
       "tags": [
         "ebitengine",
-        "game"
+        "game",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/ebitengine/ebitengine-game/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "ecommerce-listing",
@@ -19872,25 +19892,27 @@
     },
     {
       "id": "fps-shooter",
-      "name": "fps shooter",
+      "name": "FPS shooter",
       "category": "game-dev",
-      "description": "A playbook for first-person shooters — the look/move controller, the shooting model, weapon feel, and combat. This is a compositional skill: it wires a 3D controller, input, and AI into a shooter. It does not re-teach 3D nodes or raycasts; it defines the shooting model and the feel knobs (TTK, recoil, spread) that decide whether the guns feel good.",
+      "description": "Designs first-person shooter combat in any engine: hitscan vs projectiles, time-to-kill, damage falloff, recoil patterns, ADS sensitivity and lag-compensated hits. Use for a Doom- or Counter-Strike-like, or guns that feel weak or shots that do not register. Not for the camera rig (`camera-systems`), shake and hit-stop (`game-feel`) or raycast APIs (`godot-physics`, `unity-physics`).",
       "tags": [
+        "genre",
         "fps",
-        "shooter"
+        "shooter",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/genres/fps-shooter/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "fractal",
@@ -19978,89 +20000,100 @@
     },
     {
       "id": "game-ai",
-      "name": "game ai",
+      "name": "Game AI architecture",
       "category": "game-dev",
-      "description": "Build believable NPC behavior from three separable layers: decide (what to do), steer (how to move there), and path (how to route around the map). Keep them decoupled — a behavior tree picks a target, the pathfinder produces waypoints, steering follows them. This skill teaches the engine-neutral algorithms; bind them to your engine via the related skills below.",
+      "description": "Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, steering and A* pathfinding. Use for patrol and chase, \"find a path to the player\", agents stuck on corners or AI that sees through walls. Not for BT or utility code (`ai-behavior-trees-utility-ai`), Unreal AI (`unreal-behavior-trees`) or Unity NavMesh (`unity-navmesh`).",
       "tags": [
-        "game"
+        "discipline",
+        "game",
+        "ai",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/disciplines/game-ai/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "game-feel",
-      "name": "game feel",
+      "name": "Game feel (juice)",
       "category": "game-dev",
-      "description": "The difference between a mechanic that works and one that feels good is feedback: the layered, slightly-exaggerated response an action provokes. This skill covers the engine- neutral techniques — screen shake, hit-stop, easing, squash & stretch, knockback, and stacked feedback — and tells you how to apply them without burying the underlying simulation. It adds polish on top of an existing mechanic",
+      "description": "Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased tweens, squash and stretch, and knockback. Use when the game feels flat, weightless or not punchy, or hits and jumps should feel satisfying. Not for coyote time (`platformer`), input buffering (`input-systems`), camera follow (`camera-systems`) or HUD layout (`game-ui-ux`).",
       "tags": [
+        "discipline",
         "game",
-        "feel"
+        "feel",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/disciplines/game-feel/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "game-jam",
-      "name": "game jam",
+      "name": "Game Jam",
       "category": "game-dev",
-      "description": "Turn a theme and a fixed deadline into a finished, submitted game. This is a planning and scope-control playbook, not engine code: the win condition is something submitted and playable, not the game you imagined.",
+      "description": "Plans and ships a game jam entry against a fixed deadline: reads the jam rules, scopes to the clock, keeps a cut list and checks the build before submitting. Use for Ludum Dare, GMTK, Global Game Jam or any itch.io jam, a 48-hour game, or \"we're behind, what do we cut\". Not for untimed experiments (`prototype-fast`) or upload commands (`itch-publish`).",
       "tags": [
+        "workflow",
         "game",
-        "jam"
+        "jam",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/workflows/game-jam/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "game-ui-ux",
-      "name": "game ui ux",
+      "name": "Game UI/UX",
       "category": "game-dev",
-      "description": "Build HUDs and menus that stay correct on a phone, an ultrawide monitor, and a TV across a gamepad and a mouse. This skill owns the engine-neutral UI architecture — responsive layout, scaling, focus navigation, screen flow, and how UI talks to game state — and defers the concrete widget API to the engine UI skill.",
+      "description": "Engine-neutral design rules for game HUDs and menus: anchors and containers, scaling, safe areas, gamepad focus, HUDs driven by events instead of polling, and accessibility minimums. Use for menus, health bars or inventory screens that break on ultrawide or phones. Pair with `godot-ui-control` or `roblox-ui`. Not for button juice (`game-feel`) or rebinding (`input-systems`).",
       "tags": [
-        "game"
+        "discipline",
+        "game",
+        "ui",
+        "ux",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/disciplines/game-ui-ux/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "gauge-skill",
@@ -20280,359 +20313,378 @@
     },
     {
       "id": "godot-2d-movement",
-      "name": "godot 2d movement",
+      "name": "Godot 2D Movement (4.x)",
       "category": "game-dev",
-      "description": "Build responsive 2D character controllers with CharacterBody2D and the argument-less moveandslide(). Targets Godot 4.7.",
+      "description": "Godot 4.7 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction motion, slopes and one-way platforms, with a headless landing test. Use when a 2D controller will not move, falls through the floor or is_on_floor() is always false. Not for coyote time and jump feel (`platformer`), RigidBody2D, raycasts or 3D (`godot-physics`) or tile levels (`godot-tilemap`).",
       "tags": [
         "godot",
-        "movement"
+        "2d",
+        "movement",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/godot/godot-2d-movement/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "godot-3d-essentials",
-      "name": "godot 3d essentials",
+      "name": "Godot 3D Essentials (4.x)",
       "category": "game-dev",
-      "description": "Assemble a working 3D scene: transforms, camera, lights, environment/post, materials, and GridMap blockouts. Targets Godot 4.7.",
+      "description": "Godot 4.7 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), StandardMaterial3D, GridMap and local vs global transforms, with a headless scene check. Use when a 3D scene renders black or washed out, a mesh is invisible, or a child rotates on the wrong axis. Not for spatial shaders (`godot-shaders`), bodies and raycasts (`godot-physics`) or camera feel (`camera-systems`).",
       "tags": [
         "godot",
-        "essentials"
+        "3d",
+        "essentials",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/godot/godot-3d-essentials/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "godot-animation",
-      "name": "godot animation",
+      "name": "Godot Animation (4.x)",
       "category": "game-dev",
-      "description": "Choose and drive the right animation tool: AnimationPlayer (clips), AnimationTree (blending/state machines), or Tween (short procedural moves). Targets Godot 4.7.",
+      "description": "Godot 4.7 animation APIs: AnimationPlayer, AnimationTree state machines, AnimatedSprite2D and create_tween() Tweens, with a headless state test. Use when travel() does nothing, an animation will not play, a tween snaps back or the log says \"Animation not found\". Not for easing choices (`game-feel`), sprite art (`create-game-assets`) or Unity (`unity-animation`).",
       "tags": [
         "godot",
-        "animation"
+        "animation",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/godot/godot-animation/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "godot-audio",
-      "name": "godot audio",
+      "name": "Godot Audio (4.x)",
       "category": "game-dev",
-      "description": "Play SFX and music, route them through buses, control volume in decibels, and time gameplay to the beat. Targets Godot 4.7.",
+      "description": "Godot 4.7 audio APIs: AudioStreamPlayer 2D and 3D, the bus layout, AudioServer volume and mute, polyphony, looping imports and playback position for beat sync. Use when wiring SFX, music or volume sliders in Godot, or a sound is silent, cut off, does not loop or ignores its bus. Not for engine-neutral mixing, ducking or adaptive music (`audio-design`).",
       "tags": [
         "godot",
-        "audio"
+        "audio",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/godot/godot-audio/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "godot-csharp",
-      "name": "godot csharp",
+      "name": "Godot C# / .NET (4.x)",
       "category": "game-dev",
-      "description": "Write Godot game code in C#: node subclasses, the engine lifecycle, exports, signals as events, and GDScript interop. Targets Godot 4.7 (.NET / C#) and .NET 8.",
+      "description": "C# and .NET in Godot 4.7: partial node classes, the PascalCase lifecycle, [Export] and [Signal], signals as C# events, the .csproj and calling GDScript. Use for .cs scripts in Godot, porting GDScript to C#, a failed build, or a failed web or Android export. Not for GDScript (`godot-gdscript`), Unity C# (`unity-csharp-scripting`) or export presets (`godot-export`).",
       "tags": [
         "godot",
-        "csharp"
+        "csharp",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/godot/godot-csharp/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "godot-export",
-      "name": "godot export",
+      "name": "Godot Export & Builds (4.x)",
       "category": "game-dev",
-      "description": "Turn a project into runnable platform builds via export presets and the command line, and handle the web/dedicated-server gotchas. Targets Godot 4.7.",
+      "description": "Exports Godot 4.7 projects: templates, export_presets.cfg for desktop, Web and Android, command-line exports and web COOP/COEP headers. Use on \"No export template found\", a blank web build, a SharedArrayBuffer error or files missing after export. Not for tests in CI (`godot-gdscript-headless-testing`), store uploads (`steam-publish`, `itch-publish`) or netcode (`godot-multiplayer`).",
       "tags": [
         "godot",
-        "export"
+        "export",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/godot/godot-export/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "godot-gdscript",
-      "name": "godot gdscript",
+      "name": "Godot GDScript (4.x)",
       "category": "game-dev",
-      "description": "Write correct, statically typed GDScript and use the node lifecycle and signal system the way the engine intends. Targets Godot 4.7 (GDScript 2.0).",
+      "description": "GDScript 2.0 for Godot 4.7: static typing, @export and @onready, await and coroutines, and porting 3.x code. Use for .gd parse errors (\"Cannot infer the type\"), a coroutine that never resumes, a null @onready variable or upgrade breakage. Not for signals (`godot-signals-groups`), scenes (`godot-nodes-scenes`), C# (`godot-csharp`) or CI tests (`godot-gdscript-headless-testing`).",
       "tags": [
         "godot",
-        "gdscript"
+        "gdscript",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/godot/godot-gdscript/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "godot-gdscript-headless-testing",
-      "name": "godot gdscript headless testing",
+      "name": "Godot GDScript headless testing (4.x)",
       "category": "game-dev",
-      "description": "Run GDScript tests from the command line, without the editor GUI, and get a real process exit code CI can act on. Targets Godot 4.7 headless CLI.",
+      "description": "Runs Godot 4.7 GDScript tests with godot --headless and a SceneTree runner that exits non-zero on failure, so CI can gate merges. Owns Godot tests in CI. Use for GitHub Actions jobs or a headless run that hangs or exits 0 despite SCRIPT ERROR lines. Not for export in CI (`godot-export`), GDScript language (`godot-gdscript`) or Unity tests (`unity-csharp-scripting`).",
       "tags": [
         "godot",
         "gdscript",
         "headless",
-        "testing"
+        "testing",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/godot/godot-gdscript-headless-testing/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "godot-multiplayer",
-      "name": "godot multiplayer",
+      "name": "Godot Multiplayer (4.x high-level)",
       "category": "game-dev",
-      "description": "Connect peers, call functions remotely with @rpc, assign authority, and replicate state with MultiplayerSpawner/MultiplayerSynchronizer. Targets Godot 4.7 (ENet). Treat all client input as untrusted; keep the server authoritative.",
+      "description": "Godot 4.7 high-level multiplayer: ENet host and join, @rpc with rpc_id(), MultiplayerSpawner and MultiplayerSynchronizer, with a two-instance headless test. Use for online or LAN co-op in Godot, or a rejected RPC, spawned nodes missing on clients, or state that does not sync. Not for Roblox (`roblox-networking`), server exports (`godot-export`) or local split-screen (`camera-systems`).",
       "tags": [
         "godot",
-        "multiplayer"
+        "multiplayer",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/godot/godot-multiplayer/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "godot-nodes-scenes",
-      "name": "godot nodes scenes",
+      "name": "Godot Nodes & Scenes (4.x)",
       "category": "game-dev",
-      "description": "Compose games from nodes and scenes, instance them at runtime, and access the tree without crashing on freed or missing nodes. Targets Godot 4.7.",
+      "description": "Godot 4.7 scene-tree structure: reusable .tscn scenes, instantiate(), autoloads and a checker for broken res:// paths and uids. Use when spawning bullets or enemies, or on \"Node not found\", \"previously freed instance\" or scenes broken after files moved, even if the user only says the project broke. Not for GDScript syntax (`godot-gdscript`) or signals (`godot-signals-groups`).",
       "tags": [
         "godot",
         "nodes",
-        "scenes"
+        "scenes",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/godot/godot-nodes-scenes/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "godot-physics",
-      "name": "godot physics",
+      "name": "Godot Physics (4.x, 2D + 3D)",
       "category": "game-dev",
-      "description": "Pick the right physics body, wire up collision layers/masks, detect overlaps, and cast rays. Concepts apply to both 2D and 3D (swap the 2D/3D suffix). Targets Godot 4.7. In 3D, projects created with Godot 4.6 or later run Jolt Physics by default; older projects keep GodotPhysics3D unless someone switched them. 2D always uses Godot's own 2D engine.",
+      "description": "Godot 4.7 physics API in 2D and 3D: body and Area types, collision_layer and mask bits, Area signals for hurtboxes, RayCast and space queries, and Jolt (3D default since 4.6). Use when objects pass through each other, body_entered never fires or a raycast hits itself. Not for engine-neutral jitter and tunnelling (`physics-tuning`) or CharacterBody movement (`godot-2d-movement`).",
       "tags": [
         "godot",
-        "physics"
+        "physics",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/godot/godot-physics/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "godot-resources",
-      "name": "godot resources",
+      "name": "Godot Resources (4.x)",
       "category": "game-dev",
-      "description": "Model game data as reusable, Inspector-editable Resource objects instead of hard-coded values, and load/save them as .tres/.res. Targets Godot 4.7.",
+      "description": "Godot 4.7 data-driven design with custom Resources: class_name and @export fields, .tres files, shared references vs duplicate_deep(), uids and threaded loading. Use for items, stats or enemy configs as data, or when editing one enemy changes every enemy or a .tres stops loading. Not for save slots (`save-systems`) or the C# version (`godot-csharp`).",
       "tags": [
         "godot",
-        "resources"
+        "resources",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/godot/godot-resources/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "godot-shaders",
-      "name": "godot shaders",
+      "name": "Godot Shaders (4.x)",
       "category": "game-dev",
-      "description": "Write canvasitem (2D) and spatial (3D) shaders in the Godot Shading Language, animate with TIME/UV, expose uniforms, and read the screen. Targets Godot 4.7.",
+      "description": "Godot 4.7 Shading Language syntax and pipeline: canvas_item, spatial and particle shaders, built-ins, ShaderMaterial wiring, a headless compile check and 3.x porting. Use for a .gdshader, a SHADER ERROR, shader parameters set from GDScript, or an effect that looks washed out or sorts wrong. Not for effect maths such as dissolve or outline (`shader-programming`).",
       "tags": [
         "godot",
-        "shaders"
+        "shaders",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/godot/godot-shaders/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "godot-signals-groups",
-      "name": "godot signals groups",
+      "name": "Godot Signals & Groups (4.x)",
       "category": "game-dev",
-      "description": "Decouple nodes with the observer pattern (signals) and act on many nodes at once (groups), instead of hard-coding references between scenes. Targets Godot 4.7.",
+      "description": "Godot 4.7 signals and node groups: typed signals, connect() with Callables, one-shot and deferred connections, event-bus autoloads and call_group broadcasts. Use when nodes must talk without hard references, a handler fires twice or never, or the log says \"already connected\". Not for GDScript syntax (`godot-gdscript`) or autoload setup (`godot-nodes-scenes`).",
       "tags": [
         "godot",
         "signals",
-        "groups"
+        "groups",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/godot/godot-signals-groups/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "godot-tilemap",
-      "name": "godot tilemap",
+      "name": "Godot TileMap (4.7 TileMapLayer)",
       "category": "game-dev",
-      "description": "Author tile-based levels with TileMapLayer + TileSet, add per-tile collision and custom data, autotile with terrains, and manipulate cells at runtime. Targets Godot 4.7, where TileMapLayer replaces the now-deprecated TileMap node.",
+      "description": "Godot 4.7 tile maps with TileMapLayer and TileSet: atlas sources, data layers, terrain autotiling and set_cell or local_to_map at runtime. Use for 2D tile levels in Godot, tiles with no collision, a click on the wrong cell or porting a deprecated TileMap. Not for Unity (`unity-tilemap-2d`), tile art (`create-game-assets`) or generation (`procedural-gen`).",
       "tags": [
         "godot",
-        "tilemap"
+        "tilemap",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/godot/godot-tilemap/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "godot-ui-control",
-      "name": "godot ui control",
+      "name": "Godot UI / Control nodes (4.x)",
       "category": "game-dev",
-      "description": "Lay out responsive UI with Control anchors and Container nodes, style it with a Theme, and make it navigable by keyboard and gamepad. Targets Godot 4.7.",
+      "description": "Godot 4.7 Control-node API for menus and HUDs: anchors, Containers, Theme and StyleBox, focus neighbours and stretch settings, with a headless layout check. Use when Godot UI overlaps or drifts on resize, buttons ignore the gamepad, or an invisible panel swallows clicks. Not for engine-neutral UI rules (`game-ui-ux`; load both) or rebinding (`input-systems`).",
       "tags": [
         "godot",
-        "control"
+        "ui",
+        "control",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/godot/godot-ui-control/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "goofish-item-detail",
@@ -22148,25 +22200,27 @@
     },
     {
       "id": "input-systems",
-      "name": "input systems",
+      "name": "Input systems",
       "category": "game-dev",
-      "description": "Never wire gameplay to raw keys. Map physical inputs (a key, a button, a touch) to named actions (jump, interact, move), and let gameplay read actions. That one indirection gives you rebinding, multi-device support, and accessibility almost for free. This skill is the engine-neutral architecture; bind it to unity-input-system, unreal-enhanced-input, or Godot's InputMap.",
+      "description": "Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, buffered presses and rebinding with conflict checks. Use for controller support or a rebind menu, or a drifting stick, WASD on AZERTY, or a dropped press. Not for coyote time (`platformer`) or Unity and Unreal input assets (`unity-input-system`, `unreal-enhanced-input`).",
       "tags": [
+        "discipline",
         "input",
-        "systems"
+        "systems",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/disciplines/input-systems/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "instagram-hashtag-posts",
@@ -22388,25 +22442,27 @@
     },
     {
       "id": "itch-publish",
-      "name": "itch publish",
+      "name": "itch.io Publish (butler)",
       "category": "game-dev",
-      "description": "Get a build onto an itch.io page and keep it updated. The page is created in the browser; all uploads go through butler, itch.io's command-line tool, with one command you'll use forever: butler push. butler diffs against the previous build and uploads only what changed. Deep CI/CD and flag detail lives in references/butler-ci.md.",
+      "description": "Publishes and updates games on itch.io with the butler CLI: butler push to user/game:channel, channel platform tags, HTML5 builds, --userversion and CI uploads. Use for \"upload to itch\", an HTML5 game that downloads instead of playing, a blank or 403 web build, or \"invalid target\". Not for Steam (`steam-publish`) or jam scope (`game-jam`).",
       "tags": [
+        "workflow",
         "itch",
-        "publish"
+        "publish",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/workflows/itch-publish/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "jasmine-skill",
@@ -22755,25 +22811,27 @@
     },
     {
       "id": "level-design",
-      "name": "level design",
+      "name": "Level design",
       "category": "game-dev",
-      "description": "A level is a sequence of intentional experiences delivered through space. Good level design is a process: define the metrics movement is built on, block out geometry with primitives, play it, then dress it — never the reverse. This skill is the engine-neutral practice; use godot-tilemap/unity-tilemap-2d to lay out 2D grids and gridmaps for 3D.",
+      "description": "Engine-neutral level design with Godot checks: player metrics from the real controller, key and ability gating with a soft-lock check, and pacing. Use when laying out a level or metroidvania gates, or players get lost or a key sits behind its own door. Not for generation (`procedural-gen`), painting tiles (`godot-tilemap`, `unity-tilemap-2d`) or jump tuning (`platformer`).",
       "tags": [
+        "discipline",
         "level",
-        "design"
+        "design",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/disciplines/level-design/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "lifecycle-play-advisor",
@@ -23257,25 +23315,27 @@
     },
     {
       "id": "love2d-core",
-      "name": "love2d core",
+      "name": "LÖVE (Love2D) Core",
       "category": "game-dev",
-      "description": "Set up and debug the foundation of a LÖVE game in Lua: the callback loop, frame-rate- independent movement, input, and screen states. Targets LÖVE 11.5.",
+      "description": "Builds and debugs LÖVE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps, crisp pixel-art scaling, love.filesystem saves and a scripted run. Use when main.lua calls love.*, or on blurry pixel art, the blue error screen or speed tied to frame rate. Not for Defold (`defold-core`) or engine-neutral saves and input (`save-systems`, `input-systems`).",
       "tags": [
+        "other-engine",
         "love2d",
-        "core"
+        "core",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/other-engines/love2d-core/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "m5-onboard",
@@ -25566,48 +25626,52 @@
     },
     {
       "id": "phaser-arcade-physics",
-      "name": "phaser arcade physics",
+      "name": "Phaser 4 Arcade Physics",
       "category": "game-dev",
-      "description": "Add movement and collision to a Phaser game with the lightweight Arcade Physics engine (AABB rectangles and circles only). Targets Phaser 4.2 for new projects; inspect the installed major before editing an existing project.",
+      "description": "Phaser 4 Arcade Physics movement and collision: bodies, velocity, gravity, colliders vs overlaps, groups and bullet pools. Use for a Phaser platformer or top-down controller, or a sprite that ignores physics, onFloor() always false or bodies passing through walls. Not for scenes and the loader (`phaser-core`), coyote time (`platformer`) or tunnelling theory (`physics-tuning`).",
       "tags": [
+        "web",
         "phaser",
         "arcade",
-        "physics"
+        "physics",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/web-engines/phaser-arcade-physics/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "phaser-core",
-      "name": "phaser core",
+      "name": "Phaser 4 core",
       "category": "game-dev",
-      "description": "Set up the foundation of a Phaser game: the Game config, the Scene lifecycle, asset loading, cameras, and passing data between scenes. Targets Phaser 4.2 for new projects; keep an existing Phaser 3.90 project on its pinned major unless the user explicitly asks for a migration.",
+      "description": "Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the loader, scene transitions and Phaser 3 to 4 migration. Use when code imports phaser, or on a black screen, assets undefined in create, or a HUD scene behind the game. Not for colliders (`phaser-arcade-physics`), HUD layout (`game-ui-ux`) or PixiJS (`pixijs-rendering`).",
       "tags": [
+        "web",
         "phaser",
-        "core"
+        "core",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/web-engines/phaser-core/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "phpunit-skill",
@@ -25633,25 +25697,27 @@
     },
     {
       "id": "physics-tuning",
-      "name": "physics tuning",
+      "name": "Physics tuning",
       "category": "game-dev",
-      "description": "Most \"bad physics\" is not a bug in the engine — it's a mismatch between the fixed-timestep simulation and the variable-rate render loop, or untuned mass/drag/CCD/layer settings. This skill covers the engine-neutral knobs that make physics stable and responsive; pair it with godot-physics or unity-physics for the concrete APIs.",
+      "description": "Engine-neutral physics tuning with Godot checks: fixed timestep and interpolation, CCD against tunnelling, damping, solver iterations and collision layer matrices. Use when bodies jitter, fast objects pass through walls or physics feels floaty or wrong. Not for engine physics APIs (`godot-physics`, `unity-physics`, `roblox-physics`, `phaser-arcade-physics`) or jump feel (`platformer`).",
       "tags": [
+        "discipline",
         "physics",
-        "tuning"
+        "tuning",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/disciplines/physics-tuning/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "pipeline-blueprint",
@@ -25676,25 +25742,27 @@
     },
     {
       "id": "pixijs-rendering",
-      "name": "pixijs rendering",
+      "name": "PixiJS 8 rendering for games",
       "category": "game-dev",
-      "description": "Set up and structure a PixiJS 8.22 application: the async Application, asset loading via Assets, the Container/Sprite scene graph, the ticker loop, pointer events, and render groups. Pins the 8.22 API (async init, unified Assets, eventMode).",
+      "description": "Builds and debugs 2D browser game rendering with PixiJS v8: async init, Assets loading, the Container and Sprite scene graph, pointer dragging and v7-to-v8 migration. Use when a game or playable ad uses pixi.js, or on a blank canvas, clicks not firing, or drag stopping at the sprite edge. Not for dashboards or charts, Phaser (`phaser-core`) or 3D (`threejs-scene-setup`).",
       "tags": [
+        "web",
         "pixijs",
-        "rendering"
+        "rendering",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/web-engines/pixijs-rendering/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "planning",
@@ -25851,24 +25919,26 @@
     },
     {
       "id": "platformer",
-      "name": "platformer",
+      "name": "Platformer",
       "category": "game-dev",
-      "description": "A playbook for 2D platformers — the run/jump controller \"feel\", level structure, hazards, and goals. This is a compositional skill: it wires an engine movement skill, a tilemap skill, and design skills into a working game. It does not re-teach physics or tilemaps; it tells you what to build and how to make jumping feel good.",
+      "description": "Designs 2D platformers in any engine: jump feel (coyote time, jump buffering, variable height, fall gravity, corner correction), wall jumps, hazards, checkpoints and one-way platforms. Use for a Mario- or Celeste-like, or a jump that feels floaty or laggy. Pair with the engine skill (`godot-2d-movement`, `phaser-arcade-physics`). Not for generic input buffering (`input-systems`) or juice (`game-feel`).",
       "tags": [
-        "platformer"
+        "genre",
+        "platformer",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/genres/platformer/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "playground",
@@ -26408,25 +26478,27 @@
     },
     {
       "id": "procedural-gen",
-      "name": "procedural gen",
+      "name": "Procedural generation",
       "category": "game-dev",
-      "description": "Generate levels, terrain, and loot from compact rules and a seed. The throughline of good procgen is determinism: a single seed reproduces the same world, so bugs are repeatable and players can share seeds. This skill owns the core algorithms — noise, seeded RNG, dungeon layout, weighted tables; genres like roguelike and survival-crafting consume it.",
+      "description": "Engine-neutral procedural generation in Python with Godot and Unity mappings: seeded RNG, dungeon layouts, wave function collapse, noise terrain and loot tables. Use for a dungeon generator, WFC or Perlin terrain, or seeds that give different maps. Not for roguelike run structure (`roguelike`), deckbuilders (`card-game`) or painting tiles (`godot-tilemap`, `unity-tilemap-2d`).",
       "tags": [
+        "discipline",
         "procedural",
-        "gen"
+        "gen",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/disciplines/procedural-gen/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "product-design",
@@ -26625,25 +26697,27 @@
     },
     {
       "id": "prototype-fast",
-      "name": "prototype fast",
+      "name": "Prototype Fast",
       "category": "game-dev",
-      "description": "Get a mechanic into a player's hands fast to learn whether it's worth building. The output of a prototype is a decision (keep / kill / refactor), not a product. Optimize for learning speed, and decide up front whether the code is throwaway or load-bearing.",
+      "description": "Builds a throwaway playable prototype in about an hour to answer one question, usually \"is this mechanic fun?\": a one-question brief, a greybox, a debug HUD, a playtest and a keep, kill or retune call. Use for \"prototype this\", \"just get something playable\" or whether to keep prototype code. Not for a timed jam (`game-jam`) or level blockouts (`level-design`).",
       "tags": [
+        "workflow",
         "prototype",
-        "fast"
+        "fast",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/workflows/prototype-fast/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "protractor-skill",
@@ -26691,46 +26765,50 @@
     },
     {
       "id": "puzzle",
-      "name": "puzzle",
+      "name": "Puzzle",
       "category": "game-dev",
-      "description": "A playbook for grid/board puzzle games — the board model, move input, rule resolution (matching, pushing, logic), scoring, undo, and level progression. This is a compositional skill: it models board state and rules and presents them through a tilemap/UI. It does not re-teach tilemaps; it defines the resolution loop and the correctness rules (clean state, deterministic resolution, undo) that keep a",
+      "description": "Designs grid and logic puzzle games in any engine: match-3 cascades, Sokoban pushing, unique-solution grids (nonogram, Sudoku), exact undo and solver-checked levels. Use for a Candy Crush-like, Sokoban or Picross, or broken cascades, drifting undo or unsolvable levels. Not for physics puzzlers (`platformer`, `physics-tuning`) or card games (`card-game`).",
       "tags": [
-        "puzzle"
+        "genre",
+        "puzzle",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/genres/puzzle/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "pygame-core",
-      "name": "pygame core",
+      "name": "pygame Core",
       "category": "game-dev",
-      "description": "Build the foundation of a pygame game in Python: the main loop, delta-time movement, drawing with Surface/Rect, input, and Sprite/Group management. Targets pygame-ce 2.5.8 (the actively maintained community fork; same import pygame), which supports Python 3.10–3.15.",
+      "description": "Builds and debugs 2D games in Python with pygame-ce (imported as pygame): the event-update-draw loop, delta time, Surfaces and Rects, Sprite groups and headless tests. Use when code imports pygame, or a window says not responding, speed differs per PC or pygame and pygame-ce conflict. Not for engine-neutral input or saves (`input-systems`, `save-systems`) or jump feel (`platformer`).",
       "tags": [
+        "other-engine",
         "pygame",
-        "core"
+        "core",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/other-engines/pygame-core/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "pytest-skill",
@@ -27544,180 +27622,197 @@
     },
     {
       "id": "roblox-characters",
-      "name": "roblox characters",
+      "name": "Roblox characters",
       "category": "game-dev",
-      "description": "Treat a Player as the durable identity and each Character as a replaceable session with its own references, connections, animation tracks, and cleanup. Targets Roblox's rolling platform APIs.",
+      "description": "Roblox player characters: CharacterAdded lifecycle, Humanoid and HumanoidRootPart, R6, R15 and custom rigs, respawn and Tools. Use when a character script breaks after respawn, animations do not play or replicate, or sprint code fights the Humanoid. Not for hit validation (`roblox-networking`), forces and raycasts (`roblox-physics`) or cameras (`camera-systems`).",
       "tags": [
+        "other-engine",
         "roblox",
-        "characters"
+        "characters",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/other-engines/roblox-characters/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "roblox-datastores",
-      "name": "roblox datastores",
+      "name": "Roblox DataStores",
       "category": "game-dev",
-      "description": "Persist data across sessions in Roblox with DataStoreService: loading on join, saving on leave and shutdown, safe updates, retries, and ordered stores for leaderboards. Server-side only.",
+      "description": "Roblox DataStoreService persistence: load on join, save on leave and BindToClose, UpdateAsync vs SetAsync, session locking and OrderedDataStore leaderboards. Use for lost player data, items duplicating after teleport, or \"too many requests\" errors. Not for engine-neutral saves (`save-systems`), Luau basics (`roblox-luau`) or economy numbers (`roblox-simulator-economy`).",
       "tags": [
+        "other-engine",
         "roblox",
-        "datastores"
+        "datastores",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/other-engines/roblox-datastores/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "roblox-luau",
-      "name": "roblox luau",
+      "name": "Roblox Luau scripting",
       "category": "game-dev",
-      "description": "Script a Roblox experience in Luau: services, Instances, events, the server/client split, and secure cross-boundary communication. Targets the current Roblox engine and Studio.",
+      "description": "Roblox Luau scripting and code structure: services, Instances, Script vs LocalScript vs ModuleScript, the task library and typed Luau, with selene and luau-lsp checks. Use when a LocalScript does not run, a client gets nil after joining or wait() needs replacing. Not for remotes (`roblox-networking`), saving (`roblox-datastores`) or live-place edits (`roblox-studio-workflow`).",
       "tags": [
+        "other-engine",
         "roblox",
-        "luau"
+        "luau",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/other-engines/roblox-luau/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "roblox-networking",
-      "name": "roblox networking",
+      "name": "Roblox networking",
       "category": "game-dev",
-      "description": "Build explicit request and replication contracts in which the server decides authoritative game state and clients provide input or intent. Targets Roblox's rolling platform APIs. This skill goes deeper than the networking primer in roblox-luau.",
+      "description": "Roblox client-server networking and anti-exploit: RemoteEvent and RemoteFunction contracts, server authority, rate limits, hit validation and replication. Use when a remote trusts the client, exploiters spam remotes or gain items, or hits register wrongly. Not for Luau basics (`roblox-luau`), saving (`roblox-datastores`) or force and raycast APIs (`roblox-physics`).",
       "tags": [
+        "other-engine",
         "roblox",
-        "networking"
+        "networking",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/other-engines/roblox-networking/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "roblox-physics",
-      "name": "roblox physics",
+      "name": "Roblox physics",
       "category": "game-dev",
-      "description": "Choose deliberately between simulation, character control, hit detection, and visual-only motion; they are different jobs. Targets Roblox's rolling platform APIs. Pair with physics-tuning for engine-neutral stability and feel.",
+      "description": "Roblox physics and spatial queries: assemblies, constraints, collision groups, Raycast and Shapecast, and network ownership. Use when parts fall through or jitter, Touched is unreliable, a ray hits the shooter, or BodyMovers need replacing. Not for hit legitimacy (`roblox-networking`), Humanoid movement (`roblox-characters`) or engine-neutral tuning (`physics-tuning`).",
       "tags": [
+        "other-engine",
         "roblox",
-        "physics"
+        "physics",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/other-engines/roblox-physics/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "roblox-simulator-economy",
-      "name": "roblox simulator economy",
+      "name": "Roblox simulator economy",
       "category": "game-dev",
-      "description": "Choose the economy's numbers with a pacing table before writing gameplay code, then implement them so the server owns every amount. Code targets Luau on Roblox's rolling platform APIs; the bundled scripts are pure Luau and were run with Lune 0.11.0, outside Studio.",
+      "description": "Roblox simulator, tycoon and idle-game economies in Luau: upgrade cost curves, income per second, rebirth pacing, big-number formatting and paid-egg odds, with a Lune calculator. Use for baseCost or rebirth numbers or unearned currency. Not for DataStores (`roblox-datastores`), remote limits (`roblox-networking`), shop layout (`roblox-ui`) or wave economies (`tower-defense`).",
       "tags": [
+        "other-engine",
         "roblox",
         "simulator",
-        "economy"
+        "economy",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/other-engines/roblox-simulator-economy/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "roblox-studio-workflow",
-      "name": "roblox studio workflow",
+      "name": "Roblox Studio workflow",
       "category": "game-dev",
-      "description": "Work as a collaborator inside an existing place, not as if it were a blank text repository. Targets current Roblox Studio and rolling platform APIs.",
+      "description": "Safely edits an existing Roblox place or Rojo project: finds the source of truth and proves changes with the right test mode or Studio MCP (execute_luau). Use when an agent edits a .rbxl or Rojo project, works through Studio MCP tools, or must report what was tested. Not for installing Studio MCP (`roblox-get-started`) or the feature code (`roblox-luau`, `roblox-ui`).",
       "tags": [
+        "other-engine",
         "roblox",
         "studio",
-        "workflow"
+        "workflow",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/other-engines/roblox-studio-workflow/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "roblox-ui",
-      "name": "roblox ui",
+      "name": "Roblox UI",
       "category": "game-dev",
-      "description": "Implement deliberate, editable Roblox UI that preserves the experience's visual language and works across supported devices. Targets Roblox's rolling platform APIs. Pair with game-ui-ux for engine-neutral information architecture and UX; this skill owns Roblox Instances and APIs.",
+      "description": "Roblox UI with ScreenGui and PlayerGui: ResetOnSpawn, UDim2 scale and offset, UIListLayout flex, safe areas, StyleSheet, gamepad selection and touch controls. Use for Roblox HUDs, shops or settings menus, or UI that clips on phones, resets on respawn or loses controller focus. Load `game-ui-ux` too. Not for input mapping (`input-systems`) or purchase checks (`roblox-networking`).",
       "tags": [
-        "roblox"
+        "other-engine",
+        "roblox",
+        "ui",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/other-engines/roblox-ui/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "robot-framework-skill",
@@ -27744,24 +27839,26 @@
     },
     {
       "id": "roguelike",
-      "name": "roguelike",
+      "name": "Roguelike",
       "category": "game-dev",
-      "description": "A playbook for roguelikes — the turn engine, procedural dungeons, field-of-view, permadeath, and run economy. This is a compositional skill: it orchestrates procedural generation, tilemaps, save handling, and AI into a run-based game. It does not re-teach noise/RNG or tilemap APIs; it defines the loop and the systems that make a run compelling.",
+      "description": "Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progression, seeded and daily runs, turn order and symmetric field of view. Use for NetHack- or Hades-style games, or runs that feel cheap. Pair with `procedural-gen` for dungeon generation and `save-systems` for run vs meta saves. Not for roguelike deckbuilders (`card-game`).",
       "tags": [
-        "roguelike"
+        "genre",
+        "roguelike",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/genres/roguelike/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "rook-skill",
@@ -27807,45 +27904,48 @@
     },
     {
       "id": "router",
-      "name": "router",
+      "name": "Master Router — Game-Development Skill Dispatcher",
       "category": "game-dev",
-      "description": "The entry point for game-development work. It fingerprints the project to pick one engine, classifies the task from the request, names the minimal set of specialized skills, and tells you to read them before acting. It dispatches and composes — it does not re-teach engine APIs.",
+      "description": "Routes any game-development request to the right skills: detects the engine (Godot, Unity, Unreal, Ebitengine, Bevy, Phaser, PixiJS, three.js, Defold, LÖVE, pygame, Roblox) and the task, then reads the chosen skill. Use to make a game or when unsure which gamedev skill fits a gameplay, art, UI, audio, AI, genre or shipping task.",
       "tags": [
-        "router"
+        "router",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "router/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "rpg",
-      "name": "rpg",
+      "name": "RPG",
       "category": "game-dev",
-      "description": "A playbook for role-playing games — stats and progression, inventory/equipment, quests, dialogue, and combat. This is a compositional skill: it ties data-driven content, dialogue, and saving together. It does not re-teach those primitives; it defines the systems that make growth and choice feel meaningful, and points to the skills that implement each.",
+      "description": "Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, damage formulas, items and equipment (slots, rarity, affixes) and quests. Use for a JRPG or Diablo-style looter, or stats wrong after unequipping. Pair with `save-systems` to save characters and inventory. Not for crafting and carry weight (`survival-crafting`) or dialogue (`dialogue-systems`).",
       "tags": [
-        "rpg"
+        "genre",
+        "rpg",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/genres/rpg/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "rspec-skill",
@@ -27980,25 +28080,27 @@
     },
     {
       "id": "save-systems",
-      "name": "save systems",
+      "name": "Save systems",
       "category": "game-dev",
-      "description": "A save file is a serialized snapshot of game state that survives restarts. The hard parts aren't writing bytes — they're choosing what to save, writing it so a crash mid-save can't corrupt it, and reading old saves after you ship a patch. Get those three right and the rest is plumbing.",
+      "description": "Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atomic writes and versioned migration. Use for save/load or a continue button, or saves that corrupt after a crash or break after a patch. Not for Roblox DataStores (`roblox-datastores`), data assets (`godot-resources`, `unity-scriptableobjects`) or genre save screens (`rpg`, `visual-novel`).",
       "tags": [
+        "discipline",
         "save",
-        "systems"
+        "systems",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/disciplines/save-systems/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "scaffold-cli",
@@ -28394,25 +28496,27 @@
     },
     {
       "id": "shader-programming",
-      "name": "shader programming",
+      "name": "Shader programming (cross-engine)",
       "category": "game-dev",
-      "description": "Shaders are small programs that run per vertex and per pixel on the GPU. The concepts — the pipeline, coordinate spaces, UVs, and how common effects are built — port across engines; only the language dialect and built-in variable names change. This skill teaches those portable fundamentals in GLSL with HLSL equivalents; use godot-shaders (or Unity/Unreal material docs) for the exact engine syntax ",
+      "description": "Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel rim and post effects work, and porting GLSL to HLSL. Use when the math of an effect is the question, or for specks or mobile shimmer. To write a shader in one engine, its skill alone is enough (`godot-shaders`, `threejs-materials-lighting`, `pixijs-rendering`). Not for particles (`unreal-niagara`).",
       "tags": [
+        "discipline",
         "shader",
-        "programming"
+        "programming",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/disciplines/shader-programming/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "shodan-reconnaissance",
@@ -29165,25 +29269,27 @@
     },
     {
       "id": "steam-publish",
-      "name": "steam publish",
+      "name": "Steam Publish (Steamworks + SteamPipe)",
       "category": "game-dev",
-      "description": "Take a finished build to a live Steam store page. Two tracks run in parallel and both must be approved before release: the store page (presence) and the build (SteamPipe upload + the release checklists). This skill is the operational checklist; deep build-script, CI/CD, and troubleshooting detail lives in references/steampipe-build-scripts.md.",
+      "description": "Publishes or updates a game on Steam with Steamworks and SteamPipe: depots, app_build .vdf scripts, steamcmd uploads, beta branches, SetLive, store review and Coming Soon. Use for steamcmd, ContentBuilder, \"Failed to get application info\", Steam Deck Verified or \"ship it on Steam\". Not for itch.io (`itch-publish`) or Steamworks SDK calls in game code.",
       "tags": [
+        "workflow",
         "steam",
-        "publish"
+        "publish",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/workflows/steam-publish/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "sticky-and-fixed-elements",
@@ -29293,25 +29399,27 @@
     },
     {
       "id": "survival-crafting",
-      "name": "survival crafting",
+      "name": "Survival crafting",
       "category": "game-dev",
-      "description": "A playbook for survival-crafting games — the gather → craft → build loop, survival needs, the crafting/tech progression, and base building. This is a compositional skill: it orchestrates inventory data, world content, persistence, and threats. It does not re-teach those primitives; it defines the loop and the pressure systems (needs, scarcity, escalation) that make survival tense rather than tedio",
+      "description": "Designs survival-crafting loops in any engine: gathering, recipes and tech trees, carry weight, spoilage, hunger and temperature, and base building. Use for a Minecraft-, Valheim- or Don't Starve-like, or crafting that eats materials or needs that feel like chores. Not for RPG equipment stats (`rpg`), terrain generation (`procedural-gen`) or save files (`save-systems`).",
       "tags": [
+        "genre",
         "survival",
-        "crafting"
+        "crafting",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/genres/survival-crafting/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "swot-analysis",
@@ -29881,72 +29989,78 @@
     },
     {
       "id": "threejs-gltf-loading",
-      "name": "threejs gltf loading",
+      "name": "three.js glTF loading",
       "category": "game-dev",
-      "description": "Load .gltf/.glb models and play their animations in three.js, including compressed geometry (DRACO/Meshopt) and textures (KTX2). Patterns target r186; preserve an existing project's pinned release unless migration is requested.",
+      "description": "Loads glTF/GLB models into three.js r187 and plays their animations: GLTFLoader, DRACO, Meshopt and KTX2 decoders, AnimationMixer cross-fades and SkeletonUtils clones. Use when a model is invisible or tiny, decoder files 404, animations never play, or clones share one skeleton. Not for scene setup (`threejs-scene-setup`) or lighting (`threejs-materials-lighting`).",
       "tags": [
+        "web",
         "threejs",
         "gltf",
-        "loading"
+        "loading",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/web-engines/threejs-gltf-loading/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "threejs-materials-lighting",
-      "name": "threejs materials lighting",
+      "name": "three.js materials and lighting",
       "category": "game-dev",
-      "description": "Make three.js surfaces look right: pick the correct material, light the scene, enable shadows, and add image-based lighting. Patterns target r186, verified against r186 (lighting is physically based by default since r155).",
+      "description": "Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR environment lighting and tone mapping. Use when a mesh renders black or washed out, shadows are missing or full of acne, or EffectComposer darkens the image. Not for renderer setup (`threejs-scene-setup`), model loading (`threejs-gltf-loading`) or custom shaders (`shader-programming`).",
       "tags": [
+        "web",
         "threejs",
         "materials",
-        "lighting"
+        "lighting",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/web-engines/threejs-materials-lighting/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "threejs-scene-setup",
-      "name": "threejs scene setup",
+      "name": "three.js scene setup",
       "category": "game-dev",
-      "description": "Create the foundation of a three.js app: module loading, the scene/camera/renderer trio, the render loop, responsive resizing, and camera controls. Patterns target r186. Read the installed three version before changing an existing project because examples and addons move across releases.",
+      "description": "Sets up and debugs a plain three.js r187 game or 3D scene: import maps, Scene, PerspectiveCamera and WebGLRenderer, setAnimationLoop with Timer, resize, OrbitControls and WebGPURenderer. Use on \"Failed to resolve module specifier three\", a black canvas or nothing animating. Not for GLB loading (`threejs-gltf-loading`), materials (`threejs-materials-lighting`) or React Three Fiber.",
       "tags": [
+        "web",
         "threejs",
         "scene",
-        "setup"
+        "setup",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/web-engines/threejs-scene-setup/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "tidy",
@@ -30274,25 +30388,27 @@
     },
     {
       "id": "tower-defense",
-      "name": "tower defense",
+      "name": "Tower defense",
       "category": "game-dev",
-      "description": "A playbook for tower defense — enemy pathing, wave spawning, tower targeting, and the economy that ties them together. This is a compositional skill: it orchestrates pathing, AI, and UI into a TD loop. It does not re-teach pathfinding; it defines the systems and the balance levers (DPS vs. HP vs. income) that decide whether a TD is tense or trivial.",
+      "description": "Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armoured and flying counters, and the gold economy, with a wave-curve checker. Use for a Bloons- or Kingdom Rush-like, or late waves that are impossible or trivial or a dominant tower. Not for pathfinding (`game-ai`) or survival base building (`survival-crafting`).",
       "tags": [
+        "genre",
         "tower",
-        "defense"
+        "defense",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/genres/tower-defense/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "trustpilot-company-info",
@@ -30628,317 +30744,332 @@
     },
     {
       "id": "unity-animation",
-      "name": "unity animation",
+      "name": "Unity Animation (Animator / Mecanim)",
       "category": "game-dev",
-      "description": "Control animation state with Unity 6.3 LTS's Animator and Animator Controllers: parameters, transitions, blend trees, layers, and humanoid IK. Targets Unity 6.3 LTS (6000.3).",
+      "description": "Unity 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend trees, Avatar Mask layers, root motion and humanoid IK. Use for SetTrigger wiring, a transition that lags or never fires, sliding root motion, or an upper-body layer overriding the legs. Not for AI state machines (`game-ai`), juice (`game-feel`) or Godot (`godot-animation`).",
       "tags": [
         "unity",
-        "animation"
+        "animation",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/unity/unity-animation/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "unity-build-pipeline",
-      "name": "unity build pipeline",
+      "name": "Unity Build Pipeline",
       "category": "game-dev",
-      "description": "Configure, script, and automate Unity 6.3 LTS player builds: scenes, platform target, scripting backend, stripping, and headless/CI builds. Targets Unity 6.3 LTS (6000.3).",
+      "description": "Builds and ships Unity 6.3 LTS players: Build Profiles, IL2CPP vs Mono, managed stripping with link.xml, scripted BuildPlayer, Addressables and CI or headless builds. Use when automating a Unity build or MissingMethodException appears only in the player. Not for a build that is too big (`unity-build-size`) or store uploads (`steam-publish`, `itch-publish`).",
       "tags": [
         "unity",
         "build",
-        "pipeline"
+        "pipeline",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/unity/unity-build-pipeline/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "unity-csharp-scripting",
-      "name": "unity csharp scripting",
+      "name": "Unity C# Scripting (MonoBehaviour)",
       "category": "game-dev",
-      "description": "Write correct, idiomatic gameplay scripts in Unity 6. Get the lifecycle, component access, serialization, and coroutines right so behaviour is deterministic and the Inspector stays useful. Targets Unity 6.3 LTS (6000.3), C# / .NET Standard 2.1.",
+      "description": "Writes and fixes Unity 6.3 LTS C# gameplay scripts: MonoBehaviour lifecycle, serialization, .meta/GUID discipline and command-line tests. Use for new or renamed .cs files, \"Missing script\" or a field missing from the Inspector. Not for physics (`unity-physics`), input (`unity-input-system`), data assets (`unity-scriptableobjects`) or builds (`unity-build-pipeline`).",
       "tags": [
         "unity",
         "csharp",
-        "scripting"
+        "scripting",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/unity/unity-csharp-scripting/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "unity-input-system",
-      "name": "unity input system",
+      "name": "Unity Input System",
       "category": "game-dev",
-      "description": "Read input through Unity's Input System package (com.unity.inputsystem 1.x; Unity 6.3 LTS ships 1.20) — action-based, device-agnostic, rebindable. Targets Unity 6.3 LTS. This is the modern replacement for the legacy Input.GetAxis/Input.GetKey Input Manager.",
+      "description": "Wires Unity 6.3 LTS player input with the Input System package: .inputactions assets, action maps, PlayerInput and control schemes. Use when input does nothing or fires under a menu, FindAction returns null, the old Input class throws, or Input.GetAxis code needs porting. Not for engine-neutral buffering, remapping or deadzones (`input-systems`) or jump feel (`platformer`).",
       "tags": [
         "unity",
         "input",
-        "system"
+        "system",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/unity/unity-input-system/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "unity-navmesh",
-      "name": "unity navmesh",
+      "name": "Unity NavMesh (AI Navigation)",
       "category": "game-dev",
-      "description": "Give NPCs pathfinding in Unity 6.3 LTS: bake walkable surfaces and move agents around obstacles. Targets Unity 6.3 LTS (6000.3) with the AI Navigation package 2.0 (2.0.16 at last check).",
+      "description": "Unity 6.3 LTS pathfinding with the AI Navigation package: NavMeshSurface baking, NavMeshAgent, NavMeshLink jumps and runtime rebakes. Use when a Unity enemy should chase or patrol, an agent will not move or warps, a path is partial, or the Bake tab is missing. Not for deciding when NPCs move (`game-ai`, `ai-behavior-trees-utility-ai`) or force-driven movement (`unity-physics`).",
       "tags": [
         "unity",
-        "navmesh"
+        "navmesh",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/unity/unity-navmesh/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "unity-physics",
-      "name": "unity physics",
+      "name": "Unity Physics (3D PhysX and 2D)",
       "category": "game-dev",
-      "description": "Make objects move, collide, and detect each other with Unity 6.3 LTS's built-in 3D physics (PhysX). Get the FixedUpdate discipline, trigger-vs-collision rules, and collision layers right. Targets Unity 6.3 LTS (6000.3).",
+      "description": "Unity 6.3 LTS physics in 3D and 2D: Rigidbody and Rigidbody2D, forces and linearVelocity, the layer collision matrix and raycasts. Use when an object falls through the floor, OnTriggerEnter never fires, or a ground ray hits the player. Not for engine-neutral tunnelling tuning (`physics-tuning`), tilemap colliders (`unity-tilemap-2d`) or NavMesh (`unity-navmesh`).",
       "tags": [
         "unity",
-        "physics"
+        "physics",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/unity/unity-physics/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "unity-scriptableobjects",
-      "name": "unity scriptableobjects",
+      "name": "Unity ScriptableObject Architecture",
       "category": "game-dev",
-      "description": "Use ScriptableObject assets to store shared data and decouple systems in Unity 6.3 LTS — configuration, event channels, and registries that live as project assets instead of being hard-wired into scenes or singletons. Targets Unity 6.3 LTS (6000.3).",
+      "description": "Unity 6.3 LTS data and decoupling with ScriptableObjects: CreateAssetMenu config assets, shared runtime variables, event channels and .asset files made from code. Use for replacing singletons, data-driven items or cards, or values that persist after leaving Play mode. Not for saving progress (`save-systems`) or Godot Resources (`godot-resources`).",
       "tags": [
         "unity",
-        "scriptableobjects"
+        "scriptableobjects",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/unity/unity-scriptableobjects/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "unity-tilemap-2d",
-      "name": "unity tilemap 2d",
+      "name": "Unity 2D Tilemap",
       "category": "game-dev",
-      "description": "Author and script tile-based 2D levels in Unity 6.3 LTS with the Grid/Tilemap system, the Tile Palette, colliders, and runtime painting. Targets Unity 6.3 LTS (6000.3).",
+      "description": "Unity 6.3 LTS 2D tilemaps: the Tile Palette, Tilemap Collider 2D with a Composite Collider, Rule Tiles and runtime SetTile. Use for painting or generating a tile level, seams between tile colliders, RuleTile not found, or hex and isometric grids. Not for level design (`level-design`), generation (`procedural-gen`), movement (`unity-physics`) or Godot (`godot-tilemap`).",
       "tags": [
         "unity",
-        "tilemap"
+        "tilemap",
+        "2d",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/unity/unity-tilemap-2d/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "unreal-behavior-trees",
-      "name": "unreal behavior trees",
+      "name": "Unreal Behavior Trees, EQS and StateTree",
       "category": "game-dev",
-      "description": "Author NPC decision-making in UE5 with Behavior Trees driven by a Blackboard: structure the tree with composites, gate branches with decorators, keep state current with services, and run it from an AIController. Targets UE 5.8.",
+      "description": "Unreal Engine 5 (UE 5.8) NPC AI with Behavior Trees, Blackboards, EQS and StateTree: decorators with Observer Aborts, C++ BTTask nodes and running trees from an AIController. Use for UE enemy AI, BT_, BB_ or EQS_ assets, \"my AI just stands there\" or \"MoveTo fails\". Not for engine-neutral BT or utility code (`ai-behavior-trees-utility-ai`) or choosing FSM vs BT (`game-ai`).",
       "tags": [
         "unreal",
         "behavior",
-        "trees"
+        "trees",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/unreal/unreal-behavior-trees/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "unreal-blueprints",
-      "name": "unreal blueprints",
+      "name": "Unreal Blueprints",
       "category": "game-dev",
-      "description": "Structure gameplay logic in Unreal Engine 5 Blueprints: pick the right graph, expose data cleanly, and choose a communication method that doesn't create hard-reference spaghetti. Targets UE 5.8. (Blueprints are node graphs; the snippets below describe node flows.)",
+      "description": "Unreal Engine 5 (UE 5.8) Blueprint visual scripting: Blueprint Classes vs the Level Blueprint, Event Graph, and Cast, Interfaces and Event Dispatchers. Use for BP graphs, how one Blueprint calls another, \"cast failed\", slow Event Tick or Blueprint compile errors. Not for C++ (`unreal-cpp-gameplay`), input assets (`unreal-enhanced-input`) or AI trees (`unreal-behavior-trees`).",
       "tags": [
         "unreal",
-        "blueprints"
+        "blueprints",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/unreal/unreal-blueprints/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "unreal-cpp-gameplay",
-      "name": "unreal cpp gameplay",
+      "name": "Unreal C++ Gameplay",
       "category": "game-dev",
-      "description": "Write correct UE5 gameplay C++: the reflection macros that connect C++ to the editor and Blueprints, the Gameplay Framework class roles, and module dependencies. Targets UE 5.8.",
+      "description": "Unreal Engine 5 (UE 5.8) C++ gameplay code: UCLASS and UPROPERTY reflection, the Gameplay Framework, GC-safe pointers, Build.cs and command-line builds. Use for GENERATED_BODY, Live Coding, \"unresolved external symbol\" or UHT errors. Not for Blueprints (`unreal-blueprints`), Enhanced Input (`unreal-enhanced-input`) or packaging (`unreal-packaging`); engine source builds are out of scope.",
       "tags": [
         "unreal",
         "cpp",
-        "gameplay"
+        "gameplay",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/unreal/unreal-cpp-gameplay/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "unreal-enhanced-input",
-      "name": "unreal enhanced input",
+      "name": "Unreal Enhanced Input",
       "category": "game-dev",
-      "description": "Wire player input the modern UE5 way with the Enhanced Input system: data-driven Input Actions and Mapping Contexts instead of the legacy Project Settings axis/action mappings. Targets UE 5.8 (Enhanced Input is the default; legacy input is deprecated).",
+      "description": "Unreal Engine 5 (UE 5.8) player input with Enhanced Input: Input Actions (IA_), Mapping Contexts (IMC_), ETriggerEvent bindings and remappable keys. Use when wiring move, look or fire, building a rebind menu, or input does nothing, stops after respawn or fires every frame. Not for engine-neutral input design (`input-systems`) or the Character class (`unreal-cpp-gameplay`).",
       "tags": [
         "unreal",
         "enhanced",
-        "input"
+        "input",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/unreal/unreal-enhanced-input/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "unreal-niagara",
-      "name": "unreal niagara",
+      "name": "Unreal Niagara VFX",
       "category": "game-dev",
-      "description": "Build and control real-time visual effects in UE5 with Niagara: understand the System/Emitter/Module hierarchy, expose parameters you can drive from gameplay, and spawn effects at runtime. Targets UE 5.8. (Niagara replaces the legacy Cascade system.)",
+      "description": "Unreal Engine 5 (UE 5.8) Niagara VFX: systems, emitters, User parameters, spawning from C++ or Blueprints, bounds and GPU vs CPU sim. Use for any Unreal particle effect, NS_ assets, muzzle flashes or impacts, or effects that do not show, vanish at the screen edge or never stop. Not for Unity VFX Graph, shader authoring (`shader-programming`) or hit-stop (`game-feel`).",
       "tags": [
         "unreal",
-        "niagara"
+        "niagara",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/unreal/unreal-niagara/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "unreal-packaging",
-      "name": "unreal packaging",
+      "name": "Unreal Packaging & Cooking",
       "category": "game-dev",
-      "description": "Turn a UE5 project into a runnable, distributable build: choose the right build configuration, cook content, set the launch map, and package — from the editor or the command line. Targets UE 5.8.",
+      "description": "Packages and ships Unreal Engine 5 (UE 5.8) projects: Shipping builds, cooking, pak/IoStore and RunUAT BuildCookRun with UAT and cook log reading. Use for a packaged game with a black screen, a map missing in the build, \"BUILD FAILED\" or an AutomationTool exit code. Not for store uploads (`steam-publish`, `itch-publish`) or gameplay compile errors (`unreal-cpp-gameplay`).",
       "tags": [
         "unreal",
-        "packaging"
+        "packaging",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/unreal/unreal-packaging/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "update-aegis",
@@ -31374,25 +31505,27 @@
     },
     {
       "id": "visual-novel",
-      "name": "visual novel",
+      "name": "Visual novel",
       "category": "game-dev",
-      "description": "A playbook for visual novels — the branching script, the presentation (text box, characters, backgrounds), choices, and the quality-of-life systems players expect (save anywhere, backlog, skip, auto). This is a compositional skill: it drives a dialogue engine and a UI layer. It does not re-teach the dialogue engine or UI nodes; it defines the script model and the player conveniences that make a VN",
+      "description": "Builds visual novels and choice-driven stories in Ren'Py or any engine: routes and endings, save-anywhere, backlog, skip-read-only and typewriter text. Use for a VN or dating sim, or loads at the wrong line, skip running through unread text or an unreachable ending. Not for dialogue in a larger game or Ink and Yarn (`dialogue-systems`) or text box widgets (`godot-ui-control`).",
       "tags": [
+        "genre",
         "visual",
-        "novel"
+        "novel",
+        "game-dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "Apache-2.0",
       "origin": "third-party",
       "upstream": {
         "repo": "gamedev-skills/awesome-gamedev-agent-skills",
         "path": "skills/genres/visual-novel/SKILL.md",
-        "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
-      "description_source": "derived-from-body"
+      "description_source": "upstream"
     },
     {
       "id": "vitest-skill",
@@ -34585,8 +34718,8 @@
         "dev"
       ],
       "source_repos": [],
-      "version": "1.0.0",
-      "updated": "2026-10-29",
+      "version": "2.0.0",
+      "updated": "2026-12-05",
       "source_snapshot": {},
       "license": "mixed",
       "origin": "third-party-index",
@@ -34607,8 +34740,10 @@
         "ebitengine-game",
         "fps-shooter",
         "game-ai",
+        "game-docs",
         "game-feel",
         "game-jam",
+        "game-performance-optimization",
         "game-ui-ux",
         "godot-2d-movement",
         "godot-3d-essentials",
@@ -34660,6 +34795,7 @@
         "tower-defense",
         "unity-animation",
         "unity-build-pipeline",
+        "unity-build-size",
         "unity-csharp-scripting",
         "unity-input-system",
         "unity-navmesh",
@@ -38234,6 +38370,198 @@
       "source_snapshot": {
         "TaskMeet": "c6ccc67044283357fcaae85d697e2de02458ace8"
       }
+    },
+    {
+      "id": "game-dev-essentials",
+      "name": "Game-dev essentials — the whole gamedev skill set, routed",
+      "category": "game-dev",
+      "description": "One entry point for all 80 game-development skills: detect the engine from project files, then load only the engine, discipline, genre and workflow skills the request needs. Use when starting or resuming game work, when the right skill is not obvious from the wording, or when you want the whole set at a glance.",
+      "tags": [
+        "game-dev",
+        "index",
+        "router",
+        "pack",
+        "godot",
+        "unity",
+        "unreal",
+        "threejs",
+        "phaser",
+        "pixijs",
+        "roblox",
+        "bevy",
+        "defold",
+        "love2d",
+        "pygame",
+        "ebitengine"
+      ],
+      "source_repos": [],
+      "version": "1.0.0",
+      "updated": "2026-12-05",
+      "source_snapshot": {},
+      "license": "Apache-2.0",
+      "origin": "first-party-index",
+      "upstream": {
+        "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+        "path": "router/references/routing-table.md",
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
+      },
+      "subskills": [
+        "ai-behavior-trees-utility-ai",
+        "audio-design",
+        "bevy-ecs",
+        "camera-systems",
+        "card-game",
+        "create-game-assets",
+        "defold-core",
+        "dialogue-systems",
+        "ebitengine-game",
+        "fps-shooter",
+        "game-ai",
+        "game-docs",
+        "game-feel",
+        "game-jam",
+        "game-performance-optimization",
+        "game-ui-ux",
+        "godot-2d-movement",
+        "godot-3d-essentials",
+        "godot-animation",
+        "godot-audio",
+        "godot-csharp",
+        "godot-export",
+        "godot-gdscript",
+        "godot-gdscript-headless-testing",
+        "godot-multiplayer",
+        "godot-nodes-scenes",
+        "godot-physics",
+        "godot-resources",
+        "godot-shaders",
+        "godot-signals-groups",
+        "godot-tilemap",
+        "godot-ui-control",
+        "input-systems",
+        "itch-publish",
+        "level-design",
+        "love2d-core",
+        "phaser-arcade-physics",
+        "phaser-core",
+        "physics-tuning",
+        "pixijs-rendering",
+        "platformer",
+        "procedural-gen",
+        "prototype-fast",
+        "puzzle",
+        "pygame-core",
+        "roblox-characters",
+        "roblox-datastores",
+        "roblox-luau",
+        "roblox-networking",
+        "roblox-physics",
+        "roblox-simulator-economy",
+        "roblox-studio-workflow",
+        "roblox-ui",
+        "roguelike",
+        "router",
+        "rpg",
+        "save-systems",
+        "shader-programming",
+        "steam-publish",
+        "survival-crafting",
+        "threejs-gltf-loading",
+        "threejs-materials-lighting",
+        "threejs-scene-setup",
+        "tower-defense",
+        "unity-animation",
+        "unity-build-pipeline",
+        "unity-build-size",
+        "unity-csharp-scripting",
+        "unity-input-system",
+        "unity-navmesh",
+        "unity-physics",
+        "unity-scriptableobjects",
+        "unity-tilemap-2d",
+        "unreal-behavior-trees",
+        "unreal-blueprints",
+        "unreal-cpp-gameplay",
+        "unreal-enhanced-input",
+        "unreal-niagara",
+        "unreal-packaging",
+        "visual-novel"
+      ]
+    },
+    {
+      "id": "game-docs",
+      "name": "Game docs",
+      "category": "game-dev",
+      "description": "Writes and maintains a game's design docs: a one-page GDD with a feature index and short feature notes, kept true to the code by a link and status checker. Use for \"draft a GDD\", \"spec out this mechanic\", or updating docs after a playtest or code change. Not for building a game when no docs were asked for (`prototype-fast`, `game-jam`), READMEs or level layouts (`level-design`).",
+      "tags": [
+        "workflow",
+        "game",
+        "docs",
+        "game-dev"
+      ],
+      "source_repos": [],
+      "version": "2.0.0",
+      "updated": "2026-12-05",
+      "source_snapshot": {},
+      "license": "Apache-2.0",
+      "origin": "third-party",
+      "upstream": {
+        "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+        "path": "skills/workflows/game-docs/SKILL.md",
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
+      },
+      "description_source": "upstream"
+    },
+    {
+      "id": "game-performance-optimization",
+      "name": "Performance optimization",
+      "category": "game-dev",
+      "description": "Finds and fixes game frame-rate problems by measurement in Godot, Unity, Unreal or Roblox: CPU- vs GPU-bound, then the biggest fix (draw calls, pooling, GC spikes). Use for low FPS, stutter, a first-use hitch, or requests to optimize or profile. Not for build size (`unity-build-size`), physics jitter (`physics-tuning`) or network lag (`roblox-networking`, `godot-multiplayer`).",
+      "tags": [
+        "discipline",
+        "game",
+        "performance",
+        "optimization",
+        "game-dev"
+      ],
+      "source_repos": [],
+      "version": "2.0.0",
+      "updated": "2026-12-05",
+      "source_snapshot": {},
+      "license": "Apache-2.0",
+      "origin": "third-party",
+      "upstream": {
+        "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+        "path": "skills/disciplines/performance-optimization/SKILL.md",
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
+      },
+      "description_source": "upstream",
+      "imported_as": "game-performance-optimization",
+      "upstream_name": "performance-optimization"
+    },
+    {
+      "id": "unity-build-size",
+      "name": "Unity build size",
+      "category": "game-dev",
+      "description": "Finds and shrinks what makes a Unity 6.3 LTS build too big: Build Report reading, uncompressed textures, glTFast models, PCM audio and per-platform levers. Use when an APK, AAB, WebGL build or Steam depot is over a size limit or the download is too big. Not for frame rate (`performance-optimization`), build scripts or stripping (`unity-build-pipeline`) or store uploads (`steam-publish`).",
+      "tags": [
+        "unity",
+        "build",
+        "size",
+        "game-dev"
+      ],
+      "source_repos": [],
+      "version": "2.0.0",
+      "updated": "2026-12-05",
+      "source_snapshot": {},
+      "license": "Apache-2.0",
+      "origin": "third-party",
+      "upstream": {
+        "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+        "path": "skills/unity/unity-build-size/SKILL.md",
+        "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
+      },
+      "description_source": "upstream"
     }
   ]
 }

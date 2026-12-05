@@ -4,6 +4,13 @@ Depth for `unity-scriptableobjects`: two decoupling patterns that are the main r
 adopt SO architecture. Verified against the Unity Manual ScriptableObject docs; the design is
 original.
 
+## Contents
+
+- Event channel (publisher/subscriber with no direct references)
+- Typed payloads
+- Runtime set / registry
+- Gotchas
+
 ## Event channel (publisher/subscriber with no direct references)
 
 A raiser (e.g. the player dying) and listeners (UI, audio, spawner) both reference a shared
@@ -55,6 +62,8 @@ new reaction is an Inspector change, not a code change.
 For events that carry data, make a generic base or a concrete typed channel:
 
 ```csharp
+using UnityEngine;
+
 [CreateAssetMenu(menuName = "Game/Events/Int Event")]
 public class IntEvent : ScriptableObject
 {
@@ -72,6 +81,9 @@ Instead of `FindObjectsByType` (or the obsolete `FindObjectsOfType`) every frame
 and remove on disable. Systems (AI targeting, minimap) read the set.
 
 ```csharp
+using System.Collections.Generic;
+using UnityEngine;
+
 [CreateAssetMenu(menuName = "Game/Runtime Set/Enemy Set")]
 public class EnemyRuntimeSet : ScriptableObject
 {
@@ -82,6 +94,8 @@ public class EnemyRuntimeSet : ScriptableObject
 ```
 
 ```csharp
+using UnityEngine;
+
 public class Enemy : MonoBehaviour
 {
     [SerializeField] private EnemyRuntimeSet set;

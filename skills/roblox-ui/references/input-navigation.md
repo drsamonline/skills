@@ -1,6 +1,6 @@
 # Roblox UI input, selection, and motion
 
-Read this for gamepad navigation, touch/mouse parity, modal focus, `ContextActionService`, or UI
+Read this for gamepad navigation, touch/mouse parity, modal focus, screen action bindings, or UI
 motion. Targets Roblox's rolling platform APIs.
 
 ## Control contract
@@ -21,8 +21,8 @@ On screen open, select the most likely safe action—not a destructive action. U
 round trip through the graph.
 
 Set initial selection only after the control is rendered and only while
-`UserInputService.PreferredInput` is `Gamepad` (or `MicroGamepad`, reserved for TV remotes and
-not yet reported). Capability flags mislead here: `TouchEnabled` is true on touch laptops and a
+`UserInputService.PreferredInput` is `Gamepad` (or `MicroGamepad`, a gamepad without a
+thumbstick such as a TV remote). Capability flags mislead here: `TouchEnabled` is true on touch laptops and a
 phone with a paired gamepad should navigate by focus. Re-check on
 `GetPropertyChangedSignal("PreferredInput")`; do not force a selected object on a touch-first
 screen.
@@ -39,26 +39,25 @@ When a modal opens:
 5. on close, restore the prior object or a stable fallback.
 
 To keep directional navigation inside the modal, set `GuiBase2d.SelectionGroup = true` on the modal
-root and set its `SelectionBehaviorUp`/`Down`/`Left`/`Right` to `Enum.SelectionBehavior.Stop`. The
-older `GuiService:AddSelectionParent()`/`AddSelectionTuple()`/`RemoveSelectionGroup()` methods are
-all deprecated — do not use them in new work.
+root and set its `SelectionBehaviorUp`/`Down`/`Left`/`Right` to `Enum.SelectionBehavior.Stop`.
+Use these properties, not the deprecated `GuiService:AddSelectionParent()`/`AddSelectionTuple()`
+groups: the properties live on the modal's own Instance, so they are visible in Explorer and
+disappear with it.
 
-## Context actions
+## Screen actions
 
-Use `ContextActionService:BindAction()` for screen-level actions such as close/back, tab change, or
-an ability-bar shortcut that is not already owned by a button. Bind on screen activation and
-`UnbindAction()` on close. Return `Enum.ContextActionResult.Sink` only when the UI intentionally
-consumes the action; otherwise allow gameplay to receive it.
+Bind screen-level actions (close/back, tab change, a shortcut not owned by a button) with the
+Input Action System (`InputContext`/`InputAction`/`InputBinding`): one `InputContext` per screen,
+enabled on open and disabled on close, with a binding per device so keyboard, gamepad, and touch
+share one handler. Give it a higher `Priority` than gameplay contexts, and turn on `Sink` only if
+the screen should consume its bound keys; otherwise gameplay still receives them. Sinking the
+default movement or jump keys needs `Workspace.PlayerScriptsUseInputActionSystem` on (see
+`roblox-characters`). `ContextActionService` binding methods are planned for deprecation; keep
+them only in code that already uses them.
 
 Do not create a second input system inside a menu. Coordinate screen actions with `input-systems`
-and preserve the project's existing action names and bindings.
-
-For cross-device action binding defined at edit time, the Input Action System
-(`InputContext`/`InputAction`/`InputBinding`) is the modern layer: it maps one action to
-keyboard, gamepad, and touch at once, and an `InputContext` can be enabled/disabled (with
-`Priority`/`Sink`) so a menu's actions replace gameplay actions while it is open. Use it for
-screen-level action binding and cross-device parity; keep `GuiService.SelectedObject` and the
-neighbor graph for moving UI focus itself.
+and preserve the project's existing action names and bindings. Keep `GuiService.SelectedObject`
+and the neighbor graph for moving UI focus itself.
 
 ## Motion lifecycle
 

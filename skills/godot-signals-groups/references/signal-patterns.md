@@ -2,6 +2,10 @@
 
 Depth companion to `godot-signals-groups`.
 
+Contents: connection flags · bind vs unbind · custom signals with typed arguments ·
+awaiting a signal with a timeout · disconnecting safely · groups API · signals vs direct
+calls · global event bus (autoload)
+
 ## Connection flags
 
 `Object.connect` / `Signal.connect` accept a flags bitmask:
@@ -12,6 +16,10 @@ Depth companion to `godot-signals-groups`.
 - `CONNECT_PERSIST` — the connection is saved with the scene (editor-made connections).
 - `CONNECT_REFERENCE_COUNTED` — multiple identical connections are reference-counted so
   the matching number of disconnects is required.
+- `CONNECT_APPEND_SOURCE_OBJECT` (4.5+) — appends the emitting object as the last argument,
+  so one handler can tell several emitters apart:
+  `button.pressed.connect(_on_any_pressed, CONNECT_APPEND_SOURCE_OBJECT)` with
+  `func _on_any_pressed(source: Button) -> void`.
 
 ```gdscript
 sig.connect(cb, CONNECT_ONE_SHOT | CONNECT_DEFERRED)

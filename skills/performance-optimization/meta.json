@@ -21,7 +21,8 @@
   "variants": [
     {
       "repo": "gamedev-skills__awesome-gamedev-agent-skills",
-      "path": "skills/disciplines/performance-optimization/SKILL.md"
+      "path": "skills/disciplines/performance-optimization/SKILL.md",
+      "imported_as": "game-performance-optimization"
     }
   ]
 }

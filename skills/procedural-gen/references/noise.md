@@ -1,5 +1,9 @@
 # Noise for terrain, biomes, and scatter
 
+Contents: libraries and ranges; frequency and wavelength; octaves (fBm);
+redistribution; biome lookup from two fields; island shaping; object scatter;
+wraparound maps; determinism checklist.
+
 Gradient noise (Perlin, Simplex, OpenSimplex) is the workhorse of procedural
 terrain. A noise function maps a continuous 2D/3D coordinate to a smooth value;
 sampling it across a grid gives a coherent heightfield. **Use a library** —
@@ -34,7 +38,7 @@ def fbm(noise, x, y, octaves=5, lacunarity=2.0, gain=0.5):
         norm  += amp
         amp   *= gain
         freq  *= lacunarity
-    return total / norm        # divide by summed amplitude -> stays in 0..1
+    return total / norm        # same range as noise(); pass a -1..1 noise as (n + 1) / 2
 ```
 
 To keep octaves independent (avoid correlation artifacts near the origin), give

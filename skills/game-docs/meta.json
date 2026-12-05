@@ -1,0 +1,24 @@
+{
+  "id": "game-docs",
+  "name": "Game docs",
+  "category": "game-dev",
+  "description": "Writes and maintains a game's design docs: a one-page GDD with a feature index and short feature notes, kept true to the code by a link and status checker. Use for \"draft a GDD\", \"spec out this mechanic\", or updating docs after a playtest or code change. Not for building a game when no docs were asked for (`prototype-fast`, `game-jam`), READMEs or level layouts (`level-design`).",
+  "tags": [
+    "workflow",
+    "game",
+    "docs",
+    "game-dev"
+  ],
+  "source_repos": [],
+  "version": "2.0.0",
+  "updated": "2026-12-05",
+  "source_snapshot": {},
+  "license": "Apache-2.0",
+  "origin": "third-party",
+  "upstream": {
+    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+    "path": "skills/workflows/game-docs/SKILL.md",
+    "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
+  },
+  "description_source": "upstream"
+}

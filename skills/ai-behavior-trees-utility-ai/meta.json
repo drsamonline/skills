@@ -1,23 +1,26 @@
 {
   "id": "ai-behavior-trees-utility-ai",
-  "name": "ai behavior trees utility ai",
+  "name": "Behavior trees and Utility AI",
   "category": "game-dev",
-  "description": "Two complementary ways to structure NPC decision-making, plus how to combine them. A behavior tree (BT) expresses structured, prioritized, reactive logic as a tree that is \"ticked\" each step. Utility AI answers \"how much do I want each option right now?\" by scoring actions with normalized curves and picking the best. Ship believable agents by using a BT for structure and Utility AI where graded tr",
+  "description": "Engine-neutral behavior tree and utility AI code for NPCs in any language: Blackboard, reactive composites, decorators and response-curve scoring. Use when an enemy keeps chasing after losing sight, restarts its action every frame or flip-flops between choices. Not for FSMs, steering or pathfinding (`game-ai`) or Unreal BT, EQS and StateTree (`unreal-behavior-trees`).",
   "tags": [
+    "discipline",
+    "ai",
     "behavior",
     "trees",
-    "utility"
+    "utility",
+    "game-dev"
   ],
   "source_repos": [],
-  "version": "1.0.0",
-  "updated": "2026-10-29",
+  "version": "2.0.0",
+  "updated": "2026-12-05",
   "source_snapshot": {},
   "license": "Apache-2.0",
   "origin": "third-party",
   "upstream": {
     "repo": "gamedev-skills/awesome-gamedev-agent-skills",
     "path": "skills/disciplines/ai-behavior-trees-utility-ai/SKILL.md",
-    "commit": "19d93f97c9c1ea0f8b306e77aa81e0d3e352d3e9"
+    "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
   },
-  "description_source": "derived-from-body"
+  "description_source": "upstream"
 }

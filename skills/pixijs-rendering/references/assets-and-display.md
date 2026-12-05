@@ -4,6 +4,15 @@ Depth on the v8 asset pipeline and the display-object types beyond `Sprite`. The
 `SKILL.md` covers the boot path and scene graph; this file fills in textures and
 the other things you draw.
 
+Contents:
+
+- The `Assets` system (aliases, sprite sheets, background loading, unloading)
+- Texture settings
+- Display object types: `AnimatedSprite`, `Graphics`, `Text` and `BitmapText`,
+  `TilingSprite`, `ParticleContainer`
+- Filters
+- Cleanup (destroy options, `cacheAsTexture`, app teardown, context loss)
+
 ## The `Assets` system (v8)
 
 `Assets` replaces the v7 `Loader`. It caches by URL/alias, so calling
@@ -42,7 +51,7 @@ const runFrames = sheet.animations['hero_run'];            // Texture[] for anim
 ## Texture settings
 
 ```js
-import { Texture } from 'pixi.js';
+import { Rectangle, Texture } from 'pixi.js';
 
 texture.source.scaleMode = 'nearest';  // crisp pixel art ('linear' is the default)
 const sub = new Texture({ source: texture.source, frame: new Rectangle(0, 0, 16, 16) });
@@ -155,10 +164,9 @@ rate — apply sparingly and remove (`obj.filters = null`) when not needed.
 - `removeChild(child)` detaches but does **not** free GPU memory.
 - `child.destroy()` frees the display object; pass options to also destroy its
   texture: `sprite.destroy({ texture: true, textureSource: true })`.
-- Destroy a whole subtree with `container.destroy({ children: true })`. If a
-  container has `cacheAsTexture(true)` on it, turn it off with
-  `cacheAsTexture(false)` before destroying. (`cacheAsBitmap` from v7 is renamed to
-  the `cacheAsTexture()` method.)
+- Destroy a whole subtree with `container.destroy({ children: true })`; a container
+  with `cacheAsTexture()` on releases its cached texture as part of `destroy()`.
+  (`cacheAsBitmap` from v7 is renamed to the `cacheAsTexture()` method.)
 - `Assets.unload(urlOrAlias)` frees a loaded asset's GPU/CPU memory.
 - Tearing down the whole app to re-create it in the same tab: use
   `app.destroy({ removeView: true, releaseGlobalResources: true })`. Without

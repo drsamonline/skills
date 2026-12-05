@@ -54,7 +54,7 @@ There are two kinds of skill:
   + SEO conventions, the auto-updating showcase hub, the open-data pipeline, the
   LAN single-server architecture, the theme-aware GitHub profile, optical file
   transfer, embedded-bundle feature gating, and safe repository cleanup.
-- **Imported first-party skills** — 1445 skills carry `upstream` provenance naming one of 63 public
+- **Imported first-party skills** — 1449 skills carry `upstream` provenance naming one of 63 public
   collections (Google, Anthropic, Vercel Labs, Hugging Face, Cloudflare, MiniMax, LambdaTest,
   Browser-ACT and others), deduplicated by topic and kept under their own licences. The remaining
   165 record no upstream: they are the merged pack, the vendored packs and the owner's own skills.
@@ -66,7 +66,7 @@ There are two kinds of skill:
 - **Project skills** — 162 skills name one or more drsamonline repositories in `source_repos`: what
   the project is, how it is built, how it is released, and what makes its workflow distinctive.
 
-**Catalogue:** `1610` skills across 28 categories. The machine-readable index is [`catalog.json`](catalog.json); the landing page is <https://drsamonline.github.io/skills/>.
+**Catalogue:** `1614` skills across 28 categories. The machine-readable index is [`catalog.json`](catalog.json); the landing page is <https://drsamonline.github.io/skills/>.
 
 ## Repository layout
 
@@ -140,7 +140,7 @@ matches the code it describes.
 
 Every skill in the repository, by category, with the one line that tells you whether to open it. The id is the directory: `skills/<id>/SKILL.md` holds the method, `meta.json` its provenance, its licence and its upstream commit. Where a category has an index pack, the pack is named first — it is the routing table for that category.
 
-`1610` skills across 28 categories. The descriptions here are one-line summaries; the full trigger text is the `description` field in `meta.json` and at the top of each `SKILL.md`.
+`1614` skills across 28 categories. The descriptions here are one-line summaries; the full trigger text is the `description` field in `meta.json` and at the top of each `SKILL.md`.
 
 ### Web app patterns (`web-app-patterns`) — 33 skills
 
@@ -1756,92 +1756,96 @@ Index pack: [`pack-google-workspace`](skills/pack-google-workspace/SKILL.md).
 | [`recipe-sheets](skills/recipe-sheets/SKILL.md) | Sheets recipes — read, compare, duplicate, export, track. | Apache-2.0 |
 | [`recipe-workspace-admin](skills/recipe-workspace-admin/SKILL.md) | Workspace admin recipes — tasks, forms, classroom, contacts, personas. | Apache-2.0 |
 
-### Game development (`game-dev`) — 80 skills
+### Game development (`game-dev`) — 84 skills
 
-Index pack: [`pack-game-dev`](skills/pack-game-dev/SKILL.md).
+Index packs: [`game-dev-essentials`](skills/game-dev-essentials/SKILL.md) (routes all of them by engine and task) and [`pack-game-dev`](skills/pack-game-dev/SKILL.md).
 
 | Skill | What it does | Licence |
 |---|---|---|
-| [`ai-behavior-trees-utility-ai](skills/ai-behavior-trees-utility-ai/SKILL.md) | Two complementary ways to structure NPC decision-making, plus how to combine them. | Apache-2.0 |
-| [`audio-design](skills/audio-design/SKILL.md) | Game audio is a mixing graph plus a music system. | Apache-2.0 |
-| [`bevy-ecs](skills/bevy-ecs/SKILL.md) | Structure a Bevy game in Rust around the Entity Component System: the App and plugins, components and resources, systems with… | Apache-2.0 |
-| [`camera-systems](skills/camera-systems/SKILL.md) | The camera is the player's window; bad camera work makes a good game feel awful. | Apache-2.0 |
-| [`card-game](skills/card-game/SKILL.md) | A playbook for card games — card data, the deck/hand/discard zones, the turn structure, and how card effects resolve. | Apache-2.0 |
-| [`create-game-assets](skills/create-game-assets/SKILL.md) | Plan, generate, source, normalize, and validate cohesive visual game assets. | Apache-2.0 |
-| [`defold-core](skills/defold-core/SKILL.md) | Structure, wire and verify a Defold game: editor resource files, the Lua script lifecycle, addressing and messages, runtime… | Apache-2.0 |
-| [`dialogue-systems](skills/dialogue-systems/SKILL.md) | Model conversations as a graph: nodes hold lines, choices branch the flow, conditions gate options, and variables remember what… | Apache-2.0 |
-| [`ebitengine-game](skills/ebitengine-game/SKILL.md) | Deliver a game that is understandable, responsive and complete at the requested scope. | Apache-2.0 |
-| [`fps-shooter](skills/fps-shooter/SKILL.md) | A playbook for first-person shooters — the look/move controller, the shooting model, weapon feel, and combat. | Apache-2.0 |
-| [`game-ai](skills/game-ai/SKILL.md) | Build believable NPC behavior from three separable layers: decide (what to do), steer (how to move there), and path (how to route… | Apache-2.0 |
-| [`game-feel](skills/game-feel/SKILL.md) | The difference between a mechanic that works and one that feels good is feedback: the layered, slightly-exaggerated response an… | Apache-2.0 |
-| [`game-jam](skills/game-jam/SKILL.md) | Turn a theme and a fixed deadline into a finished, submitted game. | Apache-2.0 |
-| [`game-ui-ux](skills/game-ui-ux/SKILL.md) | Build HUDs and menus that stay correct on a phone, an ultrawide monitor, and a TV across a gamepad and a mouse. | Apache-2.0 |
-| [`godot-2d-movement](skills/godot-2d-movement/SKILL.md) | Build responsive 2D character controllers with CharacterBody2D and the argument-less moveandslide(). | Apache-2.0 |
-| [`godot-3d-essentials](skills/godot-3d-essentials/SKILL.md) | Assemble a working 3D scene: transforms, camera, lights, environment/post, materials, and GridMap blockouts. | Apache-2.0 |
-| [`godot-animation](skills/godot-animation/SKILL.md) | Choose and drive the right animation tool: AnimationPlayer (clips), AnimationTree (blending/state machines), or Tween (short… | Apache-2.0 |
-| [`godot-audio](skills/godot-audio/SKILL.md) | Play SFX and music, route them through buses, control volume in decibels, and time gameplay to the beat. | Apache-2.0 |
-| [`godot-csharp](skills/godot-csharp/SKILL.md) | Write Godot game code in C#: node subclasses, the engine lifecycle, exports, signals as events, and GDScript interop. | Apache-2.0 |
-| [`godot-export](skills/godot-export/SKILL.md) | Turn a project into runnable platform builds via export presets and the command line, and handle the web/dedicated-server gotchas. | Apache-2.0 |
-| [`godot-gdscript](skills/godot-gdscript/SKILL.md) | Write correct, statically typed GDScript and use the node lifecycle and signal system the way the engine intends. | Apache-2.0 |
-| [`godot-gdscript-headless-testing](skills/godot-gdscript-headless-testing/SKILL.md) | Run GDScript tests from the command line, without the editor GUI, and get a real process exit code CI can act on. | Apache-2.0 |
-| [`godot-multiplayer](skills/godot-multiplayer/SKILL.md) | Connect peers, call functions remotely with @rpc, assign authority, and replicate state with… | Apache-2.0 |
-| [`godot-nodes-scenes](skills/godot-nodes-scenes/SKILL.md) | Compose games from nodes and scenes, instance them at runtime, and access the tree without crashing on freed or missing nodes. | Apache-2.0 |
-| [`godot-physics](skills/godot-physics/SKILL.md) | Pick the right physics body, wire up collision layers/masks, detect overlaps, and cast rays. | Apache-2.0 |
-| [`godot-resources](skills/godot-resources/SKILL.md) | Model game data as reusable, Inspector-editable Resource objects instead of hard-coded values, and load/save them as .tres/.res. | Apache-2.0 |
-| [`godot-shaders](skills/godot-shaders/SKILL.md) | Write canvasitem (2D) and spatial (3D) shaders in the Godot Shading Language, animate with TIME/UV, expose uniforms, and read the… | Apache-2.0 |
-| [`godot-signals-groups](skills/godot-signals-groups/SKILL.md) | Decouple nodes with the observer pattern (signals) and act on many nodes at once (groups), instead of hard-coding references… | Apache-2.0 |
-| [`godot-tilemap](skills/godot-tilemap/SKILL.md) | Author tile-based levels with TileMapLayer + TileSet, add per-tile collision and custom data, autotile with terrains, and… | Apache-2.0 |
-| [`godot-ui-control](skills/godot-ui-control/SKILL.md) | Lay out responsive UI with Control anchors and Container nodes, style it with a Theme, and make it navigable by keyboard and… | Apache-2.0 |
-| [`hellgate-procedural-arena-fps](skills/hellgate-procedural-arena-fps/SKILL.md) | Build a Doom-style 2.5D shooter in a browser tab where every texture, mesh and sound is generated at runtime from a seed… | — |
-| [`input-systems](skills/input-systems/SKILL.md) | Never wire gameplay to raw keys. | Apache-2.0 |
-| [`itch-publish](skills/itch-publish/SKILL.md) | Get a build onto an itch.io page and keep it updated. | Apache-2.0 |
-| [`level-design](skills/level-design/SKILL.md) | A level is a sequence of intentional experiences delivered through space. | Apache-2.0 |
-| [`love2d-core](skills/love2d-core/SKILL.md) | Set up and debug the foundation of a LÖVE game in Lua: the callback loop, frame-rate- independent movement, input, and screen… | Apache-2.0 |
-| [`neon-velocity](skills/neon-velocity/SKILL.md) | A procedural retro side-scrolling shooter for Godot 4.3 where every sprite and sound is generated at runtime — no binary assets in… | — |
-| [`pack-game-dev](skills/pack-game-dev/SKILL.md) | Game work in one pack: core loop and feel, level and systems design, engine and language choices, art and audio pipelines,… | mixed |
-| [`phaser-arcade-physics](skills/phaser-arcade-physics/SKILL.md) | Add movement and collision to a Phaser game with the lightweight Arcade Physics engine (AABB rectangles and circles only). | Apache-2.0 |
-| [`phaser-core](skills/phaser-core/SKILL.md) | Set up the foundation of a Phaser game: the Game config, the Scene lifecycle, asset loading, cameras, and passing data between… | Apache-2.0 |
-| [`physics-tuning](skills/physics-tuning/SKILL.md) | Most "bad physics" is not a bug in the engine — it's a mismatch between the fixed-timestep simulation and the variable-rate… | Apache-2.0 |
-| [`pixijs-rendering](skills/pixijs-rendering/SKILL.md) | Set up and structure a PixiJS 8.22 application: the async Application, asset loading via Assets, the Container/Sprite scene… | Apache-2.0 |
-| [`platformer](skills/platformer/SKILL.md) | A playbook for 2D platformers — the run/jump controller "feel", level structure, hazards, and goals. | Apache-2.0 |
-| [`procedural-gen](skills/procedural-gen/SKILL.md) | Generate levels, terrain, and loot from compact rules and a seed. | Apache-2.0 |
-| [`prototype-fast](skills/prototype-fast/SKILL.md) | Get a mechanic into a player's hands fast to learn whether it's worth building. | Apache-2.0 |
-| [`puzzle](skills/puzzle/SKILL.md) | A playbook for grid/board puzzle games — the board model, move input, rule resolution (matching, pushing, logic), scoring, undo,… | Apache-2.0 |
-| [`pygame-core](skills/pygame-core/SKILL.md) | Build the foundation of a pygame game in Python: the main loop, delta-time movement, drawing with Surface/Rect, input, and… | Apache-2.0 |
-| [`roblox-characters](skills/roblox-characters/SKILL.md) | Treat a Player as the durable identity and each Character as a replaceable session with its own references, connections,… | Apache-2.0 |
-| [`roblox-datastores](skills/roblox-datastores/SKILL.md) | Persist data across sessions in Roblox with DataStoreService: loading on join, saving on leave and shutdown, safe updates,… | Apache-2.0 |
-| [`roblox-luau](skills/roblox-luau/SKILL.md) | Script a Roblox experience in Luau: services, Instances, events, the server/client split, and secure cross-boundary communication. | Apache-2.0 |
-| [`roblox-networking](skills/roblox-networking/SKILL.md) | Build explicit request and replication contracts in which the server decides authoritative game state and clients provide input… | Apache-2.0 |
-| [`roblox-physics](skills/roblox-physics/SKILL.md) | Choose deliberately between simulation, character control, hit detection, and visual-only motion; they are different jobs. | Apache-2.0 |
-| [`roblox-simulator-economy](skills/roblox-simulator-economy/SKILL.md) | Choose the economy's numbers with a pacing table before writing gameplay code, then implement them so the server owns every… | Apache-2.0 |
-| [`roblox-studio-workflow](skills/roblox-studio-workflow/SKILL.md) | Work as a collaborator inside an existing place, not as if it were a blank text repository. | Apache-2.0 |
-| [`roblox-ui](skills/roblox-ui/SKILL.md) | Implement deliberate, editable Roblox UI that preserves the experience's visual language and works across supported devices. | Apache-2.0 |
-| [`roguelike](skills/roguelike/SKILL.md) | A playbook for roguelikes — the turn engine, procedural dungeons, field-of-view, permadeath, and run economy. | Apache-2.0 |
-| [`router](skills/router/SKILL.md) | The entry point for game-development work. | Apache-2.0 |
-| [`rpg](skills/rpg/SKILL.md) | A playbook for role-playing games — stats and progression, inventory/equipment, quests, dialogue, and combat. | Apache-2.0 |
-| [`save-systems](skills/save-systems/SKILL.md) | A save file is a serialized snapshot of game state that survives restarts. | Apache-2.0 |
-| [`shader-programming](skills/shader-programming/SKILL.md) | Shaders are small programs that run per vertex and per pixel on the GPU. | Apache-2.0 |
-| [`steam-publish](skills/steam-publish/SKILL.md) | Take a finished build to a live Steam store page. | Apache-2.0 |
-| [`survival-crafting](skills/survival-crafting/SKILL.md) | A playbook for survival-crafting games — the gather → craft → build loop, survival needs, the crafting/tech progression, and base… | Apache-2.0 |
-| [`threejs-gltf-loading](skills/threejs-gltf-loading/SKILL.md) | Load .gltf/.glb models and play their animations in three.js, including compressed geometry (DRACO/Meshopt) and textures (KTX2). | Apache-2.0 |
-| [`threejs-materials-lighting](skills/threejs-materials-lighting/SKILL.md) | Make three.js surfaces look right: pick the correct material, light the scene, enable shadows, and add image-based lighting. | Apache-2.0 |
-| [`threejs-scene-setup](skills/threejs-scene-setup/SKILL.md) | Create the foundation of a three.js app: module loading, the scene/camera/renderer trio, the render loop, responsive resizing,… | Apache-2.0 |
-| [`tower-defense](skills/tower-defense/SKILL.md) | A playbook for tower defense — enemy pathing, wave spawning, tower targeting, and the economy that ties them together. | Apache-2.0 |
-| [`unity-animation](skills/unity-animation/SKILL.md) | Control animation state with Unity 6.3 LTS's Animator and Animator Controllers: parameters, transitions, blend trees, layers, and… | Apache-2.0 |
-| [`unity-build-pipeline](skills/unity-build-pipeline/SKILL.md) | Configure, script, and automate Unity 6.3 LTS player builds: scenes, platform target, scripting backend, stripping, and… | Apache-2.0 |
-| [`unity-csharp-scripting](skills/unity-csharp-scripting/SKILL.md) | Write correct, idiomatic gameplay scripts in Unity 6. | Apache-2.0 |
-| [`unity-input-system](skills/unity-input-system/SKILL.md) | Read input through Unity's Input System package (com.unity.inputsystem 1.x; Unity 6.3 LTS ships 1.20) — action-based,… | Apache-2.0 |
-| [`unity-navmesh](skills/unity-navmesh/SKILL.md) | Give NPCs pathfinding in Unity 6.3 LTS: bake walkable surfaces and move agents around obstacles. | Apache-2.0 |
-| [`unity-physics](skills/unity-physics/SKILL.md) | Make objects move, collide, and detect each other with Unity 6.3 LTS's built-in 3D physics (PhysX). | Apache-2.0 |
-| [`unity-scriptableobjects](skills/unity-scriptableobjects/SKILL.md) | Use ScriptableObject assets to store shared data and decouple systems in Unity 6.3 LTS — configuration, event channels, and… | Apache-2.0 |
-| [`unity-tilemap-2d](skills/unity-tilemap-2d/SKILL.md) | Author and script tile-based 2D levels in Unity 6.3 LTS with the Grid/Tilemap system, the Tile Palette, colliders, and runtime… | Apache-2.0 |
-| [`unreal-behavior-trees](skills/unreal-behavior-trees/SKILL.md) | Author NPC decision-making in UE5 with Behavior Trees driven by a Blackboard: structure the tree with composites, gate branches… | Apache-2.0 |
-| [`unreal-blueprints](skills/unreal-blueprints/SKILL.md) | Structure gameplay logic in Unreal Engine 5 Blueprints: pick the right graph, expose data cleanly, and choose a communication… | Apache-2.0 |
-| [`unreal-cpp-gameplay](skills/unreal-cpp-gameplay/SKILL.md) | Write correct UE5 gameplay C++: the reflection macros that connect C++ to the editor and Blueprints, the Gameplay Framework class… | Apache-2.0 |
-| [`unreal-enhanced-input](skills/unreal-enhanced-input/SKILL.md) | Wire player input the modern UE5 way with the Enhanced Input system: data-driven Input Actions and Mapping Contexts instead of… | Apache-2.0 |
-| [`unreal-niagara](skills/unreal-niagara/SKILL.md) | Build and control real-time visual effects in UE5 with Niagara: understand the System/Emitter/Module hierarchy, expose parameters… | Apache-2.0 |
-| [`unreal-packaging](skills/unreal-packaging/SKILL.md) | Turn a UE5 project into a runnable, distributable build: choose the right build configuration, cook content, set the launch map,… | Apache-2.0 |
-| [`visual-novel](skills/visual-novel/SKILL.md) | A playbook for visual novels — the branching script, the presentation (text box, characters, backgrounds), choices, and the… | Apache-2.0 |
+| [`ai-behavior-trees-utility-ai](skills/ai-behavior-trees-utility-ai/SKILL.md) | Engine-neutral behavior tree and utility AI code for NPCs in any language: Blackboard, reactive composites, decorators and… | Apache-2.0 |
+| [`audio-design](skills/audio-design/SKILL.md) | Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under dialogue, adaptive… | Apache-2.0 |
+| [`bevy-ecs](skills/bevy-ecs/SKILL.md) | Builds and debugs Bevy 0.20 games in Rust: components, Query and Commands systems, schedules, States, observers and headless… | Apache-2.0 |
+| [`camera-systems](skills/camera-systems/SKILL.md) | Builds and tunes game cameras, engine-neutral with Godot and Cinemachine 3 mappings: 2D follow with deadzone and look-ahead… | Apache-2.0 |
+| [`card-game](skills/card-game/SKILL.md) | Designs card games and deckbuilders in any engine: cards as data with one effect interpreter, deck zones, a trigger stack and… | Apache-2.0 |
+| [`create-game-assets](skills/create-game-assets/SKILL.md) | Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel art, tilesets, icons and textures… | Apache-2.0 |
+| [`defold-core](skills/defold-core/SKILL.md) | Builds and debugs Defold 1.14 games in Lua: collections, game objects, input focus, msg.post messaging, factories, collection… | Apache-2.0 |
+| [`dialogue-systems](skills/dialogue-systems/SKILL.md) | Builds engine-neutral branching dialogue with Ink, Yarn Spinner or a small JSON graph runner: lines, choices, conditions… | Apache-2.0 |
+| [`ebitengine-game](skills/ebitengine-game/SKILL.md) | Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry loop, input, pixel-art scaling, text, audio and… | Apache-2.0 |
+| [`fps-shooter](skills/fps-shooter/SKILL.md) | Designs first-person shooter combat in any engine: hitscan vs projectiles, time-to-kill, damage falloff, recoil patterns, ADS… | Apache-2.0 |
+| [`game-ai](skills/game-ai/SKILL.md) | Designs engine-neutral enemy and NPC AI: picks FSM, behavior tree, utility or GOAP, and builds perception, steering and A*… | Apache-2.0 |
+| [`game-dev-essentials](skills/game-dev-essentials/SKILL.md) | One entry point for all 80 game-development skills: detect the engine from project files, then load only the engine, discipline… | Apache-2.0 |
+| [`game-docs](skills/game-docs/SKILL.md) | Writes and maintains a game's design docs: a one-page GDD with a feature index and short feature notes, kept true to the code by… | Apache-2.0 |
+| [`game-feel](skills/game-feel/SKILL.md) | Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased tweens, squash and stretch, and… | Apache-2.0 |
+| [`game-jam](skills/game-jam/SKILL.md) | Plans and ships a game jam entry against a fixed deadline: reads the jam rules, scopes to the clock, keeps a cut list and checks… | Apache-2.0 |
+| [`game-performance-optimization](skills/game-performance-optimization/SKILL.md) | Finds and fixes game frame-rate problems by measurement in Godot, Unity, Unreal or Roblox: CPU- vs GPU-bound, then the biggest… | Apache-2.0 |
+| [`game-ui-ux](skills/game-ui-ux/SKILL.md) | Engine-neutral design rules for game HUDs and menus: anchors and containers, scaling, safe areas, gamepad focus, HUDs driven by… | Apache-2.0 |
+| [`godot-2d-movement](skills/godot-2d-movement/SKILL.md) | Godot 4.7 CharacterBody2D movement in GDScript: platformer run and jump, top-down 8-direction motion, slopes and one-way… | Apache-2.0 |
+| [`godot-3d-essentials](skills/godot-3d-essentials/SKILL.md) | Godot 4.7 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), StandardMaterial3D, GridMap and local… | Apache-2.0 |
+| [`godot-animation](skills/godot-animation/SKILL.md) | Godot 4.7 animation APIs: AnimationPlayer, AnimationTree state machines, AnimatedSprite2D and create_tween() Tweens, with a… | Apache-2.0 |
+| [`godot-audio](skills/godot-audio/SKILL.md) | Godot 4.7 audio APIs: AudioStreamPlayer 2D and 3D, the bus layout, AudioServer volume and mute, polyphony, looping imports and… | Apache-2.0 |
+| [`godot-csharp](skills/godot-csharp/SKILL.md) | C# and .NET in Godot 4.7: partial node classes, the PascalCase lifecycle, [Export] and [Signal], signals as C# events, the… | Apache-2.0 |
+| [`godot-export](skills/godot-export/SKILL.md) | Exports Godot 4.7 projects: templates, export_presets.cfg for desktop, Web and Android, command-line exports and web COOP/COEP… | Apache-2.0 |
+| [`godot-gdscript](skills/godot-gdscript/SKILL.md) | GDScript 2.0 for Godot 4.7: static typing, @export and @onready, await and coroutines, and porting 3.x code. Use for .gd parse… | Apache-2.0 |
+| [`godot-gdscript-headless-testing](skills/godot-gdscript-headless-testing/SKILL.md) | Runs Godot 4.7 GDScript tests with godot --headless and a SceneTree runner that exits non-zero on failure, so CI can gate merges… | Apache-2.0 |
+| [`godot-multiplayer](skills/godot-multiplayer/SKILL.md) | Godot 4.7 high-level multiplayer: ENet host and join, @rpc with rpc_id(), MultiplayerSpawner and MultiplayerSynchronizer, with a… | Apache-2.0 |
+| [`godot-nodes-scenes](skills/godot-nodes-scenes/SKILL.md) | Godot 4.7 scene-tree structure: reusable .tscn scenes, instantiate(), autoloads and a checker for broken res:// paths and uids… | Apache-2.0 |
+| [`godot-physics](skills/godot-physics/SKILL.md) | Godot 4.7 physics API in 2D and 3D: body and Area types, collision_layer and mask bits, Area signals for hurtboxes, RayCast and… | Apache-2.0 |
+| [`godot-resources](skills/godot-resources/SKILL.md) | Godot 4.7 data-driven design with custom Resources: class_name and @export fields, .tres files, shared references vs… | Apache-2.0 |
+| [`godot-shaders](skills/godot-shaders/SKILL.md) | Godot 4.7 Shading Language syntax and pipeline: canvas_item, spatial and particle shaders, built-ins, ShaderMaterial wiring, a… | Apache-2.0 |
+| [`godot-signals-groups](skills/godot-signals-groups/SKILL.md) | Godot 4.7 signals and node groups: typed signals, connect() with Callables, one-shot and deferred connections, event-bus… | Apache-2.0 |
+| [`godot-tilemap](skills/godot-tilemap/SKILL.md) | Godot 4.7 tile maps with TileMapLayer and TileSet: atlas sources, data layers, terrain autotiling and set_cell or local_to_map at… | Apache-2.0 |
+| [`godot-ui-control](skills/godot-ui-control/SKILL.md) | Godot 4.7 Control-node API for menus and HUDs: anchors, Containers, Theme and StyleBox, focus neighbours and stretch settings… | Apache-2.0 |
+| [`hellgate-procedural-arena-fps](skills/hellgate-procedural-arena-fps/SKILL.md) | Build a Doom-style 2.5D shooter in a browser tab where every texture, mesh and sound is generated at runtime from a seed string —… | Apache-2.0 |
+| [`input-systems](skills/input-systems/SKILL.md) | Engine-neutral input architecture with Godot InputMap code: named actions, stick deadzones, buffered presses and rebinding with… | Apache-2.0 |
+| [`itch-publish](skills/itch-publish/SKILL.md) | Publishes and updates games on itch.io with the butler CLI: butler push to user/game:channel, channel platform tags, HTML5… | Apache-2.0 |
+| [`level-design](skills/level-design/SKILL.md) | Engine-neutral level design with Godot checks: player metrics from the real controller, key and ability gating with a soft-lock… | Apache-2.0 |
+| [`love2d-core](skills/love2d-core/SKILL.md) | Builds and debugs LÖVE (Love2D) 11.x games in Lua: main.lua callbacks, conf.lua, fixed steps, crisp pixel-art scaling… | Apache-2.0 |
+| [`neon-velocity](skills/neon-velocity/SKILL.md) | A procedural retro side-scrolling shooter for Godot 4.3 where every sprite and sound is generated at runtime — no binary assets… | Apache-2.0 |
+| [`pack-game-dev](skills/pack-game-dev/SKILL.md) | Game work in one pack: core loop and feel, level and systems design, engine and language choices, art and audio pipelines… | mixed |
+| [`phaser-arcade-physics](skills/phaser-arcade-physics/SKILL.md) | Phaser 4 Arcade Physics movement and collision: bodies, velocity, gravity, colliders vs overlaps, groups and bullet pools. Use… | Apache-2.0 |
+| [`phaser-core](skills/phaser-core/SKILL.md) | Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the loader, scene transitions and… | Apache-2.0 |
+| [`physics-tuning](skills/physics-tuning/SKILL.md) | Engine-neutral physics tuning with Godot checks: fixed timestep and interpolation, CCD against tunnelling, damping, solver… | Apache-2.0 |
+| [`pixijs-rendering](skills/pixijs-rendering/SKILL.md) | Builds and debugs 2D browser game rendering with PixiJS v8: async init, Assets loading, the Container and Sprite scene graph… | Apache-2.0 |
+| [`platformer](skills/platformer/SKILL.md) | Designs 2D platformers in any engine: jump feel (coyote time, jump buffering, variable height, fall gravity, corner correction)… | Apache-2.0 |
+| [`procedural-gen](skills/procedural-gen/SKILL.md) | Engine-neutral procedural generation in Python with Godot and Unity mappings: seeded RNG, dungeon layouts, wave function… | Apache-2.0 |
+| [`prototype-fast](skills/prototype-fast/SKILL.md) | Builds a throwaway playable prototype in about an hour to answer one question, usually "is this mechanic fun?": a one-question… | Apache-2.0 |
+| [`puzzle](skills/puzzle/SKILL.md) | Designs grid and logic puzzle games in any engine: match-3 cascades, Sokoban pushing, unique-solution grids (nonogram, Sudoku)… | Apache-2.0 |
+| [`pygame-core](skills/pygame-core/SKILL.md) | Builds and debugs 2D games in Python with pygame-ce (imported as pygame): the event-update-draw loop, delta time, Surfaces and… | Apache-2.0 |
+| [`roblox-characters](skills/roblox-characters/SKILL.md) | Roblox player characters: CharacterAdded lifecycle, Humanoid and HumanoidRootPart, R6, R15 and custom rigs, respawn and Tools… | Apache-2.0 |
+| [`roblox-datastores](skills/roblox-datastores/SKILL.md) | Roblox DataStoreService persistence: load on join, save on leave and BindToClose, UpdateAsync vs SetAsync, session locking and… | Apache-2.0 |
+| [`roblox-luau](skills/roblox-luau/SKILL.md) | Roblox Luau scripting and code structure: services, Instances, Script vs LocalScript vs ModuleScript, the task library and typed… | Apache-2.0 |
+| [`roblox-networking](skills/roblox-networking/SKILL.md) | Roblox client-server networking and anti-exploit: RemoteEvent and RemoteFunction contracts, server authority, rate limits, hit… | Apache-2.0 |
+| [`roblox-physics](skills/roblox-physics/SKILL.md) | Roblox physics and spatial queries: assemblies, constraints, collision groups, Raycast and Shapecast, and network ownership. Use… | Apache-2.0 |
+| [`roblox-simulator-economy](skills/roblox-simulator-economy/SKILL.md) | Roblox simulator, tycoon and idle-game economies in Luau: upgrade cost curves, income per second, rebirth pacing, big-number… | Apache-2.0 |
+| [`roblox-studio-workflow](skills/roblox-studio-workflow/SKILL.md) | Safely edits an existing Roblox place or Rojo project: finds the source of truth and proves changes with the right test mode or… | Apache-2.0 |
+| [`roblox-ui](skills/roblox-ui/SKILL.md) | Roblox UI with ScreenGui and PlayerGui: ResetOnSpawn, UDim2 scale and offset, UIListLayout flex, safe areas, StyleSheet, gamepad… | Apache-2.0 |
+| [`roguelike](skills/roguelike/SKILL.md) | Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progression, seeded and daily runs… | Apache-2.0 |
+| [`router](skills/router/SKILL.md) | Routes any game-development request to the right skills: detects the engine (Godot, Unity, Unreal, Ebitengine, Bevy, Phaser… | Apache-2.0 |
+| [`rpg](skills/rpg/SKILL.md) | Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, damage formulas, items and… | Apache-2.0 |
+| [`save-systems](skills/save-systems/SKILL.md) | Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atomic writes and versioned… | Apache-2.0 |
+| [`shader-programming](skills/shader-programming/SKILL.md) | Engine-neutral shader technique in GLSL with HLSL equivalents: how dissolve, outline, fresnel rim and post effects work, and… | Apache-2.0 |
+| [`steam-publish](skills/steam-publish/SKILL.md) | Publishes or updates a game on Steam with Steamworks and SteamPipe: depots, app_build .vdf scripts, steamcmd uploads, beta… | Apache-2.0 |
+| [`survival-crafting](skills/survival-crafting/SKILL.md) | Designs survival-crafting loops in any engine: gathering, recipes and tech trees, carry weight, spoilage, hunger and temperature… | Apache-2.0 |
+| [`threejs-gltf-loading](skills/threejs-gltf-loading/SKILL.md) | Loads glTF/GLB models into three.js r187 and plays their animations: GLTFLoader, DRACO, Meshopt and KTX2 decoders, AnimationMixer… | Apache-2.0 |
+| [`threejs-materials-lighting](skills/threejs-materials-lighting/SKILL.md) | Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR environment lighting and… | Apache-2.0 |
+| [`threejs-scene-setup](skills/threejs-scene-setup/SKILL.md) | Sets up and debugs a plain three.js r187 game or 3D scene: import maps, Scene, PerspectiveCamera and WebGLRenderer… | Apache-2.0 |
+| [`tower-defense](skills/tower-defense/SKILL.md) | Designs tower defense games in any engine: lane and maze pathing, wave pacing, targeting priorities, armoured and flying… | Apache-2.0 |
+| [`unity-animation](skills/unity-animation/SKILL.md) | Unity 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend trees, Avatar Mask layers, root… | Apache-2.0 |
+| [`unity-build-pipeline](skills/unity-build-pipeline/SKILL.md) | Builds and ships Unity 6.3 LTS players: Build Profiles, IL2CPP vs Mono, managed stripping with link.xml, scripted BuildPlayer… | Apache-2.0 |
+| [`unity-build-size](skills/unity-build-size/SKILL.md) | Finds and shrinks what makes a Unity 6.3 LTS build too big: Build Report reading, uncompressed textures, glTFast models, PCM… | Apache-2.0 |
+| [`unity-csharp-scripting](skills/unity-csharp-scripting/SKILL.md) | Writes and fixes Unity 6.3 LTS C# gameplay scripts: MonoBehaviour lifecycle, serialization, .meta/GUID discipline and… | Apache-2.0 |
+| [`unity-input-system](skills/unity-input-system/SKILL.md) | Wires Unity 6.3 LTS player input with the Input System package: .inputactions assets, action maps, PlayerInput and control… | Apache-2.0 |
+| [`unity-navmesh](skills/unity-navmesh/SKILL.md) | Unity 6.3 LTS pathfinding with the AI Navigation package: NavMeshSurface baking, NavMeshAgent, NavMeshLink jumps and runtime… | Apache-2.0 |
+| [`unity-physics](skills/unity-physics/SKILL.md) | Unity 6.3 LTS physics in 3D and 2D: Rigidbody and Rigidbody2D, forces and linearVelocity, the layer collision matrix and… | Apache-2.0 |
+| [`unity-scriptableobjects](skills/unity-scriptableobjects/SKILL.md) | Unity 6.3 LTS data and decoupling with ScriptableObjects: CreateAssetMenu config assets, shared runtime variables, event channels… | Apache-2.0 |
+| [`unity-tilemap-2d](skills/unity-tilemap-2d/SKILL.md) | Unity 6.3 LTS 2D tilemaps: the Tile Palette, Tilemap Collider 2D with a Composite Collider, Rule Tiles and runtime SetTile. Use… | Apache-2.0 |
+| [`unreal-behavior-trees](skills/unreal-behavior-trees/SKILL.md) | Unreal Engine 5 (UE 5.8) NPC AI with Behavior Trees, Blackboards, EQS and StateTree: decorators with Observer Aborts, C++ BTTask… | Apache-2.0 |
+| [`unreal-blueprints](skills/unreal-blueprints/SKILL.md) | Unreal Engine 5 (UE 5.8) Blueprint visual scripting: Blueprint Classes vs the Level Blueprint, Event Graph, and Cast, Interfaces… | Apache-2.0 |
+| [`unreal-cpp-gameplay](skills/unreal-cpp-gameplay/SKILL.md) | Unreal Engine 5 (UE 5.8) C++ gameplay code: UCLASS and UPROPERTY reflection, the Gameplay Framework, GC-safe pointers, Build.cs… | Apache-2.0 |
+| [`unreal-enhanced-input](skills/unreal-enhanced-input/SKILL.md) | Unreal Engine 5 (UE 5.8) player input with Enhanced Input: Input Actions (IA_), Mapping Contexts (IMC_), ETriggerEvent bindings… | Apache-2.0 |
+| [`unreal-niagara](skills/unreal-niagara/SKILL.md) | Unreal Engine 5 (UE 5.8) Niagara VFX: systems, emitters, User parameters, spawning from C++ or Blueprints, bounds and GPU vs CPU… | Apache-2.0 |
+| [`unreal-packaging](skills/unreal-packaging/SKILL.md) | Packages and ships Unreal Engine 5 (UE 5.8) projects: Shipping builds, cooking, pak/IoStore and RunUAT BuildCookRun with UAT and… | Apache-2.0 |
+| [`visual-novel](skills/visual-novel/SKILL.md) | Builds visual novels and choice-driven stories in Ren'Py or any engine: routes and endings, save-anywhere, backlog… | Apache-2.0 |
 
 ### Product management (`product-management`) — 78 skills
 
@@ -1963,7 +1967,7 @@ try to resolve a SHA for a skill that has no upstream repository.
 
 ### The multi-repo import
 
-1445 skills carry `upstream` provenance naming one of 63 public skill
+1449 skills carry `upstream` provenance naming one of 63 public skill
 collections, at the commits recorded in each `meta.json`. The
 import is a **deduplicated** one: where two repositories shipped the same topic
 the fullest version is kept and the others are listed under *Upstream variants*
