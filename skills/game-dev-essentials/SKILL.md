@@ -232,7 +232,7 @@ and **C / raylib** — plus in-house JS engines. Start from the matching line.
   skill at all. State the gap; do not fabricate a binding.
 - **`steam-publish` is uploads only.** Steamworks SDK calls in game code belong to the engine's
   Steam binding (GodotSteam, Steamworks.NET, Facepunch, Online Subsystem Steam).
-- **`game-performance-optimization` is imported as `game-performance-optimization`.** This repository
+- **Upstream's `performance-optimization` is imported here as `game-performance-optimization`.** This repository
   already owns that id for the addyosmani engineering skill, so the game-dev discipline sits under a
   distinct id. Read `game-performance-optimization` for frame budgets, draw calls and profiling.
 - **One skill per job.** If two skills match, the ownership tables in the individual descriptions
