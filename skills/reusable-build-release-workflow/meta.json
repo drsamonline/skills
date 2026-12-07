@@ -17,10 +17,10 @@
     "HMS"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "app-builder": "f181238a709f3b124dbf30e1f7c6835ccbe6321f",
-    "HMS": "5b8d24fb310b384be0a4d698f8189e9dcb86206d"
+    "app-builder": "b5a18bb48b0ed6ef6ad4ae10d4b246025cde1e35",
+    "HMS": "7819023cec9a8575b77b53d938faef0b1dbe81b1"
   },
   "subskills": [
     "pyinstaller-portable-exe-launcher",

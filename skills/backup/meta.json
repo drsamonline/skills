@@ -15,9 +15,9 @@
     "backup"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-16",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "backup": "742c83c44dc32f7e54811b3472affabba64966a4"
+    "backup": "1e6de82bd46bc7c267d1fa550f588a75d4de3b02"
   },
   "subskills": [
     "safe-repo-cleanup"

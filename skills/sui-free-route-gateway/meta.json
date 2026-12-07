@@ -17,9 +17,9 @@
     "sui"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "sui": "b56e96752922f4883dc30fbe21e6524d4e2aa0a9"
+    "sui": "191ad3a83d2ef83c7ecdd1567201e2ebe0b288ac"
   },
   "subskills": [
     "ai-bridge",

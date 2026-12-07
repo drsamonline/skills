@@ -27,11 +27,11 @@
   "updated": "2026-12-07",
   "source_snapshot": {
     "web-kit": "7950b94cd31eda5df334a39194792637fa102bb5",
-    "app-jacquard": "34e7b81f19fcb385844b64f0a0f682292d615c40",
-    "app-clip-loom": "59032b85b00d61c06f7a95b08edce0ec624760b2",
-    "app-endpoints": "605e160ea2760a3fa8059c41fedf3ccc23e75856",
-    "base-bench": "bee8d9782b13e02b2a6fc9fabbe5724ad1d0aef4",
-    "conqueror-os": "67497d68650e1288918244fa7ce675c7e0e47d55"
+    "app-jacquard": "007e5b09713bd140c5ad76ae9bff97ca111f99cc",
+    "app-clip-loom": "f6ed9540dd37341acb49a460b46084bf9853f821",
+    "app-endpoints": "a42cc2c0adadddca3074117a35683acafb8bfff8",
+    "base-bench": "cb3d9c01d006da8d18a3b7db525e491a70506e58",
+    "conqueror-os": "6a889d6e324dcd30262f45d525a2685446678b76"
   },
   "subskills": [
     "export-kit",

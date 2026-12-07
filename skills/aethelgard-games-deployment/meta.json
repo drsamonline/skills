@@ -16,9 +16,9 @@
     "aethelgard-games"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "aethelgard-games": "b9e7033c3f40feef0f9928eed38999c4aba2e12f"
+    "aethelgard-games": "40579db0a87e17ac4ff4e7579c458764f1cb77de"
   },
   "subskills": [
     "aethelgard-engine-rpg",

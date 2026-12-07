@@ -16,9 +16,9 @@
     "corefit-md"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-16",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "corefit-md": "ce8dad61896fd6c632819ce436ee1b4be25049ba"
+    "corefit-md": "08ac1d2e561adb990f680499b3f56ef02fc36ad7"
   },
   "subskills": [
     "offline-first-single-file-web-app",

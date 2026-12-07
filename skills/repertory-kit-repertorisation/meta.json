@@ -19,12 +19,12 @@
     "homoeopathic-materia-medica-repertory-json"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "repertory-kit": "75d56543c29daf8dc11ef425437079ca823c6a16",
-    "boericke-repertory": "d3adca4e2093adbd70660fc03c14dce212ecff62",
+    "repertory-kit": "21451f6773389c60bd864710b3b606f692b74825",
+    "boericke-repertory": "fcef9aa867938c7a6cf5601f43f937fc37f0db4b",
     "kent-repertory-explorer": "43a4d9ff2c144e820bdd81a382c3676000afa4e0",
-    "homoeopathic-materia-medica-repertory-json": "41b2e2e4954c483e3215bd028a348ccb73c5b647"
+    "homoeopathic-materia-medica-repertory-json": "777abedc23a5d9cfae0940e0ecfb53607f8b5897"
   },
   "subskills": [
     "open-data-extraction-pipeline",

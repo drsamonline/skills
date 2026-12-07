@@ -18,9 +18,9 @@
     "search-kit"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-16",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "ml-kit": "aa0713f5f456396a19a481fc99b84ba4b105e247",
-    "search-kit": "32675b6f974268266d9efcb46b095a5b82f1b30b"
+    "ml-kit": "afc402b07bbbd53705a37798c50eaf73168dbc0d",
+    "search-kit": "1fcf0a4c6f289df5ef84c3826e4ab9076cbe9368"
   }
 }

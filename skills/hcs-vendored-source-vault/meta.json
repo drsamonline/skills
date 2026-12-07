@@ -15,9 +15,9 @@
     "HCS"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "HCS": "3817bd705348943e8fe9a929eae2fcbb36a2704b"
+    "HCS": "a7a74473322aa2109738a143ec6c26da30e94fcb"
   },
   "subskills": [
     "ziptastic",

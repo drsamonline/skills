@@ -17,9 +17,9 @@
     "remedy-relationship-explorer"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "remedy-relationship-explorer": "e7ba2ac5c185a61ba4c375575a88137587590bbd"
+    "remedy-relationship-explorer": "794611b807199bd5c46a13313588ac63cdf23229"
   },
   "subskills": [
     "offline-first-single-file-web-app",

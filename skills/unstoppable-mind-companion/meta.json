@@ -16,9 +16,9 @@
     "unstoppable-mind-companion"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "unstoppable-mind-companion": "7dc231b4a15d9c4c4822fc5618e68e0450082d48"
+    "unstoppable-mind-companion": "677da16d8870300037e3e0f9ff71443b27262b9a"
   },
   "subskills": [
     "offline-first-single-file-web-app",

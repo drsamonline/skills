@@ -1,8 +1,8 @@
 {
   "id": "form-kit",
-  "name": "Form kit \u2014 24 controls with one validation pass",
+  "name": "Form kit — 24 controls with one validation pass",
   "category": "frontend-ui",
-  "description": "The form controls every app in this fleet hand-rolls \u2014 inputs, selects, a date picker, OTP boxes, uploads, checkboxes, switches, sliders, rating, toggles, colour swatches \u2014 behind one API (`wrap`, `value()`, `set()`, `on()`) and one validation pass, in a single dependency-free file.",
+  "description": "The form controls every app in this fleet hand-rolls — inputs, selects, a date picker, OTP boxes, uploads, checkboxes, switches, sliders, rating, toggles, colour swatches — behind one API (`wrap`, `value()`, `set()`, `on()`) and one validation pass, in a single dependency-free file.",
   "tags": [
     "form-kit",
     "forms",
@@ -16,9 +16,9 @@
     "form-kit"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-16",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "form-kit": "0456875ed192d846c85317f0da1d181198ae026c"
+    "form-kit": "16bc723cf6011a9cca3fa8fc4f8826d59ea62b23"
   },
   "subskills": [
     "ui-kit",

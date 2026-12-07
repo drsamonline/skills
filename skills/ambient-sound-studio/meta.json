@@ -18,9 +18,9 @@
     "ambient-sound-studio"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "ambient-sound-studio": "ca8a47d9cdaa70d6af0c723385b613d7eca12b36"
+    "ambient-sound-studio": "ebb6ce5f6b95c9651abcf59274cf3abbec50504f"
   },
   "subskills": [
     "offline-first-single-file-web-app",

@@ -21,7 +21,7 @@
   "version": "1.0.0",
   "updated": "2026-12-07",
   "source_snapshot": {
-    "APEX": "9d934c3b0910838575e6257833c94fdbbe99589f"
+    "APEX": "5364f8f906d3a7216a9436eb8988d4008a0d566c"
   },
   "subskills": [
     "game-kit-fixed-timestep"

@@ -19,9 +19,9 @@
     "app-builder"
   ],
   "version": "1.1.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "app-builder": "f181238a709f3b124dbf30e1f7c6835ccbe6321f"
+    "app-builder": "b5a18bb48b0ed6ef6ad4ae10d4b246025cde1e35"
   },
   "subskills": [
     "pyinstaller-portable-exe-launcher",

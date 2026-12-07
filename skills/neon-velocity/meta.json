@@ -15,9 +15,9 @@
     "neon-velocity"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-16",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "neon-velocity": "d077f2ec29ce93167fd64cc7cd04911dff12947b"
+    "neon-velocity": "ebe7b04fc108eab92eaeec4347165dce9deb6bf6"
   },
   "subskills": [
     "art-kit",

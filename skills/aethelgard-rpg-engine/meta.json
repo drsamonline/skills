@@ -16,9 +16,9 @@
     "aethelgard-rpg-engine"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "aethelgard-rpg-engine": "db2c03cd360bec9601541571ef7e7b912735c783"
+    "aethelgard-rpg-engine": "d108d08e33c188deb52db8ad174e7bb2fdff31ba"
   },
   "subskills": [
     "repo-presentation",

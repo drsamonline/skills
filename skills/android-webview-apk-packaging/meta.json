@@ -18,10 +18,10 @@
     "open-materia-medica"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "app-builder": "f181238a709f3b124dbf30e1f7c6835ccbe6321f",
-    "open-materia-medica": "039c25424896e36961e65c6cedd391f4f286b6a0"
+    "app-builder": "b5a18bb48b0ed6ef6ad4ae10d4b246025cde1e35",
+    "open-materia-medica": "213b6bf26d7839bddcfbe5e6e7839547c7b93ff3"
   },
   "subskills": [
     "reusable-build-release-workflow",

@@ -18,9 +18,9 @@
     "smartbill-app"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "smartbill-app": "d0d9561cf2a66297ac5fdf1606b390f37801209c"
+    "smartbill-app": "ed5a42a233d6106203de7487a135a96dfc4c355d"
   },
   "subskills": [
     "offline-first-single-file-web-app",

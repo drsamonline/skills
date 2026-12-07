@@ -15,9 +15,9 @@
     "app-organon-reader"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "app-organon-reader": "3872dae4354afd7d55c747ba899740562397575d"
+    "app-organon-reader": "e6097c30419715084b213b4ab43188f7c36d139c"
   },
   "subskills": [
     "offline-first-single-file-web-app",

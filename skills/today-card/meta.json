@@ -15,9 +15,9 @@
     "today-card"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "today-card": "653cf2baeaf2a350fe73a196c938f2b6ac0ca20e"
+    "today-card": "cfde5c1ed60fa91d04bab9aca42d1bc45e7e2e2c"
   },
   "subskills": [
     "web-kit",

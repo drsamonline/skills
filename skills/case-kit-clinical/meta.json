@@ -19,12 +19,12 @@
     "HMS"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "case-kit": "bfdc22bed059c0738d1041e2fbe979f47f2aaabe",
-    "skin-case-tracker": "ab3d8c242326eef7f7a06329642b9601ac95089f",
-    "app-encrypted-case-log": "a4578b17a0b9df32da16e745926765ed204403e6",
-    "HMS": "5b8d24fb310b384be0a4d698f8189e9dcb86206d"
+    "case-kit": "26b43e47eaaf3582b720c1ec5ae49dc55574c497",
+    "skin-case-tracker": "e78545f9f64251037118bde2d1b264b14e666e3f",
+    "app-encrypted-case-log": "437a7d0d683a4d4e1d8366b70c32f6b99543de0b",
+    "HMS": "7819023cec9a8575b77b53d938faef0b1dbe81b1"
   },
   "subskills": [
     "crypto-kit-aes-gcm",

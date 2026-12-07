@@ -16,9 +16,9 @@
     "open-materia-medica"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "open-materia-medica": "039c25424896e36961e65c6cedd391f4f286b6a0"
+    "open-materia-medica": "213b6bf26d7839bddcfbe5e6e7839547c7b93ff3"
   },
   "subskills": [
     "android-webview-apk-packaging",

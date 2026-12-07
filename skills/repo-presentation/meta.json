@@ -17,11 +17,11 @@
     "app-lantern"
   ],
   "version": "1.3.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "app-thermals": "b2dcc8cc65c8fff6443bd5bd82e909616fa90442",
-    "app-jacquard": "34e7b81f19fcb385844b64f0a0f682292d615c40",
-    "app-lantern": "1abcfb4a84fcd33498e23beb0c5afde654806f45"
+    "app-thermals": "629e464d74267639d70946e0bdc88b67f5b93400",
+    "app-jacquard": "007e5b09713bd140c5ad76ae9bff97ca111f99cc",
+    "app-lantern": "b9d8f11947dd3b3e6bd18db34efe99ae808eb2b8"
   },
   "license": "PolyForm-Noncommercial-1.0.0",
   "origin": "estate",

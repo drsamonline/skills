@@ -22,15 +22,15 @@
     "app-thermals"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
     "forge": "d940798d558ce052792e450affb147689bd9b924",
     "registry": "88291792794bf70bfff12ff72357be0ddd149144",
-    "control-panel": "8db4fde03c4a6a075bb60840b758f7c8c9bae3c8",
-    "All4ONE": "70bcd2a5b2be39e0d4f9f45675ab6e396fbea8d2",
-    "HCS": "3817bd705348943e8fe9a929eae2fcbb36a2704b",
-    "HMS": "5b8d24fb310b384be0a4d698f8189e9dcb86206d",
-    "app-thermals": "b2dcc8cc65c8fff6443bd5bd82e909616fa90442"
+    "control-panel": "11235ebc8b4b896776dd83747d828d971078edfd",
+    "All4ONE": "9765d832c5047e977e548c7e16378bb4854c78a1",
+    "HCS": "a7a74473322aa2109738a143ec6c26da30e94fcb",
+    "HMS": "7819023cec9a8575b77b53d938faef0b1dbe81b1",
+    "app-thermals": "629e464d74267639d70946e0bdc88b67f5b93400"
   },
   "subskills": [
     "safe-repo-cleanup",

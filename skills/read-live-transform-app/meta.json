@@ -16,9 +16,9 @@
     "read-live-transform-app"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "read-live-transform-app": "97ed1bb68795b69df5046f890fc5c28865e9bec1"
+    "read-live-transform-app": "f5873dd6bf1139a8585be00c4a6f1b10b6f8c4be"
   },
   "subskills": [
     "offline-first-single-file-web-app",

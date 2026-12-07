@@ -16,9 +16,9 @@
     "game-kit"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "audio-kit": "096176edc669cc563b9c7e93f84a1a87697a88eb",
-    "game-kit": "79ab0a74bf22d2ebca37799478a17e73f3f6d39a"
+    "audio-kit": "da153cb37d86375bd8513e71a30fd5989aaf3036",
+    "game-kit": "351df5a2a76da5b9d279f911d7c687917e475bd7"
   }
 }

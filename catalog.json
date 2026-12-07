@@ -56,15 +56,15 @@
         "idle-city-ages-of-growth"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "conqueror-os": "67497d68650e1288918244fa7ce675c7e0e47d55",
-        "ambient-sound-studio": "ca8a47d9cdaa70d6af0c723385b613d7eca12b36",
-        "neon-runner": "7f322e07269d09929e43ecb807317092b47c459c",
-        "boericke-repertory": "d3adca4e2093adbd70660fc03c14dce212ecff62",
-        "bmi-bmr-tdee-macros-fluid-calculator": "4de67ab0d6e3208c297bac4637d0e95726953ce3",
-        "retro-strike": "abdaa87b643e1b734d0ff1b362c0dbc13e0e0e7b",
-        "idle-city-ages-of-growth": "a0b7b93c7a77f7a7819e95e66faf59d554b7dc7c"
+        "conqueror-os": "6a889d6e324dcd30262f45d525a2685446678b76",
+        "ambient-sound-studio": "ebb6ce5f6b95c9651abcf59274cf3abbec50504f",
+        "neon-runner": "6ed9efcb931129e9b1a0818fbedd4c5868f9dde9",
+        "boericke-repertory": "fcef9aa867938c7a6cf5601f43f937fc37f0db4b",
+        "bmi-bmr-tdee-macros-fluid-calculator": "d49606316c5c89f144cb98032cffb33692bb6ff4",
+        "retro-strike": "ded5ad703e3ef16493a91ff393c58315520713e6",
+        "idle-city-ages-of-growth": "5f2e2ac98919f8e3b7e87db533187bb21df47b9e"
       },
       "subskills": [
         "static-landing-page-seo",
@@ -92,10 +92,10 @@
         "open-materia-medica"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "app-builder": "f181238a709f3b124dbf30e1f7c6835ccbe6321f",
-        "open-materia-medica": "039c25424896e36961e65c6cedd391f4f286b6a0"
+        "app-builder": "b5a18bb48b0ed6ef6ad4ae10d4b246025cde1e35",
+        "open-materia-medica": "213b6bf26d7839bddcfbe5e6e7839547c7b93ff3"
       },
       "subskills": [
         "reusable-build-release-workflow",
@@ -122,10 +122,10 @@
         "All4ONE"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "app-builder": "f181238a709f3b124dbf30e1f7c6835ccbe6321f",
-        "All4ONE": "70bcd2a5b2be39e0d4f9f45675ab6e396fbea8d2"
+        "app-builder": "b5a18bb48b0ed6ef6ad4ae10d4b246025cde1e35",
+        "All4ONE": "9765d832c5047e977e548c7e16378bb4854c78a1"
       },
       "subskills": [
         "reusable-build-release-workflow",
@@ -151,10 +151,10 @@
         "HMS"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "app-builder": "f181238a709f3b124dbf30e1f7c6835ccbe6321f",
-        "HMS": "5b8d24fb310b384be0a4d698f8189e9dcb86206d"
+        "app-builder": "b5a18bb48b0ed6ef6ad4ae10d4b246025cde1e35",
+        "HMS": "7819023cec9a8575b77b53d938faef0b1dbe81b1"
       },
       "subskills": [
         "pyinstaller-portable-exe-launcher",
@@ -183,12 +183,12 @@
         "conqueror-os"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "app-builder": "f181238a709f3b124dbf30e1f7c6835ccbe6321f",
-        "homoeopathic-materia-medica-repertory-json": "41b2e2e4954c483e3215bd028a348ccb73c5b647",
-        "neon-runner": "7f322e07269d09929e43ecb807317092b47c459c",
-        "conqueror-os": "67497d68650e1288918244fa7ce675c7e0e47d55"
+        "app-builder": "b5a18bb48b0ed6ef6ad4ae10d4b246025cde1e35",
+        "homoeopathic-materia-medica-repertory-json": "777abedc23a5d9cfae0940e0ecfb53607f8b5897",
+        "neon-runner": "6ed9efcb931129e9b1a0818fbedd4c5868f9dde9",
+        "conqueror-os": "6a889d6e324dcd30262f45d525a2685446678b76"
       },
       "subskills": [
         "auto-updating-showcase-hub",
@@ -213,9 +213,9 @@
         "drsamonline.github.io"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "drsamonline.github.io": "d5860ccfd956c99f31579f5917499fe277c3c036"
+        "drsamonline.github.io": "0d0842d2273ff0aac0bb4de0230f78be3128d475"
       },
       "subskills": [
         "static-landing-page-seo"
@@ -242,10 +242,10 @@
         "MATERIA-MEDICA-BUILDER"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "homoeopathic-materia-medica-repertory-json": "41b2e2e4954c483e3215bd028a348ccb73c5b647",
-        "MATERIA-MEDICA-BUILDER": "d2281443c7e787b2970ab554f6028cc9b48b4ae4"
+        "homoeopathic-materia-medica-repertory-json": "777abedc23a5d9cfae0940e0ecfb53607f8b5897",
+        "MATERIA-MEDICA-BUILDER": "b0a8a13d1160fa8b3d23ea29c3f0c1a1ccac00e6"
       },
       "subskills": [
         "offline-first-single-file-web-app"
@@ -271,9 +271,9 @@
         "HMS"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "HMS": "5b8d24fb310b384be0a4d698f8189e9dcb86206d"
+        "HMS": "7819023cec9a8575b77b53d938faef0b1dbe81b1"
       },
       "subskills": [
         "reusable-build-release-workflow"
@@ -300,10 +300,10 @@
         "blinkcode-ai"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "BLINKTRANSFER": "daf6600262ce349c548d19ad8018772628fe0bb0",
-        "blinkcode-ai": "99509e712ba6ebfc5c45ff260a2551244adbc353"
+        "BLINKTRANSFER": "5cbcbffad0195314397486969c71d4e09dc8a3c7",
+        "blinkcode-ai": "41cfa47709f31853f2e37e9d9a723bcae0969871"
       },
       "subskills": [
         "offline-first-single-file-web-app"
@@ -333,9 +333,9 @@
         "All4ONE"
       ],
       "version": "2.0.0",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "All4ONE": "70bcd2a5b2be39e0d4f9f45675ab6e396fbea8d2"
+        "All4ONE": "9765d832c5047e977e548c7e16378bb4854c78a1"
       },
       "subskills": [
         "pyinstaller-portable-exe-launcher",
@@ -362,9 +362,9 @@
         "ULTIMATE-WINDOWS-OPTIMIZER"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-16",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "ULTIMATE-WINDOWS-OPTIMIZER": "7eb588ccc477add2a74d11ab81e5816d05d21f90"
+        "ULTIMATE-WINDOWS-OPTIMIZER": "a5b1eccd356870b34440ce12c6b95ff071fe874a"
       },
       "subskills": [
         "static-landing-page-seo"
@@ -389,9 +389,9 @@
         "TTB"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "TTB": "5df545f9bfbfc5adcc381e1c678acf69a4badf22"
+        "TTB": "d951cfda200dfd4b45657d1458f81dc005c973b9"
       },
       "subskills": [
         "offline-first-single-file-web-app"
@@ -416,9 +416,9 @@
         "CLDR"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "CLDR": "bcb66c0efeb90d7a276b41213703b9fedd32c87e"
+        "CLDR": "4f3eacded4dcefdcb0688784a977ff0ac81185cc"
       },
       "subskills": [
         "static-landing-page-seo"
@@ -443,9 +443,9 @@
         "lockhtml"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "lockhtml": "646294e19f2c0b82719f3972aa485dd25b24d729"
+        "lockhtml": "bcdaf226fa0c3b3714dc74efb18c8777f7139469"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -470,9 +470,9 @@
         "lexora"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "lexora": "f4efb4ba5e63496b6633168c30497f5df70817f4"
+        "lexora": "128693ef2ab435716912e9994f583e07980ef90b"
       },
       "subskills": [
         "static-landing-page-seo"
@@ -498,9 +498,9 @@
         "BLINKTRANSFER"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "BLINKTRANSFER": "daf6600262ce349c548d19ad8018772628fe0bb0"
+        "BLINKTRANSFER": "5cbcbffad0195314397486969c71d4e09dc8a3c7"
       },
       "subskills": [
         "optical-file-transfer",
@@ -526,9 +526,9 @@
         "blinkcode-ai"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "blinkcode-ai": "99509e712ba6ebfc5c45ff260a2551244adbc353"
+        "blinkcode-ai": "41cfa47709f31853f2e37e9d9a723bcae0969871"
       },
       "subskills": [
         "optical-file-transfer",
@@ -554,9 +554,9 @@
         "The_Browser"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "The_Browser": "33992411d8f598c18a933011931aa74002aad3f2"
+        "The_Browser": "15f524c3dfa1901b99ca1c4847f94ee72252af21"
       },
       "subskills": [
         "static-landing-page-seo"
@@ -584,9 +584,9 @@
         "NEO"
       ],
       "version": "1.2.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "NEO": "076d7417d8e458f26b47de3a3988dc76a6b07a6d"
+        "NEO": "dbcf411d9e14b37f7c2bdd7e09c8700bac946489"
       },
       "subskills": [
         "static-landing-page-seo"
@@ -616,9 +616,9 @@
         "neon-runner"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "neon-runner": "7f322e07269d09929e43ecb807317092b47c459c"
+        "neon-runner": "6ed9efcb931129e9b1a0818fbedd4c5868f9dde9"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -644,9 +644,9 @@
         "neon-games"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "neon-games": "804d4205bca3edf615c74c5b22b2d6386185fd66"
+        "neon-games": "7aa8c1cbf1ab6e0cc75baa70b6d5eab714ed4f56"
       },
       "subskills": [
         "neon-engine-open-world",
@@ -671,9 +671,9 @@
         "retro-strike"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "retro-strike": "abdaa87b643e1b734d0ff1b362c0dbc13e0e0e7b"
+        "retro-strike": "ded5ad703e3ef16493a91ff393c58315520713e6"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -699,9 +699,9 @@
         "dance-fight"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "dance-fight": "3ce15ed5f8732765a4efdbf3469faa2d19223b09"
+        "dance-fight": "b2581c793e38d3d7e0ef687207aea9fe296b1555"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -727,9 +727,9 @@
         "idle-city-ages-of-growth"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "idle-city-ages-of-growth": "a0b7b93c7a77f7a7819e95e66faf59d554b7dc7c"
+        "idle-city-ages-of-growth": "5f2e2ac98919f8e3b7e87db533187bb21df47b9e"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -754,9 +754,9 @@
         "aethelgard-games"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "aethelgard-games": "b9e7033c3f40feef0f9928eed38999c4aba2e12f"
+        "aethelgard-games": "40579db0a87e17ac4ff4e7579c458764f1cb77de"
       },
       "subskills": [
         "aethelgard-engine-rpg",
@@ -809,9 +809,9 @@
         "neon-engine"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "neon-engine": "7baebfd92b8bf58d79d8b7f3033361620ed69901"
+        "neon-engine": "b613c7b00686688e118ce99e379a5cf384e4e464"
       },
       "subskills": [
         "neon-games-arcade"
@@ -863,9 +863,9 @@
         "open-materia-medica"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "open-materia-medica": "039c25424896e36961e65c6cedd391f4f286b6a0"
+        "open-materia-medica": "213b6bf26d7839bddcfbe5e6e7839547c7b93ff3"
       },
       "subskills": [
         "android-webview-apk-packaging",
@@ -890,9 +890,9 @@
         "boericke-repertory"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "boericke-repertory": "d3adca4e2093adbd70660fc03c14dce212ecff62"
+        "boericke-repertory": "fcef9aa867938c7a6cf5601f43f937fc37f0db4b"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -918,9 +918,9 @@
         "MATERIA-MEDICA-BUILDER"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "MATERIA-MEDICA-BUILDER": "d2281443c7e787b2970ab554f6028cc9b48b4ae4"
+        "MATERIA-MEDICA-BUILDER": "b0a8a13d1160fa8b3d23ea29c3f0c1a1ccac00e6"
       },
       "subskills": [
         "open-data-extraction-pipeline",
@@ -946,9 +946,9 @@
         "homoeopathic-materia-medica-repertory-json"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-16",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "homoeopathic-materia-medica-repertory-json": "41b2e2e4954c483e3215bd028a348ccb73c5b647"
+        "homoeopathic-materia-medica-repertory-json": "777abedc23a5d9cfae0940e0ecfb53607f8b5897"
       },
       "subskills": [
         "open-data-extraction-pipeline"
@@ -973,9 +973,9 @@
         "remedy-relationship-explorer"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "remedy-relationship-explorer": "e7ba2ac5c185a61ba4c375575a88137587590bbd"
+        "remedy-relationship-explorer": "794611b807199bd5c46a13313588ac63cdf23229"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -1000,9 +1000,9 @@
         "gentle-pediatrics-companion"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "gentle-pediatrics-companion": "2f340886acd0753e96ef7122dac01c25e68bd28b"
+        "gentle-pediatrics-companion": "86c9b1ba24fcc2db47328f5bb326f6e358396aa8"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -1028,9 +1028,9 @@
         "skin-case-tracker"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "skin-case-tracker": "ab3d8c242326eef7f7a06329642b9601ac95089f"
+        "skin-case-tracker": "e78545f9f64251037118bde2d1b264b14e666e3f"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -1056,9 +1056,9 @@
         "whispering-body-first-aid"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "whispering-body-first-aid": "8d031ed7253304a21e0588fee9f4546777f9cc44"
+        "whispering-body-first-aid": "4821566aed44534757248cd1138711056cadf275"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -1084,9 +1084,9 @@
         "HMS"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "HMS": "5b8d24fb310b384be0a4d698f8189e9dcb86206d"
+        "HMS": "7819023cec9a8575b77b53d938faef0b1dbe81b1"
       },
       "subskills": [
         "lan-single-server-architecture",
@@ -1113,9 +1113,9 @@
         "bmi-bmr-tdee-macros-fluid-calculator"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "bmi-bmr-tdee-macros-fluid-calculator": "4de67ab0d6e3208c297bac4637d0e95726953ce3"
+        "bmi-bmr-tdee-macros-fluid-calculator": "d49606316c5c89f144cb98032cffb33692bb6ff4"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -1141,9 +1141,9 @@
         "conqueror-os"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "conqueror-os": "67497d68650e1288918244fa7ce675c7e0e47d55"
+        "conqueror-os": "6a889d6e324dcd30262f45d525a2685446678b76"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -1168,9 +1168,9 @@
         "mnemosyne-companion"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "mnemosyne-companion": "072733b5c1b35149d0eebb601c879986e89f6f90"
+        "mnemosyne-companion": "ed25d33e6d0826294702c607bebaf01fcaf2270e"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -1195,9 +1195,9 @@
         "the-symphony-companion"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "the-symphony-companion": "b9ebc49baf89d543bf83f567bd90fc36bfc42bc4"
+        "the-symphony-companion": "da83d6f9ec6ab0646abab21482e3547376034cb6"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -1222,9 +1222,9 @@
         "unstoppable-mind-companion"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "unstoppable-mind-companion": "7dc231b4a15d9c4c4822fc5618e68e0450082d48"
+        "unstoppable-mind-companion": "677da16d8870300037e3e0f9ff71443b27262b9a"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -1249,9 +1249,9 @@
         "read-live-transform-app"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "read-live-transform-app": "97ed1bb68795b69df5046f890fc5c28865e9bec1"
+        "read-live-transform-app": "f5873dd6bf1139a8585be00c4a6f1b10b6f8c4be"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -1277,9 +1277,9 @@
         "SmartNotes"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "SmartNotes": "f7319a4196f7dbb037d69732051abcf8bc2d8dd1"
+        "SmartNotes": "3d697c45bd22d1e6c33931ef5e081d4a43755858"
       },
       "subskills": [
         "static-landing-page-seo"
@@ -1305,9 +1305,9 @@
         "ambient-sound-studio"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "ambient-sound-studio": "ca8a47d9cdaa70d6af0c723385b613d7eca12b36"
+        "ambient-sound-studio": "ebb6ce5f6b95c9651abcf59274cf3abbec50504f"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -1334,9 +1334,9 @@
         "smartbill-app"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "smartbill-app": "d0d9561cf2a66297ac5fdf1606b390f37801209c"
+        "smartbill-app": "ed5a42a233d6106203de7487a135a96dfc4c355d"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -1361,9 +1361,9 @@
         "Matneo"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "Matneo": "c8c049e89178dd6015685d576d00cc5b3bcc649c"
+        "Matneo": "ae1b7823f4f2548d902bdb590e322f45fc85bea5"
       },
       "subskills": [
         "static-landing-page-seo"
@@ -1390,9 +1390,9 @@
         "app-builder"
       ],
       "version": "1.1.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "app-builder": "f181238a709f3b124dbf30e1f7c6835ccbe6321f"
+        "app-builder": "b5a18bb48b0ed6ef6ad4ae10d4b246025cde1e35"
       },
       "subskills": [
         "pyinstaller-portable-exe-launcher",
@@ -1419,9 +1419,9 @@
         "profile-kit"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-16",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "profile-kit": "c9de2fa491d58be43681ee3bae21d63e99ca9f76"
+        "profile-kit": "eeea5c67919028cdcd238a63b748b7f8191b9d34"
       },
       "subskills": [
         "theme-aware-github-profile",
@@ -1450,11 +1450,11 @@
         "profile-kit"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "drsamonline": "9cafc818fc6d95009318dc94f9088d45c5391fab",
-        "drsamonline.github.io": "d5860ccfd956c99f31579f5917499fe277c3c036",
-        "profile-kit": "c9de2fa491d58be43681ee3bae21d63e99ca9f76"
+        "drsamonline": "f3e32ceabd278812c25a8f2e5f9d9778f7cec207",
+        "drsamonline.github.io": "0d0842d2273ff0aac0bb4de0230f78be3128d475",
+        "profile-kit": "eeea5c67919028cdcd238a63b748b7f8191b9d34"
       },
       "subskills": [
         "profile-kit",
@@ -1494,23 +1494,23 @@
         "ziptastic"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "skills": "05294be13d8e322ba3fe1724d8a3c01363c969dd",
-        "NEO": "076d7417d8e458f26b47de3a3988dc76a6b07a6d",
-        "HMS": "5b8d24fb310b384be0a4d698f8189e9dcb86206d",
-        "BLINKTRANSFER": "daf6600262ce349c548d19ad8018772628fe0bb0",
-        "conqueror-os": "67497d68650e1288918244fa7ce675c7e0e47d55",
-        "mnemosyne-companion": "072733b5c1b35149d0eebb601c879986e89f6f90",
-        "retro-strike": "abdaa87b643e1b734d0ff1b362c0dbc13e0e0e7b",
-        "idle-city-ages-of-growth": "a0b7b93c7a77f7a7819e95e66faf59d554b7dc7c",
-        "SmartNotes": "f7319a4196f7dbb037d69732051abcf8bc2d8dd1",
-        "dashboard": "aed6029105d0c5199a63a834c92f914c4e7d4e97",
-        "kitbox": "406d0ae5c46ca2a77beb235368e169f9d7a6ef66",
-        "accent-oracle": "098a37c70b4586eebbcdb06c209a7f187d5fd9e1",
-        "drsamonline": "9cafc818fc6d95009318dc94f9088d45c5391fab",
-        "HCS": "3817bd705348943e8fe9a929eae2fcbb36a2704b",
-        "ziptastic": "a1cb81a9571417c918056ca8e282172df672920f"
+        "skills": "b821dd036dee02fdec60ba4274b89e07b0c490c0",
+        "NEO": "dbcf411d9e14b37f7c2bdd7e09c8700bac946489",
+        "HMS": "7819023cec9a8575b77b53d938faef0b1dbe81b1",
+        "BLINKTRANSFER": "5cbcbffad0195314397486969c71d4e09dc8a3c7",
+        "conqueror-os": "6a889d6e324dcd30262f45d525a2685446678b76",
+        "mnemosyne-companion": "ed25d33e6d0826294702c607bebaf01fcaf2270e",
+        "retro-strike": "ded5ad703e3ef16493a91ff393c58315520713e6",
+        "idle-city-ages-of-growth": "5f2e2ac98919f8e3b7e87db533187bb21df47b9e",
+        "SmartNotes": "3d697c45bd22d1e6c33931ef5e081d4a43755858",
+        "dashboard": "fef20a5729118065f6ee11ca1b61327115914add",
+        "kitbox": "250b2396141edc877ef618c68c751c8db3ced645",
+        "accent-oracle": "d23d5f117dc9d261ac0f28e51519be5fca33dabc",
+        "drsamonline": "f3e32ceabd278812c25a8f2e5f9d9778f7cec207",
+        "HCS": "a7a74473322aa2109738a143ec6c26da30e94fcb",
+        "ziptastic": "7fbe42a482600f86295da4aa24f8cf4efa1d0ca5"
       },
       "subskills": [
         "reusable-build-release-workflow",
@@ -1537,9 +1537,9 @@
         "All4ONE"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "All4ONE": "70bcd2a5b2be39e0d4f9f45675ab6e396fbea8d2"
+        "All4ONE": "9765d832c5047e977e548c7e16378bb4854c78a1"
       },
       "subskills": [
         "all4one-utility-suite",
@@ -1622,10 +1622,10 @@
         "search-kit"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-16",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "ml-kit": "aa0713f5f456396a19a481fc99b84ba4b105e247",
-        "search-kit": "32675b6f974268266d9efcb46b095a5b82f1b30b"
+        "ml-kit": "afc402b07bbbd53705a37798c50eaf73168dbc0d",
+        "search-kit": "1fcf0a4c6f289df5ef84c3826e4ab9076cbe9368"
       }
     },
     {
@@ -1646,10 +1646,10 @@
         "game-kit"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "art-kit": "1f381398e28e2ef92a7ddcf43627269574201892",
-        "game-kit": "79ab0a74bf22d2ebca37799478a17e73f3f6d39a"
+        "art-kit": "2fb362fb234de292e3b5f0256e94028078f1b168",
+        "game-kit": "351df5a2a76da5b9d279f911d7c687917e475bd7"
       }
     },
     {
@@ -1670,10 +1670,10 @@
         "game-kit"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "audio-kit": "096176edc669cc563b9c7e93f84a1a87697a88eb",
-        "game-kit": "79ab0a74bf22d2ebca37799478a17e73f3f6d39a"
+        "audio-kit": "da153cb37d86375bd8513e71a30fd5989aaf3036",
+        "game-kit": "351df5a2a76da5b9d279f911d7c687917e475bd7"
       }
     },
     {
@@ -1694,10 +1694,10 @@
         "web-kit"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "ui-kit": "d8ed853583156380851f8ca9908001424f007a2c",
-        "web-kit": "a9edf9bf7ffe85be6cfd3ebcdae3ec83a28fadd5"
+        "ui-kit": "ba9108f26c1aacac054ece387a2990cd0db9e623",
+        "web-kit": "7950b94cd31eda5df334a39194792637fa102bb5"
       }
     },
     {
@@ -1720,10 +1720,10 @@
         "app-panchang"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "astro-kit": "95541c66c7751113cbacd921c0167f553c3d5272",
-        "app-panchang": "fd978765a8f3142e92e42761826efdf0f8b51363"
+        "astro-kit": "9cc37af0d58b02b2d94e5e96d8d3acd0c291cad3",
+        "app-panchang": "0294c340b04476fe75bddc95774ea3e1306c4495"
       },
       "subskills": [
         "offline-first-single-file-web-app"
@@ -1752,14 +1752,14 @@
         "read-live-transform-app"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "book-kit": "3aea5828d8f301ab64617d4b9dd17fba51203420",
-        "whispering-body-first-aid": "8d031ed7253304a21e0588fee9f4546777f9cc44",
-        "gentle-pediatrics-companion": "2f340886acd0753e96ef7122dac01c25e68bd28b",
-        "the-symphony-companion": "b9ebc49baf89d543bf83f567bd90fc36bfc42bc4",
-        "unstoppable-mind-companion": "7dc231b4a15d9c4c4822fc5618e68e0450082d48",
-        "read-live-transform-app": "97ed1bb68795b69df5046f890fc5c28865e9bec1"
+        "book-kit": "4753b4816dff8cc67f80c68d31a32c2d21dc52da",
+        "whispering-body-first-aid": "4821566aed44534757248cd1138711056cadf275",
+        "gentle-pediatrics-companion": "86c9b1ba24fcc2db47328f5bb326f6e358396aa8",
+        "the-symphony-companion": "da83d6f9ec6ab0646abab21482e3547376034cb6",
+        "unstoppable-mind-companion": "677da16d8870300037e3e0f9ff71443b27262b9a",
+        "read-live-transform-app": "f5873dd6bf1139a8585be00c4a6f1b10b6f8c4be"
       },
       "subskills": [
         "srs-kit-sm2",
@@ -1787,12 +1787,12 @@
         "HMS"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "case-kit": "bfdc22bed059c0738d1041e2fbe979f47f2aaabe",
-        "skin-case-tracker": "ab3d8c242326eef7f7a06329642b9601ac95089f",
-        "app-encrypted-case-log": "a4578b17a0b9df32da16e745926765ed204403e6",
-        "HMS": "5b8d24fb310b384be0a4d698f8189e9dcb86206d"
+        "case-kit": "26b43e47eaaf3582b720c1ec5ae49dc55574c497",
+        "skin-case-tracker": "e78545f9f64251037118bde2d1b264b14e666e3f",
+        "app-encrypted-case-log": "437a7d0d683a4d4e1d8366b70c32f6b99543de0b",
+        "HMS": "7819023cec9a8575b77b53d938faef0b1dbe81b1"
       },
       "subskills": [
         "crypto-kit-aes-gcm",
@@ -1819,12 +1819,12 @@
         "offline-pdf-toolkit"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
         "compress-kit": "9335d0fa4976d3850e4bb0b99d5dee565a48ba2b",
-        "lexora": "f4efb4ba5e63496b6633168c30497f5df70817f4",
+        "lexora": "128693ef2ab435716912e9994f583e07980ef90b",
         "kent-repertory-explorer": "43a4d9ff2c144e820bdd81a382c3676000afa4e0",
-        "offline-pdf-toolkit": "b111a356e2add9e71a9230da42e30c50d06cd8ac"
+        "offline-pdf-toolkit": "ef61d585e4b135e56a90009686a66c88cb56dd2f"
       },
       "subskills": [
         "offline-first-single-file-web-app"
@@ -1851,12 +1851,12 @@
         "seance"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "crypto-kit": "f2f3499d9490cdecad89ac23045531dbbeb26e5b",
-        "lockhtml": "646294e19f2c0b82719f3972aa485dd25b24d729",
-        "app-encrypted-case-log": "a4578b17a0b9df32da16e745926765ed204403e6",
-        "seance": "fd61859616f72769971df2f1fccca6377c509714"
+        "crypto-kit": "fbe26d74262c6674948f48aca62b8233a9aa3517",
+        "lockhtml": "bcdaf226fa0c3b3714dc74efb18c8777f7139469",
+        "app-encrypted-case-log": "437a7d0d683a4d4e1d8366b70c32f6b99543de0b",
+        "seance": "03c1e1d2d4b16bd96e6e0f0dd5fe5d6ca963296c"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -1887,15 +1887,15 @@
         "neon-games"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "game-kit": "79ab0a74bf22d2ebca37799478a17e73f3f6d39a",
-        "neon-runner": "7f322e07269d09929e43ecb807317092b47c459c",
-        "retro-strike": "abdaa87b643e1b734d0ff1b362c0dbc13e0e0e7b",
-        "dance-fight": "3ce15ed5f8732765a4efdbf3469faa2d19223b09",
-        "Scrap-and-Gun": "4a27ecfe3fa1c1e9d93d4a55caf0b9fa9538e582",
-        "idle-city-ages-of-growth": "a0b7b93c7a77f7a7819e95e66faf59d554b7dc7c",
-        "neon-games": "804d4205bca3edf615c74c5b22b2d6386185fd66"
+        "game-kit": "351df5a2a76da5b9d279f911d7c687917e475bd7",
+        "neon-runner": "6ed9efcb931129e9b1a0818fbedd4c5868f9dde9",
+        "retro-strike": "ded5ad703e3ef16493a91ff393c58315520713e6",
+        "dance-fight": "b2581c793e38d3d7e0ef687207aea9fe296b1555",
+        "Scrap-and-Gun": "c3293fe1cb0a161a99d166fbbd8166ee53aef58f",
+        "idle-city-ages-of-growth": "5f2e2ac98919f8e3b7e87db533187bb21df47b9e",
+        "neon-games": "7aa8c1cbf1ab6e0cc75baa70b6d5eab714ed4f56"
       },
       "subskills": [
         "art-kit",
@@ -1924,13 +1924,13 @@
         "srs-kit"
       ],
       "version": "1.1.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "skills": "05294be13d8e322ba3fe1724d8a3c01363c969dd",
-        "web-kit": "a9edf9bf7ffe85be6cfd3ebcdae3ec83a28fadd5",
+        "skills": "b821dd036dee02fdec60ba4274b89e07b0c490c0",
+        "web-kit": "7950b94cd31eda5df334a39194792637fa102bb5",
         "forge": "926d6c8f38a423153556746c403b215a3ca1abe2",
-        "repertory-kit": "75d56543c29daf8dc11ef425437079ca823c6a16",
-        "srs-kit": "f29e94bba0bb58f4dd60b51013bd8fe6229946a4"
+        "repertory-kit": "21451f6773389c60bd864710b3b606f692b74825",
+        "srs-kit": "a5d62e852be59037fe6f4f17f3c15300660e8a21"
       },
       "subskills": [
         "safe-repo-cleanup",
@@ -1958,12 +1958,12 @@
         "app-companion-forge"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "lan-kit": "021774cf23a0506621ebcb4eeb419152732f02c2",
-        "canteen-lan": "1512883ed71fbb335a125478111a52141ccc9a45",
-        "chalk-lan": "c7cb2a2b5250c607fbb74809e0af02fa51d8b0ce",
-        "app-companion-forge": "80242d2764214f0323f766cad3f7ddc0d5a0aee7"
+        "lan-kit": "90ec977be21c933f1f84e1b25fdb891892d96f41",
+        "canteen-lan": "3b1b6f1ec4e60979383b96cd1abdb25456a668e0",
+        "chalk-lan": "bec63952cf57fa219905413f467a73023e6d10a1",
+        "app-companion-forge": "eaa92cba1b551f03184a56949b2db8feda4e41b2"
       },
       "subskills": [
         "lan-single-server-architecture",
@@ -1993,13 +1993,13 @@
         "helioprism"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
         "optical-kit": "cdf540827ba9143fd620cafd89c42316d96ea042",
-        "frame-kit": "de16e6d44f5fe09ba3a9d111de252deaaa3b1eff",
-        "BLINKTRANSFER": "daf6600262ce349c548d19ad8018772628fe0bb0",
-        "blinkcode-ai": "99509e712ba6ebfc5c45ff260a2551244adbc353",
-        "helioprism": "9aa4a4c9ecc3c94d606adc056041c6e154a717b0"
+        "frame-kit": "ba3cd3e1774fc69f0e5e5a3cfd70735b371b6091",
+        "BLINKTRANSFER": "5cbcbffad0195314397486969c71d4e09dc8a3c7",
+        "blinkcode-ai": "41cfa47709f31853f2e37e9d9a723bcae0969871",
+        "helioprism": "1bf05811311c4a6af8da99e17a6afe52af23a25e"
       },
       "subskills": [
         "optical-file-transfer",
@@ -2027,11 +2027,11 @@
         "optical-kit"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "TTB": "5df545f9bfbfc5adcc381e1c678acf69a4badf22",
-        "BLINKTRANSFER": "daf6600262ce349c548d19ad8018772628fe0bb0",
-        "helioprism": "9aa4a4c9ecc3c94d606adc056041c6e154a717b0",
+        "TTB": "d951cfda200dfd4b45657d1458f81dc005c973b9",
+        "BLINKTRANSFER": "5cbcbffad0195314397486969c71d4e09dc8a3c7",
+        "helioprism": "1bf05811311c4a6af8da99e17a6afe52af23a25e",
         "optical-kit": "cdf540827ba9143fd620cafd89c42316d96ea042"
       },
       "subskills": [
@@ -2060,12 +2060,12 @@
         "homoeopathic-materia-medica-repertory-json"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "repertory-kit": "75d56543c29daf8dc11ef425437079ca823c6a16",
-        "boericke-repertory": "d3adca4e2093adbd70660fc03c14dce212ecff62",
+        "repertory-kit": "21451f6773389c60bd864710b3b606f692b74825",
+        "boericke-repertory": "fcef9aa867938c7a6cf5601f43f937fc37f0db4b",
         "kent-repertory-explorer": "43a4d9ff2c144e820bdd81a382c3676000afa4e0",
-        "homoeopathic-materia-medica-repertory-json": "41b2e2e4954c483e3215bd028a348ccb73c5b647"
+        "homoeopathic-materia-medica-repertory-json": "777abedc23a5d9cfae0940e0ecfb53607f8b5897"
       },
       "subskills": [
         "open-data-extraction-pipeline",
@@ -2093,12 +2093,12 @@
         "open-materia-medica"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "search-kit": "32675b6f974268266d9efcb46b095a5b82f1b30b",
-        "app-poets-studio": "3a43ce9920d2a9153de632475c2cfc995ca41427",
-        "app-encrypted-case-log": "a4578b17a0b9df32da16e745926765ed204403e6",
-        "open-materia-medica": "039c25424896e36961e65c6cedd391f4f286b6a0"
+        "search-kit": "1fcf0a4c6f289df5ef84c3826e4ab9076cbe9368",
+        "app-poets-studio": "0a9621eab7fd7988ad05697d017eb85bed0cde50",
+        "app-encrypted-case-log": "437a7d0d683a4d4e1d8366b70c32f6b99543de0b",
+        "open-materia-medica": "213b6bf26d7839bddcfbe5e6e7839547c7b93ff3"
       },
       "subskills": [
         "ml-kit",
@@ -2125,11 +2125,11 @@
         "mnemosyne-companion"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "srs-kit": "f29e94bba0bb58f4dd60b51013bd8fe6229946a4",
-        "conqueror-os": "67497d68650e1288918244fa7ce675c7e0e47d55",
-        "mnemosyne-companion": "072733b5c1b35149d0eebb601c879986e89f6f90"
+        "srs-kit": "a5d62e852be59037fe6f4f17f3c15300660e8a21",
+        "conqueror-os": "6a889d6e324dcd30262f45d525a2685446678b76",
+        "mnemosyne-companion": "ed25d33e6d0826294702c607bebaf01fcaf2270e"
       },
       "subskills": [
         "mnemosyne-companion",
@@ -34931,9 +34931,9 @@
         "ai-bridge"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "ai-bridge": "4d838a7d389bbf05a25cac7155fe07ad781e3620"
+        "ai-bridge": "8a13222fca61b3bbe99bef6e8daf8bb118c8b5d9"
       },
       "subskills": []
     },
@@ -34954,9 +34954,9 @@
         "app-clip-loom"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "app-clip-loom": "59032b85b00d61c06f7a95b08edce0ec624760b2"
+        "app-clip-loom": "f6ed9540dd37341acb49a460b46084bf9853f821"
       },
       "subskills": [
         "weft8-kit",
@@ -34980,9 +34980,9 @@
         "app-image-toolkit"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "app-image-toolkit": "3af4c370030e83e4390a5842f5dfdb2eb405922b"
+        "app-image-toolkit": "55c08827cec280464f994c606fb1fc03cd493e45"
       },
       "subskills": [
         "export-kit",
@@ -35007,9 +35007,9 @@
         "app-jacquard"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "app-jacquard": "34e7b81f19fcb385844b64f0a0f682292d615c40"
+        "app-jacquard": "007e5b09713bd140c5ad76ae9bff97ca111f99cc"
       },
       "subskills": [
         "weft8-kit",
@@ -35033,9 +35033,9 @@
         "app-lantern"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "app-lantern": "1abcfb4a84fcd33498e23beb0c5afde654806f45"
+        "app-lantern": "b9d8f11947dd3b3e6bd18db34efe99ae808eb2b8"
       },
       "subskills": [
         "lan-kit",
@@ -35059,9 +35059,9 @@
         "app-organon-reader"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "app-organon-reader": "3872dae4354afd7d55c747ba899740562397575d"
+        "app-organon-reader": "e6097c30419715084b213b4ab43188f7c36d139c"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -35085,9 +35085,9 @@
         "app-thermals"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "app-thermals": "b2dcc8cc65c8fff6443bd5bd82e909616fa90442"
+        "app-thermals": "629e464d74267639d70946e0bdc88b67f5b93400"
       },
       "subskills": [
         "search-kit",
@@ -35112,9 +35112,9 @@
         "app-weft-puzzles"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "app-weft-puzzles": "691f965de2197e5921a26e8ca57c503099b548b4"
+        "app-weft-puzzles": "82d1bb644cbc956f3e9e9eaad95db93badba77c1"
       },
       "subskills": [
         "weft8-kit",
@@ -35138,9 +35138,9 @@
         "audit"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "audit": "3a8bc2a70ec86747de6b99a0911159e6bb95173f"
+        "audit": "50e901e3023a071029bcec60327b2eb236d1b018"
       },
       "subskills": [
         "safe-repo-cleanup",
@@ -35164,9 +35164,9 @@
         "backup"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-16",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "backup": "742c83c44dc32f7e54811b3472affabba64966a4"
+        "backup": "1e6de82bd46bc7c267d1fa550f588a75d4de3b02"
       },
       "subskills": [
         "safe-repo-cleanup"
@@ -35189,9 +35189,9 @@
         "base-bench"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "base-bench": "bee8d9782b13e02b2a6fc9fabbe5724ad1d0aef4"
+        "base-bench": "cb3d9c01d006da8d18a3b7db525e491a70506e58"
       },
       "subskills": [
         "web-kit",
@@ -35215,9 +35215,9 @@
         "compfactory"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "compfactory": "dbfbd98fc0f3e96e9b80be35d6e2fc4d2646d95b"
+        "compfactory": "d37e93f1dd53d62b515f92ede7a4bfddbcd9cbcd"
       },
       "subskills": [
         "ziptastic",
@@ -35242,9 +35242,9 @@
         "control-panel"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "control-panel": "8db4fde03c4a6a075bb60840b758f7c8c9bae3c8"
+        "control-panel": "11235ebc8b4b896776dd83747d828d971078edfd"
       },
       "subskills": [
         "audit",
@@ -35269,9 +35269,9 @@
         "corefit-md"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-16",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "corefit-md": "ce8dad61896fd6c632819ce436ee1b4be25049ba"
+        "corefit-md": "08ac1d2e561adb990f680499b3f56ef02fc36ad7"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -35295,9 +35295,9 @@
         "dashboard"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "dashboard": "aed6029105d0c5199a63a834c92f914c4e7d4e97"
+        "dashboard": "fef20a5729118065f6ee11ca1b61327115914add"
       },
       "subskills": [
         "static-landing-page-seo",
@@ -35321,9 +35321,9 @@
         "eon-commando"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "eon-commando": "1bcdb54c142bbdc77b1de6756b87e3884230f59b"
+        "eon-commando": "ba4b85cacc133c8171c057d0250ee85ce7e21bf4"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -35374,9 +35374,9 @@
         "HCS"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "HCS": "3817bd705348943e8fe9a929eae2fcbb36a2704b"
+        "HCS": "a7a74473322aa2109738a143ec6c26da30e94fcb"
       },
       "subskills": [
         "ziptastic",
@@ -35400,9 +35400,9 @@
         "heavenzip"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "heavenzip": "f54ac9b14979de9af41241b5bde88ee7920c1cf3"
+        "heavenzip": "4b60a0b9e88f4392744f2d79067af018d9894aea"
       },
       "subskills": [
         "ziptastic",
@@ -35427,9 +35427,9 @@
         "musicgen"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "musicgen": "c9678cec35880ea96a75d3f2b03280ffb81acae0"
+        "musicgen": "1f09a9c4d5d83c3be27fbed6a13ef5d7bc25388a"
       },
       "subskills": [
         "audio-kit",
@@ -35453,9 +35453,9 @@
         "neon-velocity"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-16",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "neon-velocity": "d077f2ec29ce93167fd64cc7cd04911dff12947b"
+        "neon-velocity": "ebe7b04fc108eab92eaeec4347165dce9deb6bf6"
       },
       "subskills": [
         "art-kit",
@@ -35481,11 +35481,11 @@
         "app-lantern"
       ],
       "version": "1.3.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "app-thermals": "b2dcc8cc65c8fff6443bd5bd82e909616fa90442",
-        "app-jacquard": "34e7b81f19fcb385844b64f0a0f682292d615c40",
-        "app-lantern": "1abcfb4a84fcd33498e23beb0c5afde654806f45"
+        "app-thermals": "629e464d74267639d70946e0bdc88b67f5b93400",
+        "app-jacquard": "007e5b09713bd140c5ad76ae9bff97ca111f99cc",
+        "app-lantern": "b9d8f11947dd3b3e6bd18db34efe99ae808eb2b8"
       },
       "license": "PolyForm-Noncommercial-1.0.0",
       "origin": "estate",
@@ -35520,9 +35520,9 @@
       "source_snapshot": {
         "web-kit": "7950b94cd31eda5df334a39194792637fa102bb5",
         "export-kit": "845a64a3cf39afe96ae4cece14c38f998c14c34a",
-        "lan-kit": "021774cf23a0506621ebcb4eeb419152732f02c2",
-        "frame-kit": "de16e6d44f5fe09ba3a9d111de252deaaa3b1eff",
-        "tokens-kit": "bd7a2aab2d91190571aa6700db5ea8ba39a9f1a1",
+        "lan-kit": "90ec977be21c933f1f84e1b25fdb891892d96f41",
+        "frame-kit": "ba3cd3e1774fc69f0e5e5a3cfd70735b371b6091",
+        "tokens-kit": "c9176e6341f5dc4151d9f9a065c0afc1936dc6bd",
         "forge": "f6b269fb4e540c23c5e25a70252ffd6d89974bdd"
       },
       "subskills": [
@@ -35550,9 +35550,9 @@
         "today-card"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "today-card": "653cf2baeaf2a350fe73a196c938f2b6ac0ca20e"
+        "today-card": "cfde5c1ed60fa91d04bab9aca42d1bc45e7e2e2c"
       },
       "subskills": [
         "web-kit",
@@ -35576,9 +35576,9 @@
         "weft8-classroom"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "weft8-classroom": "9e3644626bf7bbc0e8c6f6cb493dca51c87b6120"
+        "weft8-classroom": "c2871c16e88c84399431d0be7d3fb696d9142e6c"
       },
       "subskills": [
         "weft8-kit"
@@ -35601,9 +35601,9 @@
         "weft8-compare"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "weft8-compare": "27adb464320801570a1b12a9a7ee1e74a3e393ca"
+        "weft8-compare": "135c8d08864668fb6ee91254eb1adf5d51800225"
       },
       "subskills": [
         "weft8-kit"
@@ -35626,9 +35626,9 @@
         "weft8-hardware"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "weft8-hardware": "6039cb9ccd967382911fe7389e316839ff3f8b46"
+        "weft8-hardware": "4473c78b9ba7777615de5c95da8092d2c217da08"
       },
       "subskills": [
         "weft8-kit",
@@ -35652,9 +35652,9 @@
         "weft8-kit"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "weft8-kit": "de6af1e07f5e51c9a3ad15ea6bf1414499f1d58f"
+        "weft8-kit": "3e866797ff9ffe380276bf4dcb258c9d34fbc6ff"
       },
       "subskills": [
         "game-kit"
@@ -35677,9 +35677,9 @@
         "ziptastic"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "ziptastic": "a1cb81a9571417c918056ca8e282172df672920f"
+        "ziptastic": "7fbe42a482600f86295da4aa24f8cf4efa1d0ca5"
       },
       "subskills": [
         "lexora",
@@ -36583,9 +36583,9 @@
         "open-materia-medica"
       ],
       "version": "1.3.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "open-materia-medica": "039c25424896e36961e65c6cedd391f4f286b6a0"
+        "open-materia-medica": "213b6bf26d7839bddcfbe5e6e7839547c7b93ff3"
       },
       "subskills": []
     },
@@ -36607,9 +36607,9 @@
         "accent-oracle"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-16",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "accent-oracle": "098a37c70b4586eebbcdb06c209a7f187d5fd9e1"
+        "accent-oracle": "d23d5f117dc9d261ac0f28e51519be5fca33dabc"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -36634,9 +36634,9 @@
         "aethelgard-rpg-engine"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "aethelgard-rpg-engine": "db2c03cd360bec9601541571ef7e7b912735c783"
+        "aethelgard-rpg-engine": "d108d08e33c188deb52db8ad174e7bb2fdff31ba"
       },
       "subskills": [
         "repo-presentation",
@@ -36660,9 +36660,9 @@
         "feather"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-16",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "feather": "9a36282feb64b1b598e7ae2e82aa72f527cae315"
+        "feather": "c7702e47cdeb0b9b8ab33896e477c072a1488b2d"
       },
       "subskills": []
     },
@@ -36684,9 +36684,9 @@
         "kitbox"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "kitbox": "406d0ae5c46ca2a77beb235368e169f9d7a6ef66"
+        "kitbox": "250b2396141edc877ef618c68c751c8db3ced645"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -36734,9 +36734,9 @@
         "lumen"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-16",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "lumen": "0579e4eab05a76c270316f2428f94932b50c05a0"
+        "lumen": "c9196771bebed5d8d0750ef919965a796d305780"
       },
       "subskills": []
     },
@@ -36782,9 +36782,9 @@
         "Repertorium-Publicum"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "Repertorium-Publicum": "ed5d131db297916a062075d935067e8a60d700bd"
+        "Repertorium-Publicum": "dbb7418b52e418c25ad3c58a3b41523837712279"
       },
       "subskills": [
         "repertory-kit-repertorisation",
@@ -36810,9 +36810,9 @@
         "repertory-reader"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-16",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "repertory-reader": "c84c4dd575fa20960b58e4e530bc1e20c1fb741b"
+        "repertory-reader": "a8df4f6341e2ba9085efc5b36b3849d7885df337"
       },
       "subskills": []
     },
@@ -36834,9 +36834,9 @@
         "saga-vn-engine"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "saga-vn-engine": "351662b75ad0882aaff5c20d166b0d0d0ee00f17"
+        "saga-vn-engine": "d05170d87f99a989b804779f92718766f07cbb94"
       },
       "subskills": []
     },
@@ -36859,9 +36859,9 @@
         "smartnote-scheduler"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-16",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "smartnote-scheduler": "8a8f00b4739b8baa8ac69169fc8fa35cfdfc7722"
+        "smartnote-scheduler": "b6d7cca42a1e51613256dcc5281645b23c76ee28"
       },
       "subskills": []
     },
@@ -36928,11 +36928,11 @@
       "updated": "2026-12-07",
       "source_snapshot": {
         "web-kit": "7950b94cd31eda5df334a39194792637fa102bb5",
-        "app-jacquard": "34e7b81f19fcb385844b64f0a0f682292d615c40",
-        "app-clip-loom": "59032b85b00d61c06f7a95b08edce0ec624760b2",
-        "app-endpoints": "605e160ea2760a3fa8059c41fedf3ccc23e75856",
-        "base-bench": "bee8d9782b13e02b2a6fc9fabbe5724ad1d0aef4",
-        "conqueror-os": "67497d68650e1288918244fa7ce675c7e0e47d55"
+        "app-jacquard": "007e5b09713bd140c5ad76ae9bff97ca111f99cc",
+        "app-clip-loom": "f6ed9540dd37341acb49a460b46084bf9853f821",
+        "app-endpoints": "a42cc2c0adadddca3074117a35683acafb8bfff8",
+        "base-bench": "cb3d9c01d006da8d18a3b7db525e491a70506e58",
+        "conqueror-os": "6a889d6e324dcd30262f45d525a2685446678b76"
       },
       "subskills": [
         "export-kit",
@@ -36962,12 +36962,12 @@
         "BLINKTRANSFER"
       ],
       "version": "2.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "frame-kit": "de16e6d44f5fe09ba3a9d111de252deaaa3b1eff",
-        "helioprism": "9aa4a4c9ecc3c94d606adc056041c6e154a717b0",
-        "blinkcode-ai": "99509e712ba6ebfc5c45ff260a2551244adbc353",
-        "BLINKTRANSFER": "daf6600262ce349c548d19ad8018772628fe0bb0"
+        "frame-kit": "ba3cd3e1774fc69f0e5e5a3cfd70735b371b6091",
+        "helioprism": "1bf05811311c4a6af8da99e17a6afe52af23a25e",
+        "blinkcode-ai": "41cfa47709f31853f2e37e9d9a723bcae0969871",
+        "BLINKTRANSFER": "5cbcbffad0195314397486969c71d4e09dc8a3c7"
       },
       "subskills": [
         "optical-file-transfer",
@@ -36994,10 +36994,10 @@
         "sui"
       ],
       "version": "2.1.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "tokens-kit": "bd7a2aab2d91190571aa6700db5ea8ba39a9f1a1",
-        "sui": "b56e96752922f4883dc30fbe21e6524d4e2aa0a9"
+        "tokens-kit": "c9176e6341f5dc4151d9f9a065c0afc1936dc6bd",
+        "sui": "191ad3a83d2ef83c7ecdd1567201e2ebe0b288ac"
       },
       "subskills": [
         "ui-kit",
@@ -37024,9 +37024,9 @@
         "widgets-kit"
       ],
       "version": "1.2.0",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "widgets-kit": "b98289c6ef1705f980506f1463e57fcc5f552d27"
+        "widgets-kit": "6847195c83fb765e6e195988fe4c0a63df0903d8"
       },
       "subskills": [
         "ui-kit",
@@ -37052,9 +37052,9 @@
         "markdown-kit"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-16",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "markdown-kit": "38ea2902d90d72da20bbbc7cfa834ef8e02b3c20"
+        "markdown-kit": "632e8d43a4bb6256cba1860f65c5e243da1ec7fa"
       },
       "subskills": [
         "widgets-kit",
@@ -37079,10 +37079,10 @@
         "frame-kit"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-16",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "code-kit": "514f8c904120a9e698696ca3a0448689bcda0f53",
-        "frame-kit": "de16e6d44f5fe09ba3a9d111de252deaaa3b1eff"
+        "code-kit": "4f454a108d53aaa927e28df81b4b37fec4e63210",
+        "frame-kit": "ba3cd3e1774fc69f0e5e5a3cfd70735b371b6091"
       },
       "subskills": [
         "qr-code-encoder",
@@ -37108,9 +37108,9 @@
         "form-kit"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-16",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "form-kit": "0456875ed192d846c85317f0da1d181198ae026c"
+        "form-kit": "16bc723cf6011a9cca3fa8fc4f8826d59ea62b23"
       },
       "subskills": [
         "ui-kit",
@@ -37136,9 +37136,9 @@
         "pico"
       ],
       "version": "1.40.1",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "pico": "1a472289ffe337ef9a3aca0dcc98f64476f8aa2e"
+        "pico": "a12ab59ce5526de1810a0f46781bf82614c83257"
       },
       "subskills": [
         "web-kit",
@@ -37164,10 +37164,10 @@
         "heavenzip"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "kosh": "9567d4fbfa650aae093ddfd415bf22d4e711dea0",
-        "heavenzip": "f54ac9b14979de9af41241b5bde88ee7920c1cf3"
+        "kosh": "c29df30560b5dda06690975c255cdb279f2ad89b",
+        "heavenzip": "4b60a0b9e88f4392744f2d79067af018d9894aea"
       },
       "subskills": [
         "heavenzip",
@@ -37193,10 +37193,10 @@
         "tessera-app"
       ],
       "version": "1.46.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "tessera": "63769a67483226495e98bb064b503debc8024273",
-        "tessera-app": "6cd99c5c05147757dfa2665f9b4f7e1e118e0e47"
+        "tessera": "3c45bb074849086ca81559b67288f5d642754385",
+        "tessera-app": "0a3450ac1fc10bf82b97c90b8337785122707bc7"
       },
       "subskills": [
         "app-opd-register",
@@ -37222,9 +37222,9 @@
         "sui"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "sui": "b56e96752922f4883dc30fbe21e6524d4e2aa0a9"
+        "sui": "191ad3a83d2ef83c7ecdd1567201e2ebe0b288ac"
       },
       "subskills": [
         "ai-bridge",
@@ -37249,9 +37249,9 @@
         "KILN"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-16",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "KILN": "4ab0fd08454ee49421ad9aa1ea284ce3f5db3520"
+        "KILN": "6559b847546cf77d962ee2534a0ab3282c144a77"
       },
       "subskills": [
         "offline-first-single-file-web-app",
@@ -37277,11 +37277,11 @@
         "All4ONE"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "TOOLWORKS": "9ac1aa2775f7ff3a6f8a4605013ce5a4826bde69",
-        "TTB": "5df545f9bfbfc5adcc381e1c678acf69a4badf22",
-        "All4ONE": "70bcd2a5b2be39e0d4f9f45675ab6e396fbea8d2"
+        "TOOLWORKS": "d771668d74fb288ebe8ca88ee6d0d90100683e62",
+        "TTB": "d951cfda200dfd4b45657d1458f81dc005c973b9",
+        "All4ONE": "9765d832c5047e977e548c7e16378bb4854c78a1"
       },
       "subskills": [
         "kitbox",
@@ -37310,9 +37310,9 @@
       ],
       "id": "album-music-page",
       "version": "1.0.0",
-      "updated": "2026-11-22",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "music": "de4ba380a675ee1016416665a9d2ff1f02405091"
+        "music": "86936166efd8119183bd7757c3f19ea45582dab3"
       }
     },
     {
@@ -37336,9 +37336,9 @@
       ],
       "id": "branching-story-engine",
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "app-story-engine": "5e074913b77532d012b9b752a358814f3ebc6df1"
+        "app-story-engine": "b44112d3cc5503635c3641ee691f916c8bb348bf"
       }
     },
     {
@@ -37365,9 +37365,9 @@
       ],
       "id": "browser-beat-workstation",
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "neonboom": "2fb677b19dec176f55ad1aff31ad93ca890ddd60"
+        "neonboom": "864bc88b982864888f5446b798054317f6d89ab8"
       }
     },
     {
@@ -37391,9 +37391,9 @@
       ],
       "id": "browser-compression-with-measured-claims",
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "faztest-fast-file-forge": "3e90523669bc496595482931ecbef35611997f63"
+        "faztest-fast-file-forge": "c89f8c01e9399dd91bb84b5618aec4fd1cead307"
       }
     },
     {
@@ -37418,9 +37418,9 @@
       ],
       "id": "browser-core-as-library",
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "nodus": "53745a7fe52f31468aef689cabf1f59352775801"
+        "nodus": "de60df76f2026a0d046397167b63d7f5db887087"
       }
     },
     {
@@ -37445,9 +37445,9 @@
       ],
       "id": "clinic-register-on-one-page",
       "version": "1.0.0",
-      "updated": "2026-11-22",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "app-opd-register": "b8ad75b6dc248c86f83663b7f4f65152de8485a9"
+        "app-opd-register": "26d7cb2d98265be4cfc5a1e34bf2dcf37d9e21d7"
       }
     },
     {
@@ -37471,9 +37471,9 @@
       ],
       "id": "cobble-a-city-from-small-things",
       "version": "1.0.0",
-      "updated": "2026-11-22",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "Cobble": "0e03bd87790dd2793993a0eabbeba606f45b9c10"
+        "Cobble": "c9ebc33d2f29ef53ad77f4e9aec94cc71dea0910"
       }
     },
     {
@@ -37532,9 +37532,9 @@
       ],
       "id": "decision-first-notes",
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "DayDoc": "6c1341cb748cb9ad8a332488852e1bc724f73467"
+        "DayDoc": "b0da12a727f76d1fb5e03d86b4db558b64bfebd5"
       }
     },
     {
@@ -37586,9 +37586,9 @@
       ],
       "id": "featherweight-graphical-browser",
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "sorex": "146bb748cda6cdbbd846f8e7c65c175a647277b3"
+        "sorex": "0563ce5b25c5592d6386ed5ce8e2dd8af3e7e17b"
       }
     },
     {
@@ -37640,9 +37640,9 @@
       ],
       "id": "hellgate-procedural-arena-fps",
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "Hellgate": "c15bfa49a1891cbbfd49b586186908415466aab1"
+        "Hellgate": "e71ca66fc4ebaa070698a9a8e4aad6d145532bf6"
       }
     },
     {
@@ -37668,9 +37668,9 @@
       ],
       "id": "kinemorph-video-animation-studio",
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "kinemorph": "b6d3b60efe815cba1a4d126b811f2d1382f7b24c"
+        "kinemorph": "1142cb239842deafefa55418112a5ba19227e5a3"
       }
     },
     {
@@ -37695,9 +37695,9 @@
       ],
       "id": "kinemotif-single-file-animation-studio",
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "kinemotif": "33ef2ec18cd630af1584ccbb4d62a07ca3bcf614"
+        "kinemotif": "91e7b2548d669eb859570ad5da129dec696140cc"
       }
     },
     {
@@ -37724,9 +37724,9 @@
       ],
       "id": "lofi-beat-machine",
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "lofi-studio-pro": "53c1910441f5cf2f7e07107a6fb8dfbb4e9e5104"
+        "lofi-studio-pro": "caf71b53f5b471b0b3c017ae555c3568372cd280"
       }
     },
     {
@@ -37751,9 +37751,9 @@
       ],
       "id": "monuments-generated-in-code",
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "INDIA": "95a663f0d6a8021dd94461d71126eeecd5a28bf3"
+        "INDIA": "cc639d3d67321a8d29968199cdaf1ddab9ddff35"
       }
     },
     {
@@ -37779,9 +37779,9 @@
       ],
       "id": "mood-to-palette-playground",
       "version": "1.0.0",
-      "updated": "2026-11-22",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "mood-mixer": "e8b25cf3a3486b40daecb7eef26eedd0381712c3"
+        "mood-mixer": "0ae1fe9259f10a8927e8297203ee233cfa878770"
       }
     },
     {
@@ -37805,9 +37805,9 @@
       ],
       "id": "offline-document-sorter",
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "Sorta": "3e9ec576a5b64b0d81305e65b648f563a27665b3"
+        "Sorta": "63184f4518519fe5d90f35b607de99cc609ef98c"
       }
     },
     {
@@ -37833,9 +37833,9 @@
       ],
       "id": "offline-planner-with-profiles",
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "planner-pro": "e612f162519bc198de3974e69acb39abbe6de4bf"
+        "planner-pro": "4dd52876afb0e6b19b1a9f4a592eab8f681e3325"
       }
     },
     {
@@ -37861,10 +37861,10 @@
       ],
       "id": "public-domain-library",
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "corpus-extendum": "3f6dc07b748eaa7484ccf25d57b1943f4b611de6",
-        "corpus-extendum-vault-01": "5e4870593fe4855601cd85edd93a31e7788678f8"
+        "corpus-extendum": "03cbf83ff53c68028aa563a65f9aebab432bb00d",
+        "corpus-extendum-vault-01": "855eec4a2ccd2e222e7f2b82d58c324e9ee609a4"
       }
     },
     {
@@ -37890,9 +37890,9 @@
       ],
       "id": "raylib-c-game-starter",
       "version": "1.0.0",
-      "updated": "2026-11-22",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "raylib-starter": "b8f15ce4f34e84c5e5f038f80846b5654339bbba"
+        "raylib-starter": "f407acdbf95d2699424028eece0f5033f4b3c227"
       }
     },
     {
@@ -37918,9 +37918,9 @@
       ],
       "id": "repertory-workbench",
       "version": "1.0.0",
-      "updated": "2026-11-22",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "remedy-finder": "16311b36461f5aab2f2e6378e06812314845fbc0"
+        "remedy-finder": "70356411e5aa28b339b28d97aa39e20fcc42cd80"
       }
     },
     {
@@ -37946,9 +37946,9 @@
       ],
       "id": "small-schema-locked-language-models",
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "lm-kit": "aedebdbf15360ea9ad2c96cdc78e60d90d3b7b64"
+        "lm-kit": "338919f45c5cc2d7c9d072b3f53546f8d6075c02"
       }
     },
     {
@@ -37973,9 +37973,9 @@
       ],
       "id": "sourced-claims-archive",
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "LARGE_GLOBE": "f0a1da8b06e9248d029f1036b8735315acd5f017"
+        "LARGE_GLOBE": "f8581138e776d579d7a276a8669a79da65275397"
       }
     },
     {
@@ -38000,9 +38000,9 @@
       ],
       "id": "text-browser-with-machine-output",
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "volumen": "d14b83b03e95cc55addb4819e6f7a0c34f411f91"
+        "volumen": "39f68fd6d9c8766ab20dc8c57e273017da54f9e2"
       }
     },
     {
@@ -38029,9 +38029,9 @@
       ],
       "id": "traditions-in-one-quiet-app",
       "version": "1.0.0",
-      "updated": "2026-11-22",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "holistic": "159e7913f30012a14fdfd7212cbe289da5b3bb96"
+        "holistic": "f92c1060cfffd66967ff172fc2eec1ed47d75b96"
       }
     },
     {
@@ -38057,9 +38057,9 @@
       ],
       "id": "universal-repertory-index",
       "version": "1.0.0",
-      "updated": "2026-11-22",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "UniRep": "90b3f5e9d52f5810bfdaa8898d0bd2e44448db8c"
+        "UniRep": "dcfc63221866a7141c65e228f7387c45f92122cc"
       }
     },
     {
@@ -38086,15 +38086,15 @@
         "app-thermals"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
         "forge": "d940798d558ce052792e450affb147689bd9b924",
         "registry": "88291792794bf70bfff12ff72357be0ddd149144",
-        "control-panel": "8db4fde03c4a6a075bb60840b758f7c8c9bae3c8",
-        "All4ONE": "70bcd2a5b2be39e0d4f9f45675ab6e396fbea8d2",
-        "HCS": "3817bd705348943e8fe9a929eae2fcbb36a2704b",
-        "HMS": "5b8d24fb310b384be0a4d698f8189e9dcb86206d",
-        "app-thermals": "b2dcc8cc65c8fff6443bd5bd82e909616fa90442"
+        "control-panel": "11235ebc8b4b896776dd83747d828d971078edfd",
+        "All4ONE": "9765d832c5047e977e548c7e16378bb4854c78a1",
+        "HCS": "a7a74473322aa2109738a143ec6c26da30e94fcb",
+        "HMS": "7819023cec9a8575b77b53d938faef0b1dbe81b1",
+        "app-thermals": "629e464d74267639d70946e0bdc88b67f5b93400"
       },
       "subskills": [
         "safe-repo-cleanup",
@@ -38124,13 +38124,13 @@
         "weft8-kit"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "Hellgate": "c15bfa49a1891cbbfd49b586186908415466aab1",
-        "art-kit": "1f381398e28e2ef92a7ddcf43627269574201892",
-        "code-kit": "514f8c904120a9e698696ca3a0448689bcda0f53",
-        "game-kit": "79ab0a74bf22d2ebca37799478a17e73f3f6d39a",
-        "weft8-kit": "de6af1e07f5e51c9a3ad15ea6bf1414499f1d58f"
+        "Hellgate": "e71ca66fc4ebaa070698a9a8e4aad6d145532bf6",
+        "art-kit": "2fb362fb234de292e3b5f0256e94028078f1b168",
+        "code-kit": "4f454a108d53aaa927e28df81b4b37fec4e63210",
+        "game-kit": "351df5a2a76da5b9d279f911d7c687917e475bd7",
+        "weft8-kit": "3e866797ff9ffe380276bf4dcb258c9d34fbc6ff"
       },
       "subskills": [
         "repo-provenance-manifest",
@@ -38155,9 +38155,9 @@
       ],
       "id": "claim-verification",
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "savehorse": "a80dd99406892ff90ab424848e7821a743a3764b"
+        "savehorse": "6949e7ecb6260539e4d23b2f47601e63b11b8464"
       }
     },
     {
@@ -38183,10 +38183,10 @@
       ],
       "id": "doc-claims-guard",
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "lexora": "f4efb4ba5e63496b6633168c30497f5df70817f4",
-        "audit": "3a8bc2a70ec86747de6b99a0911159e6bb95173f"
+        "lexora": "128693ef2ab435716912e9994f583e07980ef90b",
+        "audit": "50e901e3023a071029bcec60327b2eb236d1b018"
       }
     },
     {
@@ -38237,10 +38237,10 @@
         "ziptastic"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "a2z": "7afffd4019e2af3df1dbfd3ff37168291a828ea3",
-        "ziptastic": "a1cb81a9571417c918056ca8e282172df672920f"
+        "a2z": "e2550e72f01cdbddfe46bd4aa3a0b29736217c13",
+        "ziptastic": "7fbe42a482600f86295da4aa24f8cf4efa1d0ca5"
       }
     },
     {
@@ -38264,9 +38264,9 @@
         "abhilekh"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "abhilekh": "ba5fade7e4aba4a03cdb59c08362364ba6c71615"
+        "abhilekh": "8ffd02dd9337b86c6be1abf93800a7a4274e8a84"
       }
     },
     {
@@ -38289,9 +38289,9 @@
         "MyChrome"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "MyChrome": "2ce369e954cff486f7f65a53d5890ff06b7a26c8"
+        "MyChrome": "047384c4a494968120486de825abe19ed76267c3"
       }
     },
     {
@@ -38315,9 +38315,9 @@
         "NIDHI"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "NIDHI": "fd37b77920deb2e346c383ff847f49ca03adde81"
+        "NIDHI": "7524f920315c79f3b722510434c740cefdb7120c"
       }
     },
     {
@@ -38341,9 +38341,9 @@
         "smlz"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "smlz": "cae525ce14c08bcf79ec828a8fdb5e80eb6564a4"
+        "smlz": "7c968821996ab122ff5c8a94d675877230fbc517"
       }
     },
     {
@@ -38366,9 +38366,9 @@
         "TaskMeet"
       ],
       "version": "1.0.0",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "TaskMeet": "c6ccc67044283357fcaae85d697e2de02458ace8"
+        "TaskMeet": "0829589104ff7d7840bfd28e853a2a982b8c3836"
       }
     },
     {
@@ -38586,7 +38586,7 @@
       "version": "1.0.0",
       "updated": "2026-12-07",
       "source_snapshot": {
-        "APEX": "9d934c3b0910838575e6257833c94fdbbe99589f"
+        "APEX": "5364f8f906d3a7216a9436eb8988d4008a0d566c"
       },
       "subskills": [
         "game-kit-fixed-timestep"
@@ -38684,8 +38684,8 @@
       "updated": "2026-12-07",
       "source_snapshot": {
         "app-argue": "3c566d0c29fb0d0819fb49bae3b6c77384899e47",
-        "app-calm-room": "bd802995602e5d4ac8924f40dff67a86562c470c",
-        "app-attention": "6bce5e8474fbf5c6c3294644966a3d79dfbf54a2",
+        "app-calm-room": "970148267ea352a455e2d4d239ebdb4484de35af",
+        "app-attention": "ef3ffef92bc837ed48bdc4aaa0117b02b3d002a3",
         "app-builder": "b5a18bb48b0ed6ef6ad4ae10d4b246025cde1e35",
         "web-kit": "7950b94cd31eda5df334a39194792637fa102bb5",
         "export-kit": "845a64a3cf39afe96ae4cece14c38f998c14c34a"

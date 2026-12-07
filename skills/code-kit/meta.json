@@ -16,10 +16,10 @@
     "frame-kit"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-16",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "code-kit": "514f8c904120a9e698696ca3a0448689bcda0f53",
-    "frame-kit": "de16e6d44f5fe09ba3a9d111de252deaaa3b1eff"
+    "code-kit": "4f454a108d53aaa927e28df81b4b37fec4e63210",
+    "frame-kit": "ba3cd3e1774fc69f0e5e5a3cfd70735b371b6091"
   },
   "subskills": [
     "qr-code-encoder",

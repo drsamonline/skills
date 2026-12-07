@@ -21,13 +21,13 @@
     "weft8-kit"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "Hellgate": "c15bfa49a1891cbbfd49b586186908415466aab1",
-    "art-kit": "1f381398e28e2ef92a7ddcf43627269574201892",
-    "code-kit": "514f8c904120a9e698696ca3a0448689bcda0f53",
-    "game-kit": "79ab0a74bf22d2ebca37799478a17e73f3f6d39a",
-    "weft8-kit": "de6af1e07f5e51c9a3ad15ea6bf1414499f1d58f"
+    "Hellgate": "e71ca66fc4ebaa070698a9a8e4aad6d145532bf6",
+    "art-kit": "2fb362fb234de292e3b5f0256e94028078f1b168",
+    "code-kit": "4f454a108d53aaa927e28df81b4b37fec4e63210",
+    "game-kit": "351df5a2a76da5b9d279f911d7c687917e475bd7",
+    "weft8-kit": "3e866797ff9ffe380276bf4dcb258c9d34fbc6ff"
   },
   "subskills": [
     "repo-provenance-manifest",

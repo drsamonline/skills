@@ -16,9 +16,9 @@
     "mnemosyne-companion"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "mnemosyne-companion": "072733b5c1b35149d0eebb601c879986e89f6f90"
+    "mnemosyne-companion": "ed25d33e6d0826294702c607bebaf01fcaf2270e"
   },
   "subskills": [
     "offline-first-single-file-web-app",

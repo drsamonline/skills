@@ -15,9 +15,9 @@
     "control-panel"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "control-panel": "8db4fde03c4a6a075bb60840b758f7c8c9bae3c8"
+    "control-panel": "11235ebc8b4b896776dd83747d828d971078edfd"
   },
   "subskills": [
     "audit",

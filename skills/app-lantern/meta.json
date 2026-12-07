@@ -15,9 +15,9 @@
     "app-lantern"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "app-lantern": "1abcfb4a84fcd33498e23beb0c5afde654806f45"
+    "app-lantern": "b9d8f11947dd3b3e6bd18db34efe99ae808eb2b8"
   },
   "subskills": [
     "lan-kit",

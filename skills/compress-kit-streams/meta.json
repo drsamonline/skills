@@ -18,12 +18,12 @@
     "offline-pdf-toolkit"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
     "compress-kit": "9335d0fa4976d3850e4bb0b99d5dee565a48ba2b",
-    "lexora": "f4efb4ba5e63496b6633168c30497f5df70817f4",
+    "lexora": "128693ef2ab435716912e9994f583e07980ef90b",
     "kent-repertory-explorer": "43a4d9ff2c144e820bdd81a382c3676000afa4e0",
-    "offline-pdf-toolkit": "b111a356e2add9e71a9230da42e30c50d06cd8ac"
+    "offline-pdf-toolkit": "ef61d585e4b135e56a90009686a66c88cb56dd2f"
   },
   "subskills": [
     "offline-first-single-file-web-app"

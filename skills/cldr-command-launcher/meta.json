@@ -17,9 +17,9 @@
     "CLDR"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "CLDR": "bcb66c0efeb90d7a276b41213703b9fedd32c87e"
+    "CLDR": "4f3eacded4dcefdcb0688784a977ff0ac81185cc"
   },
   "subskills": [
     "static-landing-page-seo"

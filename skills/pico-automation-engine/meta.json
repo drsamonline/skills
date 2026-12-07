@@ -17,9 +17,9 @@
     "pico"
   ],
   "version": "1.40.1",
-  "updated": "2026-11-23",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "pico": "1a472289ffe337ef9a3aca0dcc98f64476f8aa2e"
+    "pico": "a12ab59ce5526de1810a0f46781bf82614c83257"
   },
   "subskills": [
     "web-kit",

@@ -21,13 +21,13 @@
     "helioprism"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
     "optical-kit": "cdf540827ba9143fd620cafd89c42316d96ea042",
-    "frame-kit": "de16e6d44f5fe09ba3a9d111de252deaaa3b1eff",
-    "BLINKTRANSFER": "daf6600262ce349c548d19ad8018772628fe0bb0",
-    "blinkcode-ai": "99509e712ba6ebfc5c45ff260a2551244adbc353",
-    "helioprism": "9aa4a4c9ecc3c94d606adc056041c6e154a717b0"
+    "frame-kit": "ba3cd3e1774fc69f0e5e5a3cfd70735b371b6091",
+    "BLINKTRANSFER": "5cbcbffad0195314397486969c71d4e09dc8a3c7",
+    "blinkcode-ai": "41cfa47709f31853f2e37e9d9a723bcae0969871",
+    "helioprism": "1bf05811311c4a6af8da99e17a6afe52af23a25e"
   },
   "subskills": [
     "optical-file-transfer",

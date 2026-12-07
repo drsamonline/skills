@@ -21,14 +21,14 @@
     "read-live-transform-app"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "book-kit": "3aea5828d8f301ab64617d4b9dd17fba51203420",
-    "whispering-body-first-aid": "8d031ed7253304a21e0588fee9f4546777f9cc44",
-    "gentle-pediatrics-companion": "2f340886acd0753e96ef7122dac01c25e68bd28b",
-    "the-symphony-companion": "b9ebc49baf89d543bf83f567bd90fc36bfc42bc4",
-    "unstoppable-mind-companion": "7dc231b4a15d9c4c4822fc5618e68e0450082d48",
-    "read-live-transform-app": "97ed1bb68795b69df5046f890fc5c28865e9bec1"
+    "book-kit": "4753b4816dff8cc67f80c68d31a32c2d21dc52da",
+    "whispering-body-first-aid": "4821566aed44534757248cd1138711056cadf275",
+    "gentle-pediatrics-companion": "86c9b1ba24fcc2db47328f5bb326f6e358396aa8",
+    "the-symphony-companion": "da83d6f9ec6ab0646abab21482e3547376034cb6",
+    "unstoppable-mind-companion": "677da16d8870300037e3e0f9ff71443b27262b9a",
+    "read-live-transform-app": "f5873dd6bf1139a8585be00c4a6f1b10b6f8c4be"
   },
   "subskills": [
     "srs-kit-sm2",

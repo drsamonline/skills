@@ -19,12 +19,12 @@
     "app-companion-forge"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "lan-kit": "021774cf23a0506621ebcb4eeb419152732f02c2",
-    "canteen-lan": "1512883ed71fbb335a125478111a52141ccc9a45",
-    "chalk-lan": "c7cb2a2b5250c607fbb74809e0af02fa51d8b0ce",
-    "app-companion-forge": "80242d2764214f0323f766cad3f7ddc0d5a0aee7"
+    "lan-kit": "90ec977be21c933f1f84e1b25fdb891892d96f41",
+    "canteen-lan": "3b1b6f1ec4e60979383b96cd1abdb25456a668e0",
+    "chalk-lan": "bec63952cf57fa219905413f467a73023e6d10a1",
+    "app-companion-forge": "eaa92cba1b551f03184a56949b2db8feda4e41b2"
   },
   "subskills": [
     "lan-single-server-architecture",

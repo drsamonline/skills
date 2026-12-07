@@ -16,9 +16,9 @@
     "the-symphony-companion"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "the-symphony-companion": "b9ebc49baf89d543bf83f567bd90fc36bfc42bc4"
+    "the-symphony-companion": "da83d6f9ec6ab0646abab21482e3547376034cb6"
   },
   "subskills": [
     "offline-first-single-file-web-app",

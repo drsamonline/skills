@@ -16,9 +16,9 @@
     "web-kit"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "ui-kit": "d8ed853583156380851f8ca9908001424f007a2c",
-    "web-kit": "a9edf9bf7ffe85be6cfd3ebcdae3ec83a28fadd5"
+    "ui-kit": "ba9108f26c1aacac054ece387a2990cd0db9e623",
+    "web-kit": "7950b94cd31eda5df334a39194792637fa102bb5"
   }
 }

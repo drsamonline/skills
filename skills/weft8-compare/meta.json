@@ -15,9 +15,9 @@
     "weft8-compare"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "weft8-compare": "27adb464320801570a1b12a9a7ee1e74a3e393ca"
+    "weft8-compare": "135c8d08864668fb6ee91254eb1adf5d51800225"
   },
   "subskills": [
     "weft8-kit"

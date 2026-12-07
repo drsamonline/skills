@@ -15,9 +15,9 @@
     "eon-commando"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "eon-commando": "1bcdb54c142bbdc77b1de6756b87e3884230f59b"
+    "eon-commando": "ba4b85cacc133c8171c057d0250ee85ce7e21bf4"
   },
   "subskills": [
     "offline-first-single-file-web-app",

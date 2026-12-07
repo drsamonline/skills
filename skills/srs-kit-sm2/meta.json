@@ -18,11 +18,11 @@
     "mnemosyne-companion"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "srs-kit": "f29e94bba0bb58f4dd60b51013bd8fe6229946a4",
-    "conqueror-os": "67497d68650e1288918244fa7ce675c7e0e47d55",
-    "mnemosyne-companion": "072733b5c1b35149d0eebb601c879986e89f6f90"
+    "srs-kit": "a5d62e852be59037fe6f4f17f3c15300660e8a21",
+    "conqueror-os": "6a889d6e324dcd30262f45d525a2685446678b76",
+    "mnemosyne-companion": "ed25d33e6d0826294702c607bebaf01fcaf2270e"
   },
   "subskills": [
     "mnemosyne-companion",

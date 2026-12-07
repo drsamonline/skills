@@ -16,9 +16,9 @@
     "accent-oracle"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-16",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "accent-oracle": "098a37c70b4586eebbcdb06c209a7f187d5fd9e1"
+    "accent-oracle": "d23d5f117dc9d261ac0f28e51519be5fca33dabc"
   },
   "subskills": [
     "offline-first-single-file-web-app",

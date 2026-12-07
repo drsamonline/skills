@@ -18,10 +18,10 @@
     "app-panchang"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "astro-kit": "95541c66c7751113cbacd921c0167f553c3d5272",
-    "app-panchang": "fd978765a8f3142e92e42761826efdf0f8b51363"
+    "astro-kit": "9cc37af0d58b02b2d94e5e96d8d3acd0c291cad3",
+    "app-panchang": "0294c340b04476fe75bddc95774ea3e1306c4495"
   },
   "subskills": [
     "offline-first-single-file-web-app"

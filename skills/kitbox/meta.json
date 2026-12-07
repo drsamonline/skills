@@ -16,9 +16,9 @@
     "kitbox"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "kitbox": "406d0ae5c46ca2a77beb235368e169f9d7a6ef66"
+    "kitbox": "250b2396141edc877ef618c68c751c8db3ced645"
   },
   "subskills": [
     "offline-first-single-file-web-app",

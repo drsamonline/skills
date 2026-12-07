@@ -15,9 +15,9 @@
     "app-weft-puzzles"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "app-weft-puzzles": "691f965de2197e5921a26e8ca57c503099b548b4"
+    "app-weft-puzzles": "82d1bb644cbc956f3e9e9eaad95db93badba77c1"
   },
   "subskills": [
     "weft8-kit",

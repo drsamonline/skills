@@ -16,9 +16,9 @@
     "musicgen"
   ],
   "version": "1.0.0",
-  "updated": "2026-11-23",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "musicgen": "c9678cec35880ea96a75d3f2b03280ffb81acae0"
+    "musicgen": "1f09a9c4d5d83c3be27fbed6a13ef5d7bc25388a"
   },
   "subskills": [
     "audio-kit",
