@@ -14,10 +14,10 @@
   "source_repos": [
     "export-kit"
   ],
-  "version": "1.0.0",
-  "updated": "2026-11-16",
+  "version": "2.0.0",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "export-kit": "135b1a61d54cfe1e7a871e72be350866f3d6be52"
+    "export-kit": "845a64a3cf39afe96ae4cece14c38f998c14c34a"
   },
   "subskills": [
     "web-kit",

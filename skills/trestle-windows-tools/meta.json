@@ -1,0 +1,27 @@
+{
+  "id": "trestle-windows-tools",
+  "name": "trestle — twelve Windows tools in one Rust workspace",
+  "category": "windows-desktop",
+  "description": "trestle: twelve Windows system-maintenance tools in one Rust workspace, sharing a single Win32 layer, two binaries per tool (CLI and GUI), no runtime, no installer and no telemetry, with every command documented in a capability matrix. Use when adding or auditing a Windows tool, or when a Rust project needs the workspace-plus-shared-UI layout.",
+  "tags": [
+    "trestle",
+    "rust",
+    "windows",
+    "win32",
+    "workspace",
+    "cli",
+    "gui",
+    "no-installer"
+  ],
+  "source_repos": [
+    "trestle"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-12-07",
+  "source_snapshot": {
+    "trestle": "1b807cf6c29106456d52111ae329382bb18a1da4"
+  },
+  "subskills": [
+    "safe-repo-cleanup"
+  ]
+}

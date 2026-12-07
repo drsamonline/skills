@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05",
-  "count": 1614,
+  "generated": "2026-12-07",
+  "count": 1623,
   "categories": [
     "web-app-patterns",
     "android-packaging",
@@ -35347,10 +35347,10 @@
       "source_repos": [
         "export-kit"
       ],
-      "version": "1.0.0",
-      "updated": "2026-11-16",
+      "version": "2.0.0",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "export-kit": "135b1a61d54cfe1e7a871e72be350866f3d6be52"
+        "export-kit": "845a64a3cf39afe96ae4cece14c38f998c14c34a"
       },
       "subskills": [
         "web-kit",
@@ -35515,11 +35515,11 @@
         "tokens-kit",
         "forge"
       ],
-      "version": "1.2.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "web-kit": "a9edf9bf7ffe85be6cfd3ebcdae3ec83a28fadd5",
-        "export-kit": "135b1a61d54cfe1e7a871e72be350866f3d6be52",
+        "web-kit": "7950b94cd31eda5df334a39194792637fa102bb5",
+        "export-kit": "845a64a3cf39afe96ae4cece14c38f998c14c34a",
         "lan-kit": "021774cf23a0506621ebcb4eeb419152732f02c2",
         "frame-kit": "de16e6d44f5fe09ba3a9d111de252deaaa3b1eff",
         "tokens-kit": "bd7a2aab2d91190571aa6700db5ea8ba39a9f1a1",
@@ -36924,10 +36924,10 @@
         "base-bench",
         "conqueror-os"
       ],
-      "version": "1.0.0",
-      "updated": "2026-11-30",
+      "version": "1.1.0",
+      "updated": "2026-12-07",
       "source_snapshot": {
-        "web-kit": "a9edf9bf7ffe85be6cfd3ebcdae3ec83a28fadd5",
+        "web-kit": "7950b94cd31eda5df334a39194792637fa102bb5",
         "app-jacquard": "34e7b81f19fcb385844b64f0a0f682292d615c40",
         "app-clip-loom": "59032b85b00d61c06f7a95b08edce0ec624760b2",
         "app-endpoints": "605e160ea2760a3fa8059c41fedf3ccc23e75856",
@@ -38562,6 +38562,281 @@
         "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
       },
       "description_source": "upstream"
+    },
+    {
+      "id": "apex-webgpu-open-world",
+      "name": "APEX — seeded open world on WebGPU, Rust/WASM and a worker",
+      "category": "game-engine",
+      "description": "APEX: a browser open-world superpower simulation whose terrain is generated in Rust and streamed from a seed, whose physics runs in a Web Worker on Rapier, and whose shaders are written once in TSL and compiled to both WGSL and GLSL. Use when adding a system to APEX, or when a Three.js project needs the seeded-world, worker-physics and renderer-fallback pattern.",
+      "tags": [
+        "apex",
+        "webgpu",
+        "tsl",
+        "three-js",
+        "rust",
+        "wasm",
+        "rapier",
+        "procedural",
+        "open-world",
+        "deterministic"
+      ],
+      "source_repos": [
+        "APEX"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-07",
+      "source_snapshot": {
+        "APEX": "9d934c3b0910838575e6257833c94fdbbe99589f"
+      },
+      "subskills": [
+        "game-kit-fixed-timestep"
+      ]
+    },
+    {
+      "id": "dumps-pre-merge-archive",
+      "name": "The dumps archive — pre-merge repository backups",
+      "category": "engineering-workflow",
+      "description": "The dumps-1..6 pre-merge backup archive: one folder per repository per snapshot, each holding the repository as a .tar.gz, plus manifest.json and state.json written by drsamonline/backup. Use when restoring a pre-merge state, auditing what a backup actually holds, or extending the backup rotation.",
+      "tags": [
+        "dumps",
+        "backup",
+        "archive",
+        "restore",
+        "manifest",
+        "pre-merge",
+        "rotation"
+      ],
+      "source_repos": [
+        "dumps",
+        "dumps-2",
+        "dumps-3",
+        "dumps-4",
+        "dumps-5",
+        "dumps-6"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-07",
+      "source_snapshot": {
+        "dumps": "6960e6abe1e21adfce1399c86629baeb98d167b8",
+        "dumps-2": "db15f39f2ac8d10722717e93928cd364c22031d0",
+        "dumps-3": "97b5b1bcc7a61cab811183ace98fbb74139a2bf5",
+        "dumps-4": "9813cda6402be19390abec1d1595e340a12b22c3",
+        "dumps-5": "b66251f6c256a32f1c447a22b404f8e810340089",
+        "dumps-6": "4a1e15bfc81d507b78aae3c069c6de6a06c373cd"
+      },
+      "subskills": [
+        "safe-repo-cleanup"
+      ]
+    },
+    {
+      "id": "eldervale-action-rpg",
+      "name": "Ashes of Eldervale — an asset-free action RPG",
+      "category": "game-engine",
+      "description": "Ashes of Eldervale: a third-person low-poly action RPG in a browser tab — Three.js r160, TypeScript and Vite, every tree, bone and sound effect generated or bundled in-repo, with a save schema, a level editor, a documentation site and an itch.io packager. Use when working in eldervale, or when a browser game needs a zero-external-asset build with budgets.",
+      "tags": [
+        "eldervale",
+        "three-js",
+        "typescript",
+        "vite",
+        "vitest",
+        "low-poly",
+        "save-schema",
+        "itch-io",
+        "budgets"
+      ],
+      "source_repos": [
+        "eldervale"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-07",
+      "source_snapshot": {
+        "eldervale": "fe6496451fc49c5dad3e4f77851492887d3b2352"
+      },
+      "subskills": [
+        "game-kit-fixed-timestep"
+      ]
+    },
+    {
+      "id": "forge-app-family",
+      "name": "Forge app family — the app-* scaffold",
+      "category": "web-app-patterns",
+      "description": "The shape every app-* repository in this fleet shares: a landing page at docs/, the app itself at docs/play/index.html, web-kit.js and export-kit.js vendored beside it, five Node test harnesses and one build-apps workflow that turns the same source into an EXE and an APK. Use when adding an app-*, auditing one, or bringing an older app up to the current scaffold.",
+      "tags": [
+        "forge",
+        "app-family",
+        "offline-first",
+        "single-file",
+        "web-kit",
+        "export-kit",
+        "jsdom",
+        "app-builder",
+        "github-pages"
+      ],
+      "source_repos": [
+        "app-argue",
+        "app-calm-room",
+        "app-attention",
+        "app-builder",
+        "web-kit",
+        "export-kit"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-07",
+      "source_snapshot": {
+        "app-argue": "3c566d0c29fb0d0819fb49bae3b6c77384899e47",
+        "app-calm-room": "bd802995602e5d4ac8924f40dff67a86562c470c",
+        "app-attention": "6bce5e8474fbf5c6c3294644966a3d79dfbf54a2",
+        "app-builder": "b5a18bb48b0ed6ef6ad4ae10d4b246025cde1e35",
+        "web-kit": "7950b94cd31eda5df334a39194792637fa102bb5",
+        "export-kit": "845a64a3cf39afe96ae4cece14c38f998c14c34a"
+      },
+      "subskills": [
+        "web-kit",
+        "export-kit",
+        "shared-kit-vendoring",
+        "app-builder"
+      ]
+    },
+    {
+      "id": "gameasset-library-index",
+      "name": "The GAMEASSETS library — two shelves, one index",
+      "category": "media-design",
+      "description": "GAMEASSETS and GAMEASSETS2: the two-shelf CC0 game asset library — character, prop and weapon kits in one repository, environment kits in the other — each kit with an ASSET.md, a catalogue, a by-type index and JSON. Use when adding a kit, choosing an asset, or pointing a game repo at the library.",
+      "tags": [
+        "gameassets",
+        "cc0",
+        "assets",
+        "catalogue",
+        "licensing",
+        "glb",
+        "webp",
+        "by-type",
+        "index"
+      ],
+      "source_repos": [
+        "GAMEASSETS",
+        "GAMEASSETS2"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-07",
+      "source_snapshot": {
+        "GAMEASSETS": "15bbefc19b067cb1f7397a4b4ef37c327ff74e65",
+        "GAMEASSETS2": "7032bead4986a4d76018135bc7d82047a5206957"
+      },
+      "subskills": [
+        "veldra-town-builder",
+        "eldervale-action-rpg"
+      ]
+    },
+    {
+      "id": "nived-india-market-workspace",
+      "name": "Nived — a browser-only India market workspace",
+      "category": "data-and-schema",
+      "description": "Nived: a static, browser-only market research workspace for Indian markets — NIFTY 50, SENSEX, Bank NIFTY and India VIX, a regime read from a year of daily closes, 24 shares and 9 funds with five-year scenario bands, walk-forward analog studies, a local call journal and CSV export. No build step, no server. Use when extending Nived, or when a data page must run from one JSON file with no API at runtime.",
+      "tags": [
+        "nived",
+        "india",
+        "markets",
+        "nifty",
+        "sensex",
+        "static-site",
+        "tailwind",
+        "node-test",
+        "scenario-bands"
+      ],
+      "source_repos": [
+        "Nived"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-07",
+      "source_snapshot": {
+        "Nived": "c2352c2532da1a7e286694d494b0e45a6e1872d3"
+      },
+      "subskills": [
+        "offline-first-single-file-web-app",
+        "export-kit"
+      ]
+    },
+    {
+      "id": "samhati-offline-coding-agent",
+      "name": "Samhati — a coding agent that never trusts its model",
+      "category": "ai-and-ml",
+      "description": "Samhati: a zero-dependency Python coding agent whose model is optional and never trusted with execution — a deterministic risk gate runs before every command, verification decides what \"done\" means, 26 languages are understood, and evals plus a secret store ship in the package. Use when extending Samhati, or when a tool must run model-written commands without trusting them.",
+      "tags": [
+        "samhati",
+        "coding-agent",
+        "byok",
+        "offline-first",
+        "risk-gate",
+        "evals",
+        "python",
+        "zero-dependency"
+      ],
+      "source_repos": [
+        "Samhati"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-07",
+      "source_snapshot": {
+        "Samhati": "e359e2bc6412ced5e19b9f3a8c49186d9b1ea6da"
+      },
+      "subskills": [
+        "code-review-and-release-gate"
+      ]
+    },
+    {
+      "id": "trestle-windows-tools",
+      "name": "trestle — twelve Windows tools in one Rust workspace",
+      "category": "windows-desktop",
+      "description": "trestle: twelve Windows system-maintenance tools in one Rust workspace, sharing a single Win32 layer, two binaries per tool (CLI and GUI), no runtime, no installer and no telemetry, with every command documented in a capability matrix. Use when adding or auditing a Windows tool, or when a Rust project needs the workspace-plus-shared-UI layout.",
+      "tags": [
+        "trestle",
+        "rust",
+        "windows",
+        "win32",
+        "workspace",
+        "cli",
+        "gui",
+        "no-installer"
+      ],
+      "source_repos": [
+        "trestle"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-07",
+      "source_snapshot": {
+        "trestle": "1b807cf6c29106456d52111ae329382bb18a1da4"
+      },
+      "subskills": [
+        "safe-repo-cleanup"
+      ]
+    },
+    {
+      "id": "veldra-town-builder",
+      "name": "Veldra — a town that builds itself",
+      "category": "game-engine",
+      "description": "Veldra: a browser town-builder where you place zones by day and the settlement grows on its own, wrapped around a night horde-survival defence — vanilla JavaScript on a vendored Three.js, no build step, tests driven through puppeteer-core. Use when changing the auto-growth simulation, the horde curve, or the play/ layout.",
+      "tags": [
+        "veldra",
+        "three-js",
+        "town-builder",
+        "horde-survival",
+        "no-build-step",
+        "puppeteer",
+        "generated-audio"
+      ],
+      "source_repos": [
+        "Veldra"
+      ],
+      "version": "1.0.0",
+      "updated": "2026-12-07",
+      "source_snapshot": {
+        "Veldra": "0ae05dd128da4a1443ddc7a2103d55dd13c0c4de"
+      },
+      "subskills": [
+        "game-kit-fixed-timestep",
+        "gameasset-library-index"
+      ]
     }
   ]
 }

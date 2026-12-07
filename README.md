@@ -63,10 +63,10 @@ There are two kinds of skill:
   owner's own collection. Duplicates were collapsed, near-duplicates merged into one skill per job
   with a routing table, and every source is preserved verbatim under `references/` inside the skill
   that absorbed it.
-- **Project skills** — 162 skills name one or more drsamonline repositories in `source_repos`: what
+- **Project skills** — 171 skills name one or more drsamonline repositories in `source_repos`: what
   the project is, how it is built, how it is released, and what makes its workflow distinctive.
 
-**Catalogue:** `1614` skills across 28 categories. The machine-readable index is [`catalog.json`](catalog.json); the landing page is <https://drsamonline.github.io/skills/>.
+**Catalogue:** `1623` skills across 28 categories. The machine-readable index is [`catalog.json`](catalog.json); the landing page is <https://drsamonline.github.io/skills/>.
 
 ## Repository layout
 
@@ -140,9 +140,9 @@ matches the code it describes.
 
 Every skill in the repository, by category, with the one line that tells you whether to open it. The id is the directory: `skills/<id>/SKILL.md` holds the method, `meta.json` its provenance, its licence and its upstream commit. Where a category has an index pack, the pack is named first — it is the routing table for that category.
 
-`1614` skills across 28 categories. The descriptions here are one-line summaries; the full trigger text is the `description` field in `meta.json` and at the top of each `SKILL.md`.
+`1623` skills across 28 categories. The descriptions here are one-line summaries; the full trigger text is the `description` field in `meta.json` and at the top of each `SKILL.md`.
 
-### Web app patterns (`web-app-patterns`) — 33 skills
+### Web app patterns (`web-app-patterns`) — 34 skills
 
 | Skill | What it does | Licence |
 |---|---|---|
@@ -161,6 +161,7 @@ Every skill in the repository, by category, with the one line that tells you whe
 | [`crypto-kit-aes-gcm](skills/crypto-kit-aes-gcm/SKILL.md) | AES-256-GCM encryption with PBKDF2-SHA256 passphrase keys, a sealed envelope and a one-time-view helper on the Web Crypto API —… | — |
 | [`curated-list-directory](skills/curated-list-directory/SKILL.md) | Run a curated directory of single-file, local-first web apps: a submission path that does not rot, one criterion applied… | — |
 | [`export-kit](skills/export-kit/SKILL.md) | One zero-dependency file that turns bytes into a download, a Blob, a CSV or a store-only ZIP, working from file:// as well as Pages… | — |
+| [`forge-app-family](skills/forge-app-family/SKILL.md) | The shape every app-* repository in this fleet shares: a landing page at docs/, the app itself at docs/play/index.html, web-kit.js and ex… | — |
 | [`frame-kit](skills/frame-kit/SKILL.md) | The whole optical-transfer path in one file: a 22-byte self-describing frame with a payload CRC-32 and a header CRC-16, strict validation of bytes that arrive from a camera, a rateless LT fountain collector that tolerates duplicates and restarts on a new transfer id, and the byte/CRC/PRNG helpers underneath. Absorbed optical-kit on 2026-11-12. | — |
 | [`kitbox](skills/kitbox/SKILL.md) | Assemble a large offline utility suite as a single HTML file: one template, one build, and a test suite that fuzzes, checks… | — |
 | [`lan-kit-sse-room](skills/lan-kit-sse-room/SKILL.md) | A LAN room in the browser: a client over Server-Sent Events for server-to-client and POST for client-to-server, with a host URL… | — |
@@ -186,7 +187,7 @@ Every skill in the repository, by category, with the one line that tells you whe
 |---|---|---|
 | [`android-webview-apk-packaging](skills/android-webview-apk-packaging/SKILL.md) | Wrap a static single-file web app into a dependency-free Android WebView APK (platform framework only, no AndroidX), signed with… | — |
 
-### Windows & desktop (`windows-desktop`) — 11 skills
+### Windows & desktop (`windows-desktop`) — 12 skills
 
 | Skill | What it does | Licence |
 |---|---|---|
@@ -200,9 +201,10 @@ Every skill in the repository, by category, with the one line that tells you whe
 | [`neo-nova-compiler](skills/neo-nova-compiler/SKILL.md) | A statically-typed compiled systems language: a Rust compiler lowers NOVA through lexer, parser, semantic analyser, SIR and a… | — |
 | [`pyinstaller-portable-exe-launcher](skills/pyinstaller-portable-exe-launcher/SKILL.md) | Turn a static web app into one double-clickable portable Windows .exe: a tiny Python launcher serves the bundled app/ over… | — |
 | [`the-browser-aetheris](skills/the-browser-aetheris/SKILL.md) | An experimental C++20 browser engine derived from Ladybird/SerenityOS, built with CMake + vcpkg and tested with CTest; explicitly… | — |
+| [`trestle-windows-tools](skills/trestle-windows-tools/SKILL.md) | trestle: twelve Windows system-maintenance tools in one Rust workspace, sharing a single Win32 layer, two binaries per tool (CLI and GUI)… | — |
 | [`ultimate-windows-optimizer](skills/ultimate-windows-optimizer/SKILL.md) | A PowerShell + batch toolkit that applies documented, fully reversible Windows 10/11 debloat and performance tweaks, with real… | — |
 
-### Games & engines (`game-engine`) — 18 skills
+### Games & engines (`game-engine`) — 21 skills
 
 | Skill | What it does | Licence |
 |---|---|---|
@@ -210,11 +212,13 @@ Every skill in the repository, by category, with the one line that tells you whe
 | [`aethelgard-games-deployment](skills/aethelgard-games-deployment/SKILL.md) | A deployment repo holding the built, playable copies of two Aethelgard browser games — The Books (a 36-chapter visual novel) and… | — |
 | [`aethelgard-rpg-engine](skills/aethelgard-rpg-engine/SKILL.md) | Build a deep single-player browser RPG with no build step and no dependencies: small modules loaded in script order behind… | — |
 | [`aethelgardvn-saga-engine](skills/aethelgardvn-saga-engine/SKILL.md) | Saga: a small, dependency-free visual-novel engine for the browser — plain JavaScript, one stylesheet, no build step, works… | — |
+| [`apex-webgpu-open-world](skills/apex-webgpu-open-world/SKILL.md) | APEX: a browser open-world superpower simulation whose terrain is generated in Rust and streamed from a seed, whose physics runs in a Web… | — |
 | [`app-jacquard](skills/app-jacquard/SKILL.md) | A Weft-8 8-bit assembler and VM in the browser, with the clock, calendar, clipboard and accelerometer exposed as memory-mapped… | — |
 | [`app-weft-puzzles](skills/app-weft-puzzles/SKILL.md) | Six small programming puzzles solved in Weft-8 assembly on a machine with no conditional: the constraint is the lesson, because you… | — |
 | [`art-kit](skills/art-kit/SKILL.md) | The art primitives for offline apps — an indexed palette, a pixel canvas with nearest-neighbour scaling, draw ops, a delta undo… | — |
 | [`audio-kit](skills/audio-kit/SKILL.md) | Synthesis, theory, patterns and notation for offline apps — a pure ADSR envelope, oscillator voices, filters, noise and a mixer;… | — |
 | [`dance-fight-rhythm-game](skills/dance-fight-rhythm-game/SKILL.md) | A single-file browser rhythm game where every fight move is a dance move: the track's beat is analysed up front into an offline… | — |
+| [`eldervale-action-rpg](skills/eldervale-action-rpg/SKILL.md) | Ashes of Eldervale: a third-person low-poly action RPG in a browser tab — Three.js r160, TypeScript and Vite, every tree, bone and sound… | — |
 | [`eon-commando](skills/eon-commando/SKILL.md) | A retro run-and-gun platformer shipped as one self-contained HTML file: the source is concatenated by a build script, and the same… | — |
 | [`game-kit-fixed-timestep](skills/game-kit-fixed-timestep/SKILL.md) | A fixed-timestep game loop with input, scenes and save/load in one dependency-free file — the shared game core the browser games… | — |
 | [`idle-city-ages-of-growth](skills/idle-city-ages-of-growth/SKILL.md) | A single-file idle city-builder that grows from a Stone Age village to a Fusion Age world-city: roads, zoning, power and… | — |
@@ -224,8 +228,9 @@ Every skill in the repository, by category, with the one line that tells you whe
 | [`raylib-c-game-starter](skills/raylib-c-game-starter/SKILL.md) | Write a one-file C game starter on raylib with the same contract as the browser kit: fixed timestep, scenes, an ECS and a… | — |
 | [`retro-strike-software-3d](skills/retro-strike-software-3d/SKILL.md) | A complete retro third-person shooter in one HTML file with a custom software 3D renderer, a live chiptune synth and procedural… | — |
 | [`saga-vn-engine](skills/saga-vn-engine/SKILL.md) | Build a browser visual novel with no build step: a small set of plain-JS modules, scenes authored as `.scene` text, and the… | — |
+| [`veldra-town-builder](skills/veldra-town-builder/SKILL.md) | Veldra: a browser town-builder where you place zones by day and the settlement grows on its own, wrapped around a night horde-survival de… | — |
 
-### Data & schema (`data-and-schema`) — 14 skills
+### Data & schema (`data-and-schema`) — 15 skills
 
 | Skill | What it does | Licence |
 |---|---|---|
@@ -236,6 +241,7 @@ Every skill in the repository, by category, with the one line that tells you whe
 | [`homoeopathic-materia-medica-repertory-json](skills/homoeopathic-materia-medica-repertory-json/SKILL.md) | 13 public-domain homoeopathic classics (1840–1906, ~108k rubrics) extracted into clean, app-ready, verbatim JSON with a… | — |
 | [`materia-medica-builder](skills/materia-medica-builder/SKILL.md) | An offline, no-dependency PWA that lets a practitioner build a personal materia medica and repertory — remedies, symptoms,… | — |
 | [`ml-kit](skills/ml-kit/SKILL.md) | The classic ML algorithms from scratch for offline features — tf-idf ranking, Naive Bayes, k-NN, k-means, PCA, ID3, linear… | — |
+| [`nived-india-market-workspace](skills/nived-india-market-workspace/SKILL.md) | Nived: a static, browser-only market research workspace for Indian markets — NIFTY 50, SENSEX, Bank NIFTY and India VIX, a regime read fr… | — |
 | [`omm-json-builder](skills/omm-json-builder/SKILL.md) | Convert raw homeopathic source texts — OCR text, DjVu XML, or a typed transcription — into clean, app-ready JSON, one file… | per source |
 | [`open-data-extraction-pipeline](skills/open-data-extraction-pipeline/SKILL.md) | Turn raw OCR'd source texts into clean, app-ready JSON with a verbatim-fidelity rule: nothing invented, unknowns null, per-book… | — |
 | [`registry](skills/registry/SKILL.md) | Keep the estate's facts in versioned JSON files that a dashboard and an agent read from the same place, with each file's… | — |
@@ -416,7 +422,7 @@ Index pack: [`pack-sysadmin-ops`](skills/pack-sysadmin-ops/SKILL.md).
 | [`pico-automation-engine](skills/pico-automation-engine/SKILL.md) | 114 rules, four risk tiers, universal undo, slot dialogue, replay from snapshots and a trigger DSL on the Python standard library alone — with an optional model that is only ever allowed to propose a command string, never run one. Deleting the model pack loses no capability, only phrasing convenience. | — |
 | [`podman-operator](skills/podman-operator/SKILL.md) | Build and operate Podman containers and Quadlet services, including rootless deployment, networking, volumes, systemd… | MIT |
 
-### Media & design (`media-design`) — 40 skills
+### Media & design (`media-design`) — 41 skills
 
 Index pack: [`pack-media-design`](skills/pack-media-design/SKILL.md).
 
@@ -430,6 +436,7 @@ Index pack: [`pack-media-design`](skills/pack-media-design/SKILL.md).
 | [`chat-with-anyone](skills/chat-with-anyone/SKILL.md) | Chat with any real person or fictional character in their own voice by automatically finding their speech online, extracting a… | NOASSERTION |
 | [`daily-news-caster](skills/daily-news-caster/SKILL.md) | Fetches the latest news using news-aggregator-skill, formats it into a podcast script in Markdown format, and uses the tts skill… | NOASSERTION |
 | [`diagram-generator](skills/diagram-generator/SKILL.md) | Turn a description into an Excalidraw `.excalidraw` JSON diagram: flowcharts, system architecture, relationship maps, mind… | per source |
+| [`gameasset-library-index](skills/gameasset-library-index/SKILL.md) | GAMEASSETS and GAMEASSETS2: the two-shelf CC0 game asset library — character, prop and weapon kits in one repository, environment kits in… | — |
 | [`html-video-production](skills/html-video-production/SKILL.md) | Build editable, scene-based HTML videos and render them to MP4 with HyperFrames: GSAP timelines, kinetic typography… | per source |
 | [`html-visual-card-styles](skills/html-visual-card-styles/SKILL.md) | HTML card and poster styles — social cards, carousels, posters, motion frames. | Apache-2.0 |
 | [`image-editing-imagemagick](skills/image-editing-imagemagick/SKILL.md) | Process and manipulate images from the command line with ImageMagick: resize, crop, convert formats, compose, batch-process… | per source |
@@ -935,7 +942,7 @@ Index pack: [`pack-cloud-and-deploy`](skills/pack-cloud-and-deploy/SKILL.md).
 | [`vercel-optimize](skills/vercel-optimize/SKILL.md) | Use for Vercel cost and performance optimization on deployed projects, especially Next.js, SvelteKit, Nuxt, and limited Astro… | NOASSERTION |
 | [`workload-manager-basics](skills/workload-manager-basics/SKILL.md) | Workload Manager validates enterprise workloads against Google Cloud best practices and recommendations. | Apache-2.0 |
 
-### AI & ML (`ai-and-ml`) — 131 skills
+### AI & ML (`ai-and-ml`) — 132 skills
 
 Index pack: [`pack-ai-and-ml`](skills/pack-ai-and-ml/SKILL.md).
 
@@ -1046,6 +1053,7 @@ Index pack: [`pack-ai-and-ml`](skills/pack-ai-and-ml/SKILL.md).
 | [`ray-data](skills/ray-data/SKILL.md) | Scalable data processing for ML workloads. | MIT |
 | [`ray-train](skills/ray-train/SKILL.md) | Distributed training orchestration across clusters. | MIT |
 | [`rwkv-architecture](skills/rwkv-architecture/SKILL.md) | RNN+Transformer hybrid with O(n) inference. | MIT |
+| [`samhati-offline-coding-agent](skills/samhati-offline-coding-agent/SKILL.md) | Samhati: a zero-dependency Python coding agent whose model is optional and never trusted with execution — a deterministic risk gate runs… | — |
 | [`segment-anything-model](skills/segment-anything-model/SKILL.md) | Foundation model for image segmentation with zero-shot transfer. | MIT |
 | [`sentence-transformers](skills/sentence-transformers/SKILL.md) | Framework for state-of-the-art sentence, text, and image embeddings. | MIT |
 | [`sentencepiece](skills/sentencepiece/SKILL.md) | Language-independent tokenizer treating text as raw Unicode. | MIT |
@@ -1097,7 +1105,7 @@ Index pack: [`pack-office-docs`](skills/pack-office-docs/SKILL.md).
 | [`slide-making-skill](skills/slide-making-skill/SKILL.md) | Implement single-slide PowerPoint pages with PptxGenJS. | MIT |
 | [`spreadsheet-manual-build](skills/spreadsheet-manual-build/SKILL.md) | Spreadsheet Manual Build: an empty Excel workbook or CSV from a confirmed field list, formatted and validated. | MIT |
 
-### Engineering workflow (`engineering-workflow`) — 404 skills
+### Engineering workflow (`engineering-workflow`) — 405 skills
 
 Index pack: [`pack-engineering-workflow`](skills/pack-engineering-workflow/SKILL.md).
 
@@ -1248,6 +1256,7 @@ Index pack: [`pack-engineering-workflow`](skills/pack-engineering-workflow/SKILL
 | [`domain-analysis](skills/domain-analysis/SKILL.md) | Maps business domains and suggests service boundaries in any codebase using DDD Strategic Design. | MIT |
 | [`domain-identification-grouping](skills/domain-identification-grouping/SKILL.md) | Groups existing components into logical business domains to plan service-based architecture. | MIT |
 | [`domain-modeling](skills/domain-modeling/SKILL.md) | Build and sharpen a project's domain model. | MIT |
+| [`dumps-pre-merge-archive](skills/dumps-pre-merge-archive/SKILL.md) | The dumps-1..6 pre-merge backup archive: one folder per repository per snapshot, each holding the repository as a .tar.gz, plus manifest.… | — |
 | [`dx-audit](skills/dx-audit/SKILL.md) | Audits libraries, CLIs, and SDKs using 38 rules for public contracts, package exports, piped output, errors, and configuration. | MIT |
 | [`eli5](skills/eli5/SKILL.md) | Picks the form that explains best and applies the house explanation style: plain prose, controlled English modelled on… | MIT |
 | [`error-tracking](skills/error-tracking/SKILL.md) | Add Sentry v8 error tracking and performance monitoring to your services. | MIT |

@@ -1,0 +1,27 @@
+{
+  "id": "veldra-town-builder",
+  "name": "Veldra — a town that builds itself",
+  "category": "game-engine",
+  "description": "Veldra: a browser town-builder where you place zones by day and the settlement grows on its own, wrapped around a night horde-survival defence — vanilla JavaScript on a vendored Three.js, no build step, tests driven through puppeteer-core. Use when changing the auto-growth simulation, the horde curve, or the play/ layout.",
+  "tags": [
+    "veldra",
+    "three-js",
+    "town-builder",
+    "horde-survival",
+    "no-build-step",
+    "puppeteer",
+    "generated-audio"
+  ],
+  "source_repos": [
+    "Veldra"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-12-07",
+  "source_snapshot": {
+    "Veldra": "0ae05dd128da4a1443ddc7a2103d55dd13c0c4de"
+  },
+  "subskills": [
+    "game-kit-fixed-timestep",
+    "gameasset-library-index"
+  ]
+}

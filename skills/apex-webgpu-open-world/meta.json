@@ -1,0 +1,29 @@
+{
+  "id": "apex-webgpu-open-world",
+  "name": "APEX — seeded open world on WebGPU, Rust/WASM and a worker",
+  "category": "game-engine",
+  "description": "APEX: a browser open-world superpower simulation whose terrain is generated in Rust and streamed from a seed, whose physics runs in a Web Worker on Rapier, and whose shaders are written once in TSL and compiled to both WGSL and GLSL. Use when adding a system to APEX, or when a Three.js project needs the seeded-world, worker-physics and renderer-fallback pattern.",
+  "tags": [
+    "apex",
+    "webgpu",
+    "tsl",
+    "three-js",
+    "rust",
+    "wasm",
+    "rapier",
+    "procedural",
+    "open-world",
+    "deterministic"
+  ],
+  "source_repos": [
+    "APEX"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-12-07",
+  "source_snapshot": {
+    "APEX": "9d934c3b0910838575e6257833c94fdbbe99589f"
+  },
+  "subskills": [
+    "game-kit-fixed-timestep"
+  ]
+}

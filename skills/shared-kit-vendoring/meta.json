@@ -19,11 +19,11 @@
     "tokens-kit",
     "forge"
   ],
-  "version": "1.2.0",
-  "updated": "2026-11-23",
+  "version": "1.1.0",
+  "updated": "2026-12-07",
   "source_snapshot": {
-    "web-kit": "a9edf9bf7ffe85be6cfd3ebcdae3ec83a28fadd5",
-    "export-kit": "135b1a61d54cfe1e7a871e72be350866f3d6be52",
+    "web-kit": "7950b94cd31eda5df334a39194792637fa102bb5",
+    "export-kit": "845a64a3cf39afe96ae4cece14c38f998c14c34a",
     "lan-kit": "021774cf23a0506621ebcb4eeb419152732f02c2",
     "frame-kit": "de16e6d44f5fe09ba3a9d111de252deaaa3b1eff",
     "tokens-kit": "bd7a2aab2d91190571aa6700db5ea8ba39a9f1a1",

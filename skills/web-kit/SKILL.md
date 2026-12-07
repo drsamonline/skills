@@ -9,7 +9,8 @@ metadata:
 
 Every single-file app in the fleet was re-implementing the same eight things. This kit is that
 code once: one dependency-free file that attaches a `Loom` global with `storage`, `i18n`, `csv`,
-`theme`, `a11y`, `pwa`, `seo` and `ui`. It makes no network call and needs no build step.
+`theme`, `a11y`, `pwa`, `seo`, `ui` and — from 1.1.0 — `screen`. It makes no network call and
+needs no build step.
 
 ## When to use
 
@@ -27,7 +28,8 @@ code once: one dependency-free file that attaches a `Loom` global with `storage`
 6. Use `Loom.a11y.trapFocus(el)` in every dialog and `Loom.a11y.announce(msg)` for anything that changes without focus moving.
 7. Register the service worker through `Loom.pwa.register(sw)` and set the address-bar colour with `Loom.pwa.themeColor(color)`; write the head with `Loom.seo.title/description/jsonld`.
 8. Build DOM with `Loom.ui.el(tag, props, children)` instead of string concatenation.
-9. Verify with `node test-node.js`; the worked example is `demo/index.html` and the assertion page is `test/index.html`.
+9. On a game or a canvas app, use `Loom.screen` (1.1.0): canvas sizing that follows the device pixel ratio, pause on tab hide, a screen wake lock re-acquired when the tab comes back, and `fullscreen(el)` / `exitFullscreen()` that resolve `false` instead of throwing when the platform refuses.
+10. Verify with `node test-node.js`; the worked example is `demo/index.html` and the assertion page is `test/index.html`.
 
 ## Key files / entry points
 
@@ -43,7 +45,7 @@ code once: one dependency-free file that attaches a `Loom` global with `storage`
 - **The storage prefix is fixed at `loom:`.** An app that already saves under its own prefix cannot adopt this store without orphaning what its users saved — every read would miss. Adopt on a new app, or migrate deliberately.
 - **A stale vendored copy is a reason to update the kit, never to rewire the app.** Kits in this fleet are one-way (`PROMPTS/retrofit.md` in `forge`); a working app is not changed to match its kit.
 - **A drift report that lists extra names `del` and `dicts` is not a defect.** `del` was renamed `remove` and `dicts` was an internal of an older i18n; that copy is simply an earlier generation.
-- **Read the copy in front of you.** Measured 2026-11-16 across 138 checkouts, `web-kit.js` is vendored in 25 repos in three distinct builds, so the API you have may be older than this file.
+- **Read the copy in front of you.** Measured 2026-12-07 across all 211 repositories: `web-kit.js` is vendored in 65 repos in four distinct builds, and 61 of them are the same `0.1.0` copy — a build that predates `Loom.screen` entirely. The kit repository itself is at `1.1.0`.
 - **`Loom.theme.apply()` must run before the first paint** or the page flashes the wrong mode.
 
 ## Source projects

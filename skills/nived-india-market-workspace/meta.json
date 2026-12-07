@@ -1,0 +1,29 @@
+{
+  "id": "nived-india-market-workspace",
+  "name": "Nived — a browser-only India market workspace",
+  "category": "data-and-schema",
+  "description": "Nived: a static, browser-only market research workspace for Indian markets — NIFTY 50, SENSEX, Bank NIFTY and India VIX, a regime read from a year of daily closes, 24 shares and 9 funds with five-year scenario bands, walk-forward analog studies, a local call journal and CSV export. No build step, no server. Use when extending Nived, or when a data page must run from one JSON file with no API at runtime.",
+  "tags": [
+    "nived",
+    "india",
+    "markets",
+    "nifty",
+    "sensex",
+    "static-site",
+    "tailwind",
+    "node-test",
+    "scenario-bands"
+  ],
+  "source_repos": [
+    "Nived"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-12-07",
+  "source_snapshot": {
+    "Nived": "c2352c2532da1a7e286694d494b0e45a6e1872d3"
+  },
+  "subskills": [
+    "offline-first-single-file-web-app",
+    "export-kit"
+  ]
+}

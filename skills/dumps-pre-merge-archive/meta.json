@@ -1,0 +1,36 @@
+{
+  "id": "dumps-pre-merge-archive",
+  "name": "The dumps archive — pre-merge repository backups",
+  "category": "engineering-workflow",
+  "description": "The dumps-1..6 pre-merge backup archive: one folder per repository per snapshot, each holding the repository as a .tar.gz, plus manifest.json and state.json written by drsamonline/backup. Use when restoring a pre-merge state, auditing what a backup actually holds, or extending the backup rotation.",
+  "tags": [
+    "dumps",
+    "backup",
+    "archive",
+    "restore",
+    "manifest",
+    "pre-merge",
+    "rotation"
+  ],
+  "source_repos": [
+    "dumps",
+    "dumps-2",
+    "dumps-3",
+    "dumps-4",
+    "dumps-5",
+    "dumps-6"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-12-07",
+  "source_snapshot": {
+    "dumps": "6960e6abe1e21adfce1399c86629baeb98d167b8",
+    "dumps-2": "db15f39f2ac8d10722717e93928cd364c22031d0",
+    "dumps-3": "97b5b1bcc7a61cab811183ace98fbb74139a2bf5",
+    "dumps-4": "9813cda6402be19390abec1d1595e340a12b22c3",
+    "dumps-5": "b66251f6c256a32f1c447a22b404f8e810340089",
+    "dumps-6": "4a1e15bfc81d507b78aae3c069c6de6a06c373cd"
+  },
+  "subskills": [
+    "safe-repo-cleanup"
+  ]
+}

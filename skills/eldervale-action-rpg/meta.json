@@ -1,0 +1,28 @@
+{
+  "id": "eldervale-action-rpg",
+  "name": "Ashes of Eldervale — an asset-free action RPG",
+  "category": "game-engine",
+  "description": "Ashes of Eldervale: a third-person low-poly action RPG in a browser tab — Three.js r160, TypeScript and Vite, every tree, bone and sound effect generated or bundled in-repo, with a save schema, a level editor, a documentation site and an itch.io packager. Use when working in eldervale, or when a browser game needs a zero-external-asset build with budgets.",
+  "tags": [
+    "eldervale",
+    "three-js",
+    "typescript",
+    "vite",
+    "vitest",
+    "low-poly",
+    "save-schema",
+    "itch-io",
+    "budgets"
+  ],
+  "source_repos": [
+    "eldervale"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-12-07",
+  "source_snapshot": {
+    "eldervale": "fe6496451fc49c5dad3e4f77851492887d3b2352"
+  },
+  "subskills": [
+    "game-kit-fixed-timestep"
+  ]
+}

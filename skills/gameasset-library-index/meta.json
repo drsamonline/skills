@@ -1,0 +1,31 @@
+{
+  "id": "gameasset-library-index",
+  "name": "The GAMEASSETS library — two shelves, one index",
+  "category": "media-design",
+  "description": "GAMEASSETS and GAMEASSETS2: the two-shelf CC0 game asset library — character, prop and weapon kits in one repository, environment kits in the other — each kit with an ASSET.md, a catalogue, a by-type index and JSON. Use when adding a kit, choosing an asset, or pointing a game repo at the library.",
+  "tags": [
+    "gameassets",
+    "cc0",
+    "assets",
+    "catalogue",
+    "licensing",
+    "glb",
+    "webp",
+    "by-type",
+    "index"
+  ],
+  "source_repos": [
+    "GAMEASSETS",
+    "GAMEASSETS2"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-12-07",
+  "source_snapshot": {
+    "GAMEASSETS": "15bbefc19b067cb1f7397a4b4ef37c327ff74e65",
+    "GAMEASSETS2": "7032bead4986a4d76018135bc7d82047a5206957"
+  },
+  "subskills": [
+    "veldra-town-builder",
+    "eldervale-action-rpg"
+  ]
+}

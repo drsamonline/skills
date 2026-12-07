@@ -1,0 +1,27 @@
+{
+  "id": "samhati-offline-coding-agent",
+  "name": "Samhati — a coding agent that never trusts its model",
+  "category": "ai-and-ml",
+  "description": "Samhati: a zero-dependency Python coding agent whose model is optional and never trusted with execution — a deterministic risk gate runs before every command, verification decides what \"done\" means, 26 languages are understood, and evals plus a secret store ship in the package. Use when extending Samhati, or when a tool must run model-written commands without trusting them.",
+  "tags": [
+    "samhati",
+    "coding-agent",
+    "byok",
+    "offline-first",
+    "risk-gate",
+    "evals",
+    "python",
+    "zero-dependency"
+  ],
+  "source_repos": [
+    "Samhati"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-12-07",
+  "source_snapshot": {
+    "Samhati": "e359e2bc6412ced5e19b9f3a8c49186d9b1ea6da"
+  },
+  "subskills": [
+    "code-review-and-release-gate"
+  ]
+}
