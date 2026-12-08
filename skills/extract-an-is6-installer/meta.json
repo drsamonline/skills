@@ -1,0 +1,26 @@
+{
+  "id": "extract-an-is6-installer",
+  "name": "gentool — extracting an InstallShield 6 installer",
+  "category": "windows-desktop",
+  "description": "Unpack an InstallShield 5/6 installer from its data1.hdr + data1.cab volumes, verifying every file against the MD5 recorded in the header, and refusing the two things that bite — a header that lies about how far an entry expands, and an entry path that escapes the output folder. Use when an old installer will not run on modern Windows and you need its payload rather than its setup program.",
+  "tags": [
+    "installshield",
+    "is6",
+    "cabinet",
+    "installer",
+    "extraction",
+    "deflate",
+    "md5",
+    "path-traversal",
+    "decompression-bomb",
+    "repackaging"
+  ],
+  "source_repos": [
+    "GENTOOL"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-12-09",
+  "source_snapshot": {
+    "GENTOOL": "08a71377b43a25cd82dae5ec6de06a45648bf9e3"
+  }
+}

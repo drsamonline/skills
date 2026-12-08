@@ -1,0 +1,26 @@
+{
+  "id": "scan-a-legacy-app",
+  "name": "gentool — scanning a legacy app",
+  "category": "windows-desktop",
+  "description": "Diagnose why a legacy Windows 32-bit application misbehaves on Windows 10/11 — classify every binary by header, find the risk imports, dialog templates and off-screen INI keys, then rank the findings so the smallest fix comes first. Use when an old app opens off-screen, freezes on a dialog, or refuses to start, and you need the cause rather than a guess.",
+  "tags": [
+    "windows",
+    "legacy",
+    "win32",
+    "diagnostics",
+    "pe-format",
+    "ini",
+    "compatibility",
+    "off-screen",
+    "triage",
+    "report"
+  ],
+  "source_repos": [
+    "GENTOOL"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-12-09",
+  "source_snapshot": {
+    "GENTOOL": "08a71377b43a25cd82dae5ec6de06a45648bf9e3"
+  }
+}
