@@ -1,0 +1,24 @@
+{
+  "id": "build-a-patch-spec",
+  "name": "gentool — building and applying a patch spec",
+  "category": "windows-desktop",
+  "description": "Turn \"this build works, that build is broken\" into a SHA-256-locked patch specification, apply it in two phases so a bad spec cannot half-patch an application, and reverse it from a journal. Use when a byte-level fix is genuinely the smallest one, and when the result has to be auditable and reversible rather than a binary blob someone emailed.",
+  "tags": [
+    "binary-patching",
+    "pe-format",
+    "sha256",
+    "relocations",
+    "atomic-write",
+    "undo",
+    "auditable-fix",
+    "windows"
+  ],
+  "source_repos": [
+    "GENTOOL"
+  ],
+  "version": "1.0.0",
+  "updated": "2026-12-09",
+  "source_snapshot": {
+    "GENTOOL": "08a71377b43a25cd82dae5ec6de06a45648bf9e3"
+  }
+}
